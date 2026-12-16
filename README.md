@@ -38,7 +38,7 @@
 在「覆写 → ＋」从 URL 添加，保存并启用，使用规则模式。无需添加策略组。
 
 ~~~
-https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/AdBlockLite.stoverride
+https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.stoverride
 ~~~
 
 ### Shadowrocket 模块
@@ -46,18 +46,18 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/AdB
 在「配置 → 模块 → ＋」单独添加下方地址，启用后使用「配置」路由。
 
 ~~~
-https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/AdBlockLite.sgmodule
+https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.sgmodule
 ~~~
 
 ## 如何确认生效或排查误拦
 
 1. 启用后重新打开目标应用，在客户端连接记录里查看广告域名是否命中 `REJECT`。可在[完整清单](AdBlockLite.sgmodule)中搜索具体域名。
 2. 如果登录、支付、Siri 或 ChatGPT 扩展异常，保持节点和其他配置不变，只停用「综合去广告」再试一次。
-3. 若停用后恢复，请在 [Issues](https://github.com/qjw951215-collab/Shadowrocket-AdBlock/issues) 提供客户端、应用名称、异常步骤和被拦截的域名。请勿上传账号、完整请求链接或订阅密钥。
+3. 若停用后恢复，请在 [Issues](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/issues) 提供客户端、应用名称、异常步骤和被拦截的域名。请勿上传账号、完整请求链接或订阅密钥。
 
 ## 更新与保护范围
 
-[每日更新记录](https://github.com/qjw951215-collab/Shadowrocket-AdBlock/actions/workflows/update.yml) · [生成脚本](build.py)
+[每日更新记录](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/actions/workflows/update.yml) · [生成脚本](build.py)
 
 计划每天北京时间 05:47 检查七个来源。GitHub 定时任务可能延迟，公开仓库连续 60 天无活动后可能暂停。客户端需要刷新覆写或模块才能获取新版。旧链接继续有效。
 
