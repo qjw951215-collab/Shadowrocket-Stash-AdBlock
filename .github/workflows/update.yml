@@ -1,0 +1,31 @@
+name: Update ad rules
+on:
+  schedule:
+    - cron: '47 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [build.py, base.txt, .github/workflows/update.yml]
+permissions:
+  contents: write
+concurrency: adblock-update
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build and check both subscriptions
+        run: |
+          python3 build.py
+          diff <(grep '^DOMAIN,' AdBlockLite.sgmodule) <(sed -n 's/^  - //p' AdBlockLite.stoverride)
+          echo "Rules: $(grep -c '^DOMAIN,' AdBlockLite.sgmodule)" >> "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Publish changed files together
+        run: |
+          git add AdBlockLite.sgmodule AdBlockLite.stoverride
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh filtered ad domains'
+          git push origin HEAD:main

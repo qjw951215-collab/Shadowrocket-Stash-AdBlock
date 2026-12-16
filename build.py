@@ -4,7 +4,8 @@ import re
 from urllib.request import urlopen
 
 def fetch(path):
-    with urlopen('https://raw.githubusercontent.com/' + path, timeout=40) as r:
+    url = path if path.startswith('https://') else 'https://raw.githubusercontent.com/' + path
+    with urlopen(url, timeout=40) as r:
         return r.read().decode('utf-8-sig')
 
 def covers(host, roots):
@@ -15,7 +16,29 @@ anti = set(fetch('privacy-protection-tools/anti-AD/master/anti-ad-domains.txt').
 cats = set(fetch('Cats-Team/AdRules/main/domain.txt').splitlines())
 away = set(re.findall(r'^127\.0\.0\.1[ \t]+([a-z0-9.-]+)', fetch('AdAway/adaway.github.io/master/hosts.txt'), re.M))
 assert min(len(anti),len(cats)) > 30000 and len(away)>2000
-protected = set("""
+def domains(text):
+    # Only unconditional DNS rules. Never translate URL paths or cosmetic filters.
+    return set(re.findall(r'^\|\|([a-z0-9.-]+)\^$', text, re.M))
+
+guard_text = fetch('https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt')
+light_text = fetch('hagezi/dns-blocklists/main/adblock/light.txt')
+china_text = fetch('easylist/easylistchina/master/easylistchina.txt')
+guard, light, china = map(domains, (guard_text, light_text, china_text))
+steven = set(re.findall(r'^0\.0\.0\.0[ \t]+([a-z0-9.-]+)(?=\s|$)',
+                        fetch('StevenBlack/hosts/master/hosts'), re.M))
+assert len(guard)>80000 and len(light)>30000 and len(china)>2000 and len(steven)>40000
+exceptions = set(re.findall(r'^@@\|\|([a-z0-9.-]+)\^\|?$', '\n'.join(
+    [guard_text, light_text, china_text]), re.M))
+assert len(exceptions) > 30
+protected = exceptions | set("""
+weixin.qq.com weixinbridge.com wechat.com wechatpay.cn tenpay.com
+alipay.com alipay.cn alipayobjects.com alipayplus.com antgroup.com aliyuncs.com
+unionpay.com unionpayintl.com 95516.com paypal.com paypalobjects.com visa.com mastercard.com
+icbc.com.cn abchina.com abchina.com.cn boc.cn bankofchina.com ccb.com ccb.com.cn
+bankcomm.com cmbchina.com cmbc.com.cn psbc.com spdb.com.cn cib.com.cn cgbchina.com.cn
+citicbank.com pingan.com pingan.com.cn hxb.com.cn bankofbeijing.com.cn 95599.cn
+chase.com citi.com hsbc.com bankofamerica.com wellsfargo.com discover.com americanexpress.com
+
 apple.com apple.cn apple.com.cn apple-dns.net apple-cloudkit.com aaplimg.com mzstatic.com
 icloud.com icloud.com.cn icloud-content.com icloudcdn.com me.com mac.com cdn-apple.com
 cloudflare.com cloudflare.net fastly.net fastly-edge.com akamaized.net akamai.net akamaiedge.net
@@ -34,14 +57,46 @@ ad=re.compile(r'(^|[.-])(?:ads?|adx|adserv(?:er|ice)?|ads?[a-z]?(?:cdn|sdk|api|i
 def safe(h):
     return (re.fullmatch(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}',h)
             and not covers(h,protected)
-            and not re.search('apple|icloud|siri|openai|chatgpt|oauth|captcha|login|account|auth|payment|adblock',h))
-hosts=sorted(base | {h for h in anti|cats|away if safe(h) and ad.search(h)
-                      and sum((covers(h,anti),covers(h,cats),h in away))>=2})
-assert all(safe(h) for h in hosts) and 300<len(hosts)<10000
+            and not re.search('apple|icloud|siri|openai|chatgpt|oauth|captcha|login|account|auth|pay|bank|wallet|cashier|captcha|verify|securelogin|wechat|weixin|unionpay|adblock',h))
+# One vote per project. Hosts files only vote for an exact DNS name.
+sources = (anti, cats, guard, light, china)
+mobile = re.compile(r'(^|[.-])(?:iad|adsense|adpush|adnet|adunion|adn|admob|admanager|'
+    r'adsbygoogle|adsystem|adsdk|adengine|adsrv|adserver|adexchange|adtech|'
+    r'adx|adstore|advideo|video-ad|rewarded|nativeads|inappads|'
+    r'advertising|adbroker|admedia|adclick|adnetwork|adcolony|'
+    r'ironSource|unity3dads|chartboost|supersonicads|smartadserver|'
+    r'advertisingcloud|amazon-adsystem|moatads|bidswitch|taboola|outbrain|'
+    r'casalemedia|smartadserver|indexexchange|adsmoloco|bidder|rtb|prebid|'
+    r'tanx|alimama|baidustatic-ad|mobvista|mintegral|adkwai|adashx|adspub|'
+    r'adsdk|adserving|adimg|adlaunch|adreq|adv|ssp|dsp|adpush|advt|'
+    r'advert|banner|adshow|adsense|adsystem|adexchange|adtracking|'
+    r'adxserver|adservice|adtrack|ad-delivery|adstir|adzerk|adform|'
+    r'adflex|adfox|adsafeprotected|adroll|adscale|adsrvr|adtraffic|adtechus)'
+    r'[0-9]*(?:[.-]|$)', re.I)
+selected = set()
+for h in set.union(*sources, away, steven):
+    if not (ad.search(h) or mobile.search(h) or h in china):
+        continue
+    if not safe(h) or len(h)>253 or h.startswith(('www.', 'support.', 'help.', 'docs.')):
+        continue
+    votes = sum(covers(h, src) for src in sources) + (h in away) + (h in steven)
+    if (ad.search(h) and votes>=2) or (mobile.search(h) and votes>=3) or (
+            h in china and votes>=4 and (h in guard or h in light)):
+        selected.add(h)
+hosts = sorted(selected | {h for h in base if safe(h)})
+assert not any(covers(h, protected) for h in hosts)
+assert not set(hosts).intersection({'ad.abchina.com', 'adcdn.pingan.com', 'ad.10010.com',
+    'api.openai.com','guzzoni.apple.com','apple-relay.apple.com','humb.apple.com',
+    'challenges.cloudflare.com','api.mch.weixin.qq.com','openapi.alipay.com'})
+assert all(safe(h) for h in hosts) and 1600<len(hosts)<15000
+previous = set(re.findall(r'^DOMAIN,([^,]+),REJECT$',
+    Path('AdBlockLite.sgmodule').read_text(), re.M))
+if len(previous.symmetric_difference(hosts)) > len(previous)*0.20:
+    raise ValueError('Change exceeds 20%, review upstream lists before publication')
 rules=['DOMAIN,'+h+',REJECT' for h in hosts]
 print(len(hosts), 'hosts;',len(protected),'protected entries')
 for stash in [True,False]:
-    header=('name: 轻量去广告\ndesc: 精确匹配广告主机\nrules:\n' if stash else
-            '#!name=轻量去广告\n#!desc=精确匹配广告主机\n\n[Rule]\n')
+    header=('name: 综合去广告\ndesc: 精确匹配广告主机，排除已知 AI 与支付服务\nrules:\n' if stash else
+            '#!name=综合去广告\n#!desc=精确匹配广告主机，排除已知 AI 与支付服务\n\n[Rule]\n')
     ext='stoverride' if stash else 'sgmodule'
     Path('AdBlockLite.'+ext).write_text(header+'# Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-AdBlock/tree/main/notices\n'+''.join(('  - ' if stash else '')+r+'\n' for r in rules))
