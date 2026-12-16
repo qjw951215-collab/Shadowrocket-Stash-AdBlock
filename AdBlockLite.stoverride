@@ -3384,6 +3384,7 @@ rules:
   - DOMAIN,ads3-normal-hl.zijieapi.com,REJECT
   - DOMAIN,ads3-normal-lf.zijieapi.com,REJECT
   - DOMAIN,ads3-normal-lq.zijieapi.com,REJECT
+  - DOMAIN,ads3-normal-xh.zijieapi.com,REJECT
   - DOMAIN,ads3-normal.zijieapi.com,REJECT
   - DOMAIN,ads3.advance.net,REJECT
   - DOMAIN,ads3.adviad.com,REJECT
@@ -3427,9 +3428,13 @@ rules:
   - DOMAIN,ads48.console.adtarget.com.tr,REJECT
   - DOMAIN,ads5-adnow.com,REJECT
   - DOMAIN,ads5-noneu.truecaller.com,REJECT
+  - DOMAIN,ads5-normal-hj.zijieapi.com,REJECT
   - DOMAIN,ads5-normal-hl.zijieapi.com,REJECT
+  - DOMAIN,ads5-normal-jj.zijieapi.com,REJECT
   - DOMAIN,ads5-normal-lf.zijieapi.com,REJECT
   - DOMAIN,ads5-normal-lq.zijieapi.com,REJECT
+  - DOMAIN,ads5-normal-xh.zijieapi.com,REJECT
+  - DOMAIN,ads5-normal-zjg.zijieapi.com,REJECT
   - DOMAIN,ads5-normal.zijieapi.com,REJECT
   - DOMAIN,ads5.advance.net,REJECT
   - DOMAIN,ads5.console.adtarget.com.tr,REJECT
@@ -7021,6 +7026,7 @@ rules:
   - DOMAIN,p0h1nfzc2.com,REJECT
   - DOMAIN,p0m1qlvawp.com,REJECT
   - DOMAIN,p1-ad.adukwai.com,REJECT
+  - DOMAIN,p1-be-pack-sign.pglstatp-toutiao.com,REJECT
   - DOMAIN,p1-lm.adkwai.com,REJECT
   - DOMAIN,p1.360soucha.com,REJECT
   - DOMAIN,p1.adkwai.com,REJECT
@@ -7030,14 +7036,17 @@ rules:
   - DOMAIN,p16-ad.byteoversea.com,REJECT
   - DOMAIN,p1oo54kz6d.com,REJECT
   - DOMAIN,p2-ad.adukwai.com,REJECT
+  - DOMAIN,p2-be-pack-sign.pglstatp-toutiao.com,REJECT
   - DOMAIN,p2-lm.adkwai.com,REJECT
   - DOMAIN,p3-ad-sign.byteimg.com,REJECT
   - DOMAIN,p3-ad-sign.byteimg.com.queniusy.com,REJECT
   - DOMAIN,p3-ad.adukwai.com,REJECT
+  - DOMAIN,p3-be-pack-sign.pglstatp-toutiao.com,REJECT
   - DOMAIN,p3-lm.adkwai.com,REJECT
   - DOMAIN,p3.adkwai.com,REJECT
   - DOMAIN,p3bqgc0pi.com,REJECT
   - DOMAIN,p4-ad.adukwai.com,REJECT
+  - DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com,REJECT
   - DOMAIN,p4dt2-0pwq8.ads.tremorhub.com,REJECT
   - DOMAIN,p4dt2-4nrdw.ads.tremorhub.com,REJECT
   - DOMAIN,p4dt2-8d2sv.ads.tremorhub.com,REJECT
@@ -7047,10 +7056,12 @@ rules:
   - DOMAIN,p4dt2-scyd6.ads.tremorhub.com,REJECT
   - DOMAIN,p4dt2-uma55.ads.tremorhub.com,REJECT
   - DOMAIN,p5-ad.adukwai.com,REJECT
+  - DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com,REJECT
   - DOMAIN,p5doaulee2.com,REJECT
   - DOMAIN,p5jrngqnp.com,REJECT
   - DOMAIN,p5regbg09.com,REJECT
   - DOMAIN,p6-ad-sign.byteimg.com,REJECT
+  - DOMAIN,p6-be-pack-sign.pglstatp-toutiao.com,REJECT
   - DOMAIN,p66-ad.adkwai.com,REJECT
   - DOMAIN,p6kw8oizo.com,REJECT
   - DOMAIN,p78vz5tcho.com,REJECT
@@ -7079,6 +7090,7 @@ rules:
   - DOMAIN,pangolin-sdk-toutiao-b.com,REJECT
   - DOMAIN,pangolin-sdk-toutiao.com,REJECT
   - DOMAIN,pangolin-sdk-toutiao1.com,REJECT
+  - DOMAIN,pangolin.snssdk.com,REJECT
   - DOMAIN,par.vip.prod.criteo.com,REJECT
   - DOMAIN,par.vip.prod.criteo.net,REJECT
   - DOMAIN,partner-ads.com,REJECT
@@ -8005,7 +8017,10 @@ rules:
   - DOMAIN,services1.adtech.us,REJECT
   - DOMAIN,serving.ad.org.vn,REJECT
   - DOMAIN,sf-ads.io,REJECT
+  - DOMAIN,sf1-be-pack.pglstatp-toutiao.com,REJECT
+  - DOMAIN,sf3-be-pack.pglstatp-toutiao.com,REJECT
   - DOMAIN,sf5yzh4yqz.com,REJECT
+  - DOMAIN,sf6-be-pack.pglstatp-toutiao.com,REJECT
   - DOMAIN,sfajs30mmk.com,REJECT
   - DOMAIN,sfp-adserver-cdn.sharethrough.com,REJECT
   - DOMAIN,sg-match.taboola.com,REJECT
@@ -8656,16 +8671,20 @@ rules:
   - DOMAIN,v1.19purify.com,REJECT
   - DOMAIN,v1.phb123.com,REJECT
   - DOMAIN,v1.wphonelife.com,REJECT
+  - DOMAIN,v11-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v13-reading-ad.qznovelvod.com,REJECT
   - DOMAIN,v16-ad.byteoversea.com,REJECT
   - DOMAIN,v2-ad.video.yximgs.com,REJECT
   - DOMAIN,v2.api.adflex.vn,REJECT
   - DOMAIN,v2.chartboost.com,REJECT
   - DOMAIN,v2.gdt.qq.com,REJECT
   - DOMAIN,v2.yieldlove-ad-serving.net,REJECT
+  - DOMAIN,v26-reading-ad.qznovelvod.com,REJECT
   - DOMAIN,v2e5kim4o.com,REJECT
   - DOMAIN,v2mi.gdt.qq.com,REJECT
   - DOMAIN,v3-ad.video.yximgs.com,REJECT
   - DOMAIN,v3-ads-st-vcdn.anthill.vn,REJECT
+  - DOMAIN,v3-reading-ad.qznovelvod.com,REJECT
   - DOMAIN,v3.gdt.qq.com,REJECT
   - DOMAIN,v3ekghfm2l.com,REJECT
   - DOMAIN,v4-ad.adukwai.com,REJECT
@@ -8673,10 +8692,32 @@ rules:
   - DOMAIN,v4r9z-3jgr1.ads.tremorhub.com,REJECT
   - DOMAIN,v4r9z-fjydq.ads.tremorhub.com,REJECT
   - DOMAIN,v5-ad.adukwai.com,REJECT
+  - DOMAIN,v5-bd-daily-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-daily-cm-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-dj-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-ex-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se-bjtc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se-ex-mc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se-gddgtc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se-jltc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se-sjy-daily-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se-yz-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se-zjnbtc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se2-bjtc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v5-se2-gddgtc-reading-ad.qznovelvod.com,REJECT
   - DOMAIN,v533u5akce.com,REJECT
+  - DOMAIN,v6-daily-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v6-reading-ad.qznovelvod.com,REJECT
   - DOMAIN,v62hjyw4o.com,REJECT
   - DOMAIN,v6ii.gdt.qq.com,REJECT
   - DOMAIN,v7mf6q1mx.com,REJECT
+  - DOMAIN,v9-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v95-aw-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v95-se-zjwztc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v95-ynkmtc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v95-zjjx2tc-reading-ad.qznovelvod.com,REJECT
+  - DOMAIN,v96-reading-ad.qznovelvod.com,REJECT
   - DOMAIN,va.us.criteo.com,REJECT
   - DOMAIN,va.us.criteo.net,REJECT
   - DOMAIN,va1.vip.prod.criteo.com,REJECT

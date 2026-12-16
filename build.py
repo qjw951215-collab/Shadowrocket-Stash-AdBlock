@@ -83,11 +83,26 @@ for h in set.union(*sources, away, steven):
     if (ad.search(h) and votes>=2) or (mobile.search(h) and votes>=3) or (
             h in china and votes>=4 and (h in guard or h in light)):
         selected.add(h)
+# Reviewed host families. Emit exact matches only, never the shared CDN suffix.
+video_ads = re.compile(r'v[0-9]+(?:-[a-z0-9]+)*-reading-ad\.qznovelvod\.com')
+shared_ads = re.compile(
+    r'(?:ads[0-9]+-normal(?:-[a-z0-9]+)?\.zijieapi\.com|pangolin\.snssdk\.com|'
+    r'p[0-9]+-ad-sign\.byteimg\.com|(?:p[0-9]+-be-pack-sign|sf[0-9]+-be-pack|'
+    r'lf[0-9]+-ad-union-sdk)\.pglstatp-toutiao\.com)')
+candidates = set.union(*sources)
+video = {h for h in candidates if video_ads.fullmatch(h) and safe(h)}
+shared = {h for h in candidates if shared_ads.fullmatch(h) and safe(h)}
+assert 1 <= len(video) <= 150 and 1 <= len(shared) <= 150
+print('Reading ads:', len(video), 'shared ads:', len(shared))
+selected.update(video | shared)
 hosts = sorted(selected | {h for h in base if safe(h)})
 assert not any(covers(h, protected) for h in hosts)
 assert not set(hosts).intersection({'ad.abchina.com', 'adcdn.pingan.com', 'ad.10010.com',
     'api.openai.com','guzzoni.apple.com','apple-relay.apple.com','humb.apple.com',
     'challenges.cloudflare.com','api.mch.weixin.qq.com','openapi.alipay.com'})
+assert not any(h.endswith('.qznovelvod.com') and not video_ads.fullmatch(h) for h in hosts)
+assert not set(hosts) & {'qznovelvod.com','byteimg.com','zijieapi.com','wukong.com',
+                         'www.wukong.com','snssdk.com','fqnovel.com','hongguoduanju.com'}
 assert all(safe(h) for h in hosts) and 1600<len(hosts)<15000
 previous = set(re.findall(r'^DOMAIN,([^,]+),REJECT$',
     Path('AdBlockLite.sgmodule').read_text(), re.M))
