@@ -6145,6 +6145,7 @@ rules:
   - DOMAIN,in.adserver.yahoo.com,REJECT
   - DOMAIN,in.analytics.glance.inmobi.com,REJECT
   - DOMAIN,in.api.glance.inmobi.com,REJECT
+  - DOMAIN,inari.iad-03.braze.com,REJECT
   - DOMAIN,incubation95.top,REJECT
   - DOMAIN,index-winners-ap-southeast-1-rtb.adroll.com,REJECT
   - DOMAIN,index-winners-eu-west-1-rtb.adroll.com,REJECT
@@ -9105,6 +9106,7 @@ rules:
   - DOMAIN,xkverkik38.com,REJECT
   - DOMAIN,xl-ads.com,REJECT
   - DOMAIN,xlljnxnyhrprhw.com,REJECT
+  - DOMAIN,xlppzplwridpru.com,REJECT
   - DOMAIN,xmggucgmy.com,REJECT
   - DOMAIN,xml-eu-v4.high-on-ads.com,REJECT
   - DOMAIN,xml-eu.high-on-ads.com,REJECT
