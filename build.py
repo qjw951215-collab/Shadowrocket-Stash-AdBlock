@@ -110,8 +110,13 @@ if len(previous.symmetric_difference(hosts)) > len(previous)*0.20:
     raise ValueError('Change exceeds 20%, review upstream lists before publication')
 rules=['DOMAIN,'+h+',REJECT' for h in hosts]
 print(len(hosts), 'hosts;',len(protected),'protected entries')
+icon = 'https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/assets/adblock.png'
+metadata = {'name': '综合去广告', 'desc': '精确匹配广告主机，排除已知 AI 与支付服务',
+            'category': '广告拦截', 'icon': icon}
 for stash in [True,False]:
-    header=('name: 综合去广告\ndesc: 精确匹配广告主机，排除已知 AI 与支付服务\nrules:\n' if stash else
-            '#!name=综合去广告\n#!desc=精确匹配广告主机，排除已知 AI 与支付服务\n\n[Rule]\n')
+    if stash:
+        header = ''.join(f'{k}: {v}\n' for k,v in metadata.items()) + 'rules:\n'
+    else:
+        header = ''.join(f'#!{k}={v}\n' for k,v in metadata.items()) + '\n[Rule]\n'
     ext='stoverride' if stash else 'sgmodule'
     Path('AdBlockLite.'+ext).write_text(header+'# Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-AdBlock/tree/main/notices\n'+''.join(('  - ' if stash else '')+r+'\n' for r in rules))

@@ -1,5 +1,7 @@
 #!name=综合去广告
 #!desc=精确匹配广告主机，排除已知 AI 与支付服务
+#!category=广告拦截
+#!icon=https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/assets/adblock.png
 
 [Rule]
 # Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-AdBlock/tree/main/notices
