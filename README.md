@@ -1,8 +1,33 @@
 # Stash 与 Shadowrocket 综合去广告
 
-两款应用使用同一份广告域名清单。保留原有 AI 配置，按应用选用一个链接。
+适合想减少网页横幅、应用开屏和游戏插屏广告的用户。Stash 和 Shadowrocket 使用同一份清单，**无需安装证书或开启 HTTPS 解密**。可与现有 AI 分流配置一起使用。
 
-## Stash 远程覆写
+## 可以减少哪些广告
+
+只有广告请求的完整域名命中清单时，客户端才会拒绝连接。下表列出实际收录的主机，平台名称用于说明广告来源，具体效果取决于应用版本和投放方式。
+
+| 使用场景 | 可能减少的内容 | 清单中的域名示例 |
+| --- | --- | --- |
+| 国内网页 | 百度联盟横幅、页面广告位 | `cpro.baidu.com`、`pos.baidu.com` |
+| 国内应用 | 百度移动广告、腾讯优量汇提供的部分开屏和插屏广告 | `mobads.baidu.com`、`mi.gdt.qq.com` |
+| 手机系统与音频应用 | 部分小米、喜马拉雅广告请求 | `api.ad.xiaomi.com`、`adse.ximalaya.com` |
+| 海外网页 | Google 展示广告、DoubleClick 广告素材 | `pagead2.googlesyndication.com`、`googleads.g.doubleclick.net` |
+| 应用与手游 | Unity Ads、AppLovin 等平台的插屏和激励视频 | `adserver.unityads.unity3d.com`、`ads.applovin.com` |
+| 广告竞价与统计 | 部分广告位竞价、点击跟踪和投放日志 | `ads.pubmatic.com`、`mobads-logs.baidu.com` |
+
+## 哪些广告可能仍会出现
+
+- **视频贴片和信息流广告**：YouTube、爱奇艺、腾讯视频、抖音和快手等应用可能通过同一域名提供广告和正常内容，域名规则无法稳定区分。
+- **应用自带的推广**：本地缓存的开屏图、会员提示、主播口播和内置推广可能照常出现。
+- **空白广告位和倒计时**：拦截网络请求不会修改页面布局，也不会自动点击跳过广告。
+
+**靠看广告领取游戏奖励时**，请注意激励视频也可能被拦截，导致奖励无法领取。需要时可暂时关闭「综合去广告」。
+
+## 选择对应客户端的订阅
+
+只需添加自己使用的版本，保留原有节点和主配置。
+
+### Stash 远程覆写
 
 在「覆写 → ＋」从 URL 添加，保存并启用，使用规则模式。无需添加策略组。
 
@@ -10,7 +35,7 @@
 https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/AdBlockLite.stoverride
 ~~~
 
-## Shadowrocket 模块
+### Shadowrocket 模块
 
 在「配置 → 模块 → ＋」单独添加下方地址，启用后使用「配置」路由。
 
@@ -18,9 +43,11 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/AdB
 https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-AdBlock/main/AdBlockLite.sgmodule
 ~~~
 
-## 使用范围
+## 如何确认生效或排查误拦
 
-使用完整域名拦截部分国内外网页、应用、开屏与游戏广告。无需安装证书或解密 HTTPS。同域视频和信息流广告可能仍会出现。若奖励视频或其他功能异常，先单独停用去广告再测试。
+1. 启用后重新打开目标应用，在客户端连接记录里查看广告域名是否命中 `REJECT`。可在[完整清单](AdBlockLite.sgmodule)中搜索具体域名。
+2. 如果登录、支付、Siri 或 ChatGPT 扩展异常，保持节点和其他配置不变，只停用「综合去广告」再试一次。
+3. 若停用后恢复，请在 [Issues](https://github.com/qjw951215-collab/Shadowrocket-AdBlock/issues) 提供客户端、应用名称、异常步骤和被拦截的域名。请勿上传账号、完整请求链接或订阅密钥。
 
 ## 更新与保护范围
 
