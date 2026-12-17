@@ -1,7 +1,21 @@
 name: 综合去广告
-desc: 精确匹配广告主机，排除已知 AI 与支付服务
+desc: 域名拦截无需证书，五款应用开屏过滤需 HTTPS 解密
 category: 广告拦截
 icon: https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/assets/adblock.png
+# https://github.com/app2smile/rules/blob/master/module/zhihu.sgmodule
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rewrite/Stash/Advertising/Advertising.stoverride
+http:
+  mitm:
+    - api.zhihu.com
+    - sdkapp.uve.weibo.com
+    - acs.m.taobao.com
+    - newclient.map.baidu.com
+  rewrite:
+    - '^https://api\.zhihu\.com/commercial_api/real_time_launch_v2([/?]|$) - reject'  # 知乎
+    - '^https://sdkapp\.uve\.weibo\.com/[^?]*\?([^&]*&)*sub_ad_type=splash(&|$) - reject'  # 微博
+    - '^https://acs\.m\.taobao\.com/gw/mtop\.alibaba\.advertisementservice\.getadv([/?]|$) - reject'  # 淘宝
+    - '^https://acs\.m\.taobao\.com/gw/mtop\.taobao\.idle\.home\.welcome([/?]|$) - reject'  # 闲鱼
+    - '^https://newclient\.map\.baidu\.com/client/phpui2/?\?([^&]*&)*qt=ads(&|$) - reject'  # 百度地图
 rules:
 # Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main/notices
   - DOMAIN,003store.com,REJECT
