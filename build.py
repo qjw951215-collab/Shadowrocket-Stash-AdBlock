@@ -1,4 +1,4 @@
-"""Build exact-host subscriptions. Usage: python3 build.py"""
+"""Build exact-host and HTTPS subscriptions. Usage: python3 build.py"""
 from pathlib import Path
 import re
 from urllib.request import urlopen
@@ -39,17 +39,18 @@ bankcomm.com cmbchina.com cmbc.com.cn psbc.com spdb.com.cn cib.com.cn cgbchina.c
 citicbank.com pingan.com pingan.com.cn hxb.com.cn bankofbeijing.com.cn 95599.cn
 chase.com citi.com hsbc.com bankofamerica.com wellsfargo.com discover.com americanexpress.com
 
+apple-relay.com apple-mapkit.com apple.news siri.com
 apple.com apple.cn apple.com.cn apple-dns.net apple-cloudkit.com aaplimg.com mzstatic.com
 icloud.com icloud.com.cn icloud-content.com icloudcdn.com me.com mac.com cdn-apple.com
 cloudflare.com cloudflare.net fastly.net fastly-edge.com akamaized.net akamai.net akamaiedge.net
-openai.com openai.org chatgpt.com chat.com oaistatic.com oaistatsig.com oaiusercontent.com
+openai.com openai.org chatgpt.com chat.com oai.com oai.live chatgptusercontent.com openaiapi-site.azureedge.net oaistatic.com oaistatsig.com oaiusercontent.com
 openaimerge.com auth0.com workos.com workoscdn.com stripe.com stripe.network hcaptcha.com
 recaptcha.net arkoselabs.com sentry.io datadoghq.com intercom.io intercomcdn.com sendgrid.net
 ads.google.com accounts.google.com googleapis.com gstatic.com googleusercontent.com microsoftonline.com live.com
 amazonaws.com cloudfront.net azureedge.net windows.net appspot.com github.com githubusercontent.com
 """.split())
 for path in ['Shadowrocket-AI/main/AppleAI.sgmodule','Apple-ai/main/AppleAI.stoverride','Apple-ai/main/AppleIntelligence.yaml']:
-    names = re.findall(r'DOMAIN(?:-SUFFIX)?,([a-z0-9.-]+)',fetch('qjw951215-collab/'+path))
+    names = re.findall(r'domain(?:-suffix)?,([a-z0-9.-]+)', fetch('qjw951215-collab/'+path).lower())
     assert len(names) >= (2 if path.endswith("stoverride") else 20)
     protected.update(names)
 base=set(Path('base.txt').read_text().splitlines())
@@ -95,6 +96,18 @@ shared = {h for h in candidates if shared_ads.fullmatch(h) and safe(h)}
 assert 1 <= len(video) <= 150 and 1 <= len(shared) <= 150
 print('Reading ads:', len(video), 'shared ads:', len(shared))
 selected.update(video | shared)
+# Only exact names found in the source lists, never entire SDK suffixes.
+assets = {'adstatic.zhihu.com', 'adimg.uve.weibo.com', 'bootpreload.uve.weibo.com',
+          'ad.browser.qq.com', 'admob.xiaomi.com'}
+networks = {'anythinktech.com', 'sigmob.cn', 'tanx.com', 'domob.cn',
+            'adkwai.com', 'adsmoloco.com', 'supersonicads.com', 'chartboost.com',
+            'mintegral.com', 'ironsrc.com', 'pangle.io'}
+for h in candidates:
+    if h in assets or (h not in networks and covers(h, networks)
+            and sum(covers(h, src) for src in sources) >= 2
+            and not h.startswith(('www.', 'support.', 'help.', 'docs.', 'developer.'))):
+        if safe(h) and len(h) <= 253:
+            selected.add(h)
 hosts = sorted(selected | {h for h in base if safe(h)})
 assert not any(covers(h, protected) for h in hosts)
 assert not set(hosts).intersection({'ad.abchina.com', 'adcdn.pingan.com', 'ad.10010.com',
@@ -113,26 +126,32 @@ print(len(hosts), 'hosts;',len(protected),'protected entries')
 icon = 'https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/assets/adblock.png'
 metadata = {'name': '综合去广告', 'desc': '精确匹配广告主机，排除已知 AI 与支付服务',
             'category': '广告拦截', 'icon': icon}
-splash = r"""# https://github.com/app2smile/rules/blob/master/module/zhihu.sgmodule
+# https://github.com/app2smile/rules/blob/master/module/zhihu.sgmodule
 # https://github.com/blackmatrix7/ios_rule_script/blob/master/rewrite/Stash/Advertising/Advertising.stoverride
-http:
-  mitm:
-    - api.zhihu.com
-    - sdkapp.uve.weibo.com
-    - acs.m.taobao.com
-    - newclient.map.baidu.com
-  rewrite:
-    - '^https://api\.zhihu\.com/commercial_api/real_time_launch_v2([/?]|$) - reject'  # 知乎
-    - '^https://sdkapp\.uve\.weibo\.com/[^?]*\?([^&]*&)*sub_ad_type=splash(&|$) - reject'  # 微博
-    - '^https://acs\.m\.taobao\.com/gw/mtop\.alibaba\.advertisementservice\.getadv([/?]|$) - reject'  # 淘宝
-    - '^https://acs\.m\.taobao\.com/gw/mtop\.taobao\.idle\.home\.welcome([/?]|$) - reject'  # 闲鱼
-    - '^https://newclient\.map\.baidu\.com/client/phpui2/?\?([^&]*&)*qt=ads(&|$) - reject'  # 百度地图
-"""
+endpoints = [
+    ('api.zhihu.com', r'commercial_api/real_time_launch_v2([/?]|$)'),  # 知乎
+    ('sdkapp.uve.weibo.com', r'[^?]*\?([^&]*&)*sub_ad_type=splash(&|$)'),  # 微博
+    ('acs.m.taobao.com', r'gw/mtop\.alibaba\.advertisementservice\.getadv([/?]|$)'),  # 淘宝
+    ('acs.m.taobao.com', r'gw/mtop\.taobao\.idle\.home\.welcome([/?]|$)'),  # 闲鱼
+    ('newclient.map.baidu.com', r'client/phpui2/?\?([^&]*&)*qt=ads(&|$)'),  # 百度地图
+    ('sdkapp.uve.weibo.com', r'interface/sdk/actionad\.php([?]|$)'),
+]
+mitm = list(dict.fromkeys(h for h, _ in endpoints))
+assert all(safe(h) and h not in hosts for h in mitm)
+patterns = ['^https://' + re.escape(h) + '/' + path for h, path in endpoints]
+for pattern in patterns:
+    re.compile(pattern)
+metadata['desc'] = '域名拦截无需证书，五款应用接口过滤需 HTTPS 解密'
+splash = ('http:\n  mitm:\n' + ''.join(f'    - {h}\n' for h in mitm)
+          + '  rewrite:\n' + ''.join(f"    - '{p} - reject'\n" for p in patterns))
+module = ('\n[URL Rewrite]\n' + ''.join(f'{p} - reject\n' for p in patterns)
+          + '\n[MITM]\nhostname = %APPEND% ' + ', '.join(mitm) + '\n')
 for stash in [True,False]:
     if stash:
-        stash_metadata = dict(metadata, desc='域名拦截无需证书，五款应用开屏过滤需 HTTPS 解密')
-        header = ''.join(f'{k}: {v}\n' for k,v in stash_metadata.items()) + splash + 'rules:\n'
+        header = ''.join(f'{k}: {v}\n' for k,v in metadata.items()) + splash + 'rules:\n'
     else:
         header = ''.join(f'#!{k}={v}\n' for k,v in metadata.items()) + '\n[Rule]\n'
     ext='stoverride' if stash else 'sgmodule'
-    Path('AdBlockLite.'+ext).write_text(header+'# Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main/notices\n'+''.join(('  - ' if stash else '')+r+'\n' for r in rules))
+    Path('AdBlockLite.'+ext).write_text(header+'# Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main/notices\n'+''.join(('  - ' if stash else '')+r+'\n' for r in rules)
+        + ('' if stash else module))
+

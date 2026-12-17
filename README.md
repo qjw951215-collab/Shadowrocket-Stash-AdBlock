@@ -41,19 +41,6 @@
 https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.stoverride
 ~~~
 
-#### Stash 开屏过滤（实验性）
-
-刷新上方原订阅即可获取知乎、微博、淘宝、闲鱼和百度地图的五条接口规则。无需再叠加 Splash.stoverride。未做真机验证，缓存广告和新版接口可能仍会显示。
-
-使用接口过滤需在 Stash 中开启 HTTPS 解密并安装、信任自己生成的证书。已开启解密的用户请注意，刷新后以下主机的正常请求也会经过本机解密，只有匹配规则的请求会被拒绝。
-
-- 知乎 `api.zhihu.com`
-- 微博 `sdkapp.uve.weibo.com`
-- 淘宝和闲鱼 `acs.m.taobao.com`
-- 百度地图 `newclient.map.baidu.com`
-
-若出现连接、登录或支付异常，可关闭 HTTPS 解密后重试，域名拦截仍有效。接口参考 [app2smile](https://github.com/app2smile/rules/blob/master/module/zhihu.sgmodule) 和 [blackmatrix7](https://github.com/blackmatrix7/ios_rule_script/blob/master/rewrite/Stash/Advertising/Advertising.stoverride)。
-
 ### Shadowrocket 模块
 
 在「配置 → 模块 → ＋」单独添加下方地址，启用后使用「配置」路由。
@@ -61,6 +48,19 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 ~~~
 https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.sgmodule
 ~~~
+
+## 两端开屏与广告接口过滤（实验性）
+
+刷新对应客户端的原订阅即可获取知乎、微博、淘宝、闲鱼和百度地图的六条接口规则。无需再叠加 Splash.stoverride。未做真机验证，缓存广告和新版接口可能仍会显示。
+
+使用接口过滤需在所用客户端中开启 HTTPS 解密并安装、信任自己生成的证书。已开启解密的用户请注意，刷新后以下主机的正常请求也会经过本机解密，只有匹配规则的请求会被拒绝。
+
+- 知乎 `api.zhihu.com`
+- 微博 `sdkapp.uve.weibo.com`
+- 淘宝和闲鱼 `acs.m.taobao.com`
+- 百度地图 `newclient.map.baidu.com`
+
+若出现连接、登录或支付异常，可关闭 HTTPS 解密后重试，域名拦截仍有效。接口参考 [app2smile](https://github.com/app2smile/rules/blob/master/module/zhihu.sgmodule) 和 [blackmatrix7](https://github.com/blackmatrix7/ios_rule_script/blob/master/rewrite/Stash/Advertising/Advertising.stoverride)。
 
 ## 如何确认生效或排查误拦
 
@@ -74,9 +74,9 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 
 计划每天北京时间 05:47 检查七个来源。GitHub 定时任务可能延迟，公开仓库连续 60 天无活动后可能暂停。客户端需要刷新覆写或模块才能获取新版。旧链接继续有效。
 
-- 红果广告视频与字节广告平台的指定主机格式单独筛选，至少需一个域名来源收录，并通过保护检查。其他候选主机按来源去重计票。常见广告名称至少需两个来源，扩展特征至少三个，其他 EasyList China 主机至少四个且须出现在 AdGuard 或 HaGeZi 的域名清单中。各项目可能共用上游。原始 30 条规则另行保留，也须通过保护检查。
+- 红果广告视频与字节广告平台的指定主机格式单独筛选，至少需一个域名来源收录，并通过保护检查。知乎、微博、QQ 浏览器和小米的指定广告主机需至少一个来源收录。Tanx、Sigmob、AnyThink 等广告平台的子域名可由两个来源共同确认，仍按完整主机名拦截。其他候选主机按来源去重计票。常见广告名称至少需两个来源，扩展特征至少三个，其他 EasyList China 主机至少四个且须出现在 AdGuard 或 HaGeZi 的域名清单中。各项目可能共用上游。原始 30 条规则另行保留，也须通过保护检查。
 - 自动收集部分仅采用可表示为域名的规则，不执行第三方脚本。排除整域例外。网页路径、特定站点例外和元素隐藏规则无法在此模式下实现。
-- 只读检查两套 AI 订阅，排除已知 Siri、iCloud、OpenAI、登录验证及部分微信支付、支付宝、银行服务域名。不会更改已有节点和路由。未知服务仍可能被误拦。
+- 对域名拦截和 HTTPS 解密名单均执行保护检查，只读检查两套 AI 订阅，排除已知 Siri、iCloud、OpenAI、登录验证及部分微信支付、支付宝、银行服务域名。不会更改已有节点和路由。未知服务仍可能被误拦。
 - 下载失败、校验失败或增删总量超过上版 20% 时不发布。维护者可检查 Actions 日志后手动重跑。
 
 ## 来源与许可
