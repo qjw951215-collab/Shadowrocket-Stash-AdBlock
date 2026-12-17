@@ -21,6 +21,7 @@ rules:
   - DOMAIN,007bq3y7e5.com,REJECT
   - DOMAIN,00k456wyh.com,REJECT
   - DOMAIN,011qt7cln.com,REJECT
+  - DOMAIN,0127.adsame.com,REJECT
   - DOMAIN,0171pjx5q.com,REJECT
   - DOMAIN,01wgskp9y3.com,REJECT
   - DOMAIN,02exl1ql2l.com,REJECT
@@ -140,6 +141,7 @@ rules:
   - DOMAIN,104i5bbzs.com,REJECT
   - DOMAIN,11.96131.com.cn,REJECT
   - DOMAIN,11.yiqig.cn,REJECT
+  - DOMAIN,114study.adsame.com,REJECT
   - DOMAIN,11fkkw8h3i.com,REJECT
   - DOMAIN,11vmzjiup.com,REJECT
   - DOMAIN,12.cookcai.com,REJECT
@@ -835,6 +837,7 @@ rules:
   - DOMAIN,a.adtechus.com,REJECT
   - DOMAIN,a.api.ad-locus.com,REJECT
   - DOMAIN,a.applovin.com,REJECT
+  - DOMAIN,a.applvn.com,REJECT
   - DOMAIN,a.baidinet.com,REJECT
   - DOMAIN,a.baomihua.com,REJECT
   - DOMAIN,a.bf-ad.net,REJECT
@@ -847,6 +850,7 @@ rules:
   - DOMAIN,a.exam58.com,REJECT
   - DOMAIN,a.hbf23.cn,REJECT
   - DOMAIN,a.huocheba.com,REJECT
+  - DOMAIN,a.img.static.youmi.net,REJECT
   - DOMAIN,a.imgso.cn,REJECT
   - DOMAIN,a.llysc.cn,REJECT
   - DOMAIN,a.lz13.cn,REJECT
@@ -885,6 +889,7 @@ rules:
   - DOMAIN,a1.bookapka.com,REJECT
   - DOMAIN,a1.cyyangqiguan.com,REJECT
   - DOMAIN,a1.firefoxchina.cn,REJECT
+  - DOMAIN,a1.img.static.youmi.net,REJECT
   - DOMAIN,a1.lshou.com,REJECT
   - DOMAIN,a1.sumiaowang.com,REJECT
   - DOMAIN,a1.syfj.net,REJECT
@@ -961,9 +966,11 @@ rules:
   - DOMAIN,a1726.casalemedia.com,REJECT
   - DOMAIN,a2.adform.net,REJECT
   - DOMAIN,a2.chartboost.com,REJECT
+  - DOMAIN,a2.img.static.youmi.net,REJECT
   - DOMAIN,a2.xinhuanet.com,REJECT
   - DOMAIN,a2put.chinaz.com,REJECT
   - DOMAIN,a2qdbb2eoa.com,REJECT
+  - DOMAIN,a3.img.static.youmi.net,REJECT
   - DOMAIN,a3.jandan.net,REJECT
   - DOMAIN,a3409.casalemedia.com,REJECT
   - DOMAIN,a3426.casalemedia.com,REJECT
@@ -2028,6 +2035,7 @@ rules:
   - DOMAIN,additional59.top,REJECT
   - DOMAIN,ade.googlesyndication.com,REJECT
   - DOMAIN,adengine.rt.ru,REJECT
+  - DOMAIN,adexp.liftoff.io,REJECT
   - DOMAIN,adf.dahe.cn,REJECT
   - DOMAIN,adf.ero-advertising.com,REJECT
   - DOMAIN,adfill.adview.cn,REJECT
@@ -3487,6 +3495,7 @@ rules:
   - DOMAIN,ads8.fpt.vn,REJECT
   - DOMAIN,ads80.com,REJECT
   - DOMAIN,adsafeprotected.com,REJECT
+  - DOMAIN,adsamer.adsame.com,REJECT
   - DOMAIN,adsances.ero-advertising.com,REJECT
   - DOMAIN,adsapi.chartbeat.com,REJECT
   - DOMAIN,adsapi.manhuaren.com,REJECT
@@ -4035,8 +4044,10 @@ rules:
   - DOMAIN,af1tsjdta.com,REJECT
   - DOMAIN,aff.adflex.vn,REJECT
   - DOMAIN,affection28.top,REJECT
+  - DOMAIN,afp.adchina.com,REJECT
   - DOMAIN,afp.chinanews.com,REJECT
   - DOMAIN,afs.ero-advertising.com,REJECT
+  - DOMAIN,afs.googleadservices.com,REJECT
   - DOMAIN,afs.googlesyndication.com,REJECT
   - DOMAIN,ag.gbc.criteo.com,REJECT
   - DOMAIN,ag1.zuszw.com,REJECT
@@ -4085,6 +4096,7 @@ rules:
   - DOMAIN,am3ydgq1h.com,REJECT
   - DOMAIN,am5.vip.prod.criteo.com,REJECT
   - DOMAIN,am5.vip.prod.criteo.net,REJECT
+  - DOMAIN,ama.adwo.com,REJECT
   - DOMAIN,amazon-adsystem.amazon.com,REJECT
   - DOMAIN,amazon-adsystem.com,REJECT
   - DOMAIN,ambifpskje.com,REJECT
@@ -4107,6 +4119,7 @@ rules:
   - DOMAIN,analytics.ero-advertising.com,REJECT
   - DOMAIN,analytics.glance.inmobi.com,REJECT
   - DOMAIN,analytics.pangle-ads.com,REJECT
+  - DOMAIN,analytics.rayjump.com,REJECT
   - DOMAIN,and-ads.pulse.weatherbug.net,REJECT
   - DOMAIN,androidads20.adcolony.com,REJECT
   - DOMAIN,androidads20staging.adcolony.com,REJECT
@@ -4125,6 +4138,7 @@ rules:
   - DOMAIN,antyweb.push-ad.com,REJECT
   - DOMAIN,anycast.adnxs.com,REJECT
   - DOMAIN,anycast.dt.adsafeprotected.com,REJECT
+  - DOMAIN,aos.wall.youmi.net,REJECT
   - DOMAIN,aousjfw8z.com,REJECT
   - DOMAIN,ap-southeast-1-ads.yieldmo.com,REJECT
   - DOMAIN,ap-southeast-1.ecs.mb.moatads.com,REJECT
@@ -4163,6 +4177,7 @@ rules:
   - DOMAIN,api.ad.xiaomi.com,REJECT
   - DOMAIN,api.adapi.co.kr,REJECT
   - DOMAIN,api.adcolony.com,REJECT
+  - DOMAIN,api.adfurikun.jp,REJECT
   - DOMAIN,api.ads.newsdigest.jp,REJECT
   - DOMAIN,api.ads.qapla.it,REJECT
   - DOMAIN,api.ads.watchabc.go.com,REJECT
@@ -4176,6 +4191,7 @@ rules:
   - DOMAIN,api.glance.inmobi.com,REJECT
   - DOMAIN,api.iad-05.braze.com,REJECT
   - DOMAIN,api.inmobi.com,REJECT
+  - DOMAIN,api.mobgi.com,REJECT
   - DOMAIN,api.sgp777-ads.vip,REJECT
   - DOMAIN,api.smartnews-ads.com,REJECT
   - DOMAIN,api.ssp.xcultur.com,REJECT
@@ -4187,6 +4203,7 @@ rules:
   - DOMAIN,api16-access-sg.pangle.io,REJECT
   - DOMAIN,api16-access-wf-sg.pangle.io,REJECT
   - DOMAIN,api16-dual-event-sg2.pangle.io,REJECT
+  - DOMAIN,apiconfig.adwo.com,REJECT
   - DOMAIN,apis301.com,REJECT
   - DOMAIN,apiv4.anythinktech.com,REJECT
   - DOMAIN,apk.adflex.vn,REJECT
@@ -4259,6 +4276,7 @@ rules:
   - DOMAIN,askjolene.ero-advertising.com,REJECT
   - DOMAIN,asm2.z1.adserver.com,REJECT
   - DOMAIN,asm3.z1.adserver.com,REJECT
+  - DOMAIN,asp.adsame.com,REJECT
   - DOMAIN,asrxwyud2.com,REJECT
   - DOMAIN,asset.adserver.vrizead.com,REJECT
   - DOMAIN,assets.applovin.com,REJECT
@@ -4285,6 +4303,7 @@ rules:
   - DOMAIN,au.doubleclick.net,REJECT
   - DOMAIN,au.w.inmobi.cn,REJECT
   - DOMAIN,au.w.inmobi.com,REJECT
+  - DOMAIN,au.youmi.net,REJECT
   - DOMAIN,auction-banner.unityads.unity3d.com,REJECT
   - DOMAIN,auction-load.unityads.unity3d.com,REJECT
   - DOMAIN,auction.unityads.unity3d.com,REJECT
@@ -4295,6 +4314,7 @@ rules:
   - DOMAIN,auiopt.unityads.unity3d.com,REJECT
   - DOMAIN,auk8slb.adsafeprotected.com,REJECT
   - DOMAIN,aupixel.adsafeprotected.com,REJECT
+  - DOMAIN,autobild.adsame.com,REJECT
   - DOMAIN,avqb7vrufi.com,REJECT
   - DOMAIN,aw.dw.impact-ad.jp,REJECT
   - DOMAIN,awej1m7rwu.com,REJECT
@@ -4347,6 +4367,7 @@ rules:
   - DOMAIN,ba5la9ccq.com,REJECT
   - DOMAIN,backend-ssp.adstudio.cloud,REJECT
   - DOMAIN,bahpqcq.com,REJECT
+  - DOMAIN,baidu-mipdx.cn.miaozhen.com,REJECT
   - DOMAIN,baidu1.cardbaobao.com,REJECT
   - DOMAIN,baidu1.codejie.net,REJECT
   - DOMAIN,baiducom.bj.bcebos.com,REJECT
@@ -4406,6 +4427,7 @@ rules:
   - DOMAIN,banners1.ero-advertising.com,REJECT
   - DOMAIN,banners2.ero-advertising.com,REJECT
   - DOMAIN,bannevs.ero-advertising.com,REJECT
+  - DOMAIN,baofeng.m.cn.miaozhen.com,REJECT
   - DOMAIN,bapi.adsafeprotected.com,REJECT
   - DOMAIN,barrister85.top,REJECT
   - DOMAIN,bas.boshi.tv,REJECT
@@ -4590,6 +4612,7 @@ rules:
   - DOMAIN,boodper.com,REJECT
   - DOMAIN,bootpreload.uve.weibo.com,REJECT
   - DOMAIN,borh1pxlp.com,REJECT
+  - DOMAIN,botuu.adsame.com,REJECT
   - DOMAIN,bp.adkmob.com,REJECT
   - DOMAIN,bp44bqnvdb.com,REJECT
   - DOMAIN,bp8mct71pn.com,REJECT
@@ -4603,6 +4626,7 @@ rules:
   - DOMAIN,brb3mb25zg.com,REJECT
   - DOMAIN,brnyzr.icu,REJECT
   - DOMAIN,bs-adserver.b-cdn.net,REJECT
+  - DOMAIN,bs.l.qq.com,REJECT
   - DOMAIN,bshhyxoy62.com,REJECT
   - DOMAIN,bslbpb.icu,REJECT
   - DOMAIN,bt1.patexplorer.com,REJECT
@@ -4649,6 +4673,7 @@ rules:
   - DOMAIN,c.casalemedia.com,REJECT
   - DOMAIN,c.domob.cn,REJECT
   - DOMAIN,c.gdt.qq.com,REJECT
+  - DOMAIN,c.l.qq.com,REJECT
   - DOMAIN,c.nuhcpf.com,REJECT
   - DOMAIN,c.tvsou.com,REJECT
   - DOMAIN,c.w.inmobi.com,REJECT
@@ -4661,8 +4686,12 @@ rules:
   - DOMAIN,c1.czcol.cn,REJECT
   - DOMAIN,c166fuy29o.com,REJECT
   - DOMAIN,c2.gdt.qq.com,REJECT
+  - DOMAIN,c2.l.qq.com,REJECT
   - DOMAIN,c2.taboola.com,REJECT
   - DOMAIN,c23811bc8d067cdb4f00f6af2c918f3d.safeframe.googlesyndication.com,REJECT
+  - DOMAIN,c2i-cdn.startappnetwork.com,REJECT
+  - DOMAIN,c2i.startappnetwork.com,REJECT
+  - DOMAIN,c2s.startappnetwork.com,REJECT
   - DOMAIN,c2vodqlmy.com,REJECT
   - DOMAIN,c2y82fkyv.com,REJECT
   - DOMAIN,c3.taboola.com,REJECT
@@ -4694,6 +4723,9 @@ rules:
   - DOMAIN,caesar.iad-03.braze.com,REJECT
   - DOMAIN,cafe-ads-api.daum.net,REJECT
   - DOMAIN,cai75tp.com,REJECT
+  - DOMAIN,caing.adsame.com,REJECT
+  - DOMAIN,caixin.adsame.com,REJECT
+  - DOMAIN,caixinimg.adsame.com,REJECT
   - DOMAIN,call-ad-network-api.marchex.com,REJECT
   - DOMAIN,callosity19.top,REJECT
   - DOMAIN,camellia49.top,REJECT
@@ -4726,6 +4758,7 @@ rules:
   - DOMAIN,caxjro6f0.com,REJECT
   - DOMAIN,cb.alimama.cn,REJECT
   - DOMAIN,cb.baidu.com,REJECT
+  - DOMAIN,cb.l.qq.com,REJECT
   - DOMAIN,cb07whvmx.com,REJECT
   - DOMAIN,cbdm.weathercn.com,REJECT
   - DOMAIN,cbhzxctgm.com,REJECT
@@ -4754,6 +4787,7 @@ rules:
   - DOMAIN,cdn-adn.rayjump.com,REJECT
   - DOMAIN,cdn-ads.thesaigontimes.vn,REJECT
   - DOMAIN,cdn-adtech.com,REJECT
+  - DOMAIN,cdn-api.admost.com,REJECT
   - DOMAIN,cdn-creatives-highwinds-prd.unityads.unity3d.com,REJECT
   - DOMAIN,cdn-f.adsmoloco.com,REJECT
   - DOMAIN,cdn-lb.vungle.akadns.net,REJECT
@@ -4790,6 +4824,7 @@ rules:
   - DOMAIN,cdn1.ad-center.com,REJECT
   - DOMAIN,cdn1.ads.brazzers.com,REJECT
   - DOMAIN,cdn1.ads.contentabc.com,REJECT
+  - DOMAIN,cdn1.inner-active.mobi,REJECT
   - DOMAIN,cdn1.smartadserver.com,REJECT
   - DOMAIN,cdn2.ad-center.com,REJECT
   - DOMAIN,cdn2.adflex.vn,REJECT
@@ -4812,7 +4847,9 @@ rules:
   - DOMAIN,ceres.iad-03.braze.com,REJECT
   - DOMAIN,cf-ads.pinger.com,REJECT
   - DOMAIN,cf.ads.kontextua.com,REJECT
+  - DOMAIN,cf.adxcel.com,REJECT
   - DOMAIN,cf.cdn.inmobi.com,REJECT
+  - DOMAIN,cf8d.stat.gw.youmi.net,REJECT
   - DOMAIN,cfq892pkj.com,REJECT
   - DOMAIN,cfssi03yg3.com,REJECT
   - DOMAIN,cftiqxg3mp.com,REJECT
@@ -4871,6 +4908,7 @@ rules:
   - DOMAIN,click.ad1.ru,REJECT
   - DOMAIN,click.admaster.com.cn,REJECT
   - DOMAIN,click.admedia.com,REJECT
+  - DOMAIN,click.liftoff.io,REJECT
   - DOMAIN,click.speee-ad.jp,REJECT
   - DOMAIN,click.ssp.d2c.ne.jp,REJECT
   - DOMAIN,click.tanx.com,REJECT
@@ -4881,7 +4919,10 @@ rules:
   - DOMAIN,cm.adkmob.com,REJECT
   - DOMAIN,cm.admaster.com.cn,REJECT
   - DOMAIN,cm.baidu.com,REJECT
+  - DOMAIN,cm.cn.miaozhen.com,REJECT
+  - DOMAIN,cm.e.qq.com,REJECT
   - DOMAIN,cm.g.doubleclick.net,REJECT
+  - DOMAIN,cm.l.qq.com,REJECT
   - DOMAIN,cm2.adform.net,REJECT
   - DOMAIN,cm3.adform.net,REJECT
   - DOMAIN,cmm.xmfish.com,REJECT
@@ -4910,6 +4951,7 @@ rules:
   - DOMAIN,complement88.com,REJECT
   - DOMAIN,compress33.top,REJECT
   - DOMAIN,concussion33.top,REJECT
+  - DOMAIN,conde.adsame.com,REJECT
   - DOMAIN,conf.smartnews-ads.com,REJECT
   - DOMAIN,config-ltvp.inmobi.com,REJECT
   - DOMAIN,config.ad-brix.com,REJECT
@@ -4931,6 +4973,7 @@ rules:
   - DOMAIN,containers.dsp.solta.io,REJECT
   - DOMAIN,content-prod3.glance-internal.inmobi.com,REJECT
   - DOMAIN,content.ad,REJECT
+  - DOMAIN,content.adriver.ru,REJECT
   - DOMAIN,convchmp.taboola.com,REJECT
   - DOMAIN,conversions.adaptv.advertising.com,REJECT
   - DOMAIN,convhkmp.taboola.com,REJECT
@@ -4940,6 +4983,7 @@ rules:
   - DOMAIN,cookpad-ads.com,REJECT
   - DOMAIN,corba.adtech.fr,REJECT
   - DOMAIN,corba.adtech.us,REJECT
+  - DOMAIN,corebug.adsame.com,REJECT
   - DOMAIN,cotads.adscale.de,REJECT
   - DOMAIN,coty7m14cr.com,REJECT
   - DOMAIN,cp.7y7.com,REJECT
@@ -5034,6 +5078,7 @@ rules:
   - DOMAIN,d.adroll.com,REJECT
   - DOMAIN,d.adx.io,REJECT
   - DOMAIN,d.applovin.com,REJECT
+  - DOMAIN,d.applvn.com,REJECT
   - DOMAIN,d.dgzj.com,REJECT
   - DOMAIN,d.eu.criteo.com,REJECT
   - DOMAIN,d.gdt.qq.com,REJECT
@@ -5120,6 +5165,7 @@ rules:
   - DOMAIN,dbzolzzy7s.com,REJECT
   - DOMAIN,dc.ads.linkedin.com,REJECT
   - DOMAIN,dc.sigmob.cn,REJECT
+  - DOMAIN,dcci.adsame.com,REJECT
   - DOMAIN,dcdn.adnxs.com,REJECT
   - DOMAIN,dcfxk68sp2.com,REJECT
   - DOMAIN,dcpgdj.icu,REJECT
@@ -5234,6 +5280,9 @@ rules:
   - DOMAIN,dnnxq2b16.com,REJECT
   - DOMAIN,do7gsv4xsf.com,REJECT
   - DOMAIN,dofmwousyu.icu,REJECT
+  - DOMAIN,dolphin-center.adsame.com,REJECT
+  - DOMAIN,dolphin.adsame.com,REJECT
+  - DOMAIN,dolphin1.adsame.com,REJECT
   - DOMAIN,donwgdsqq.com,REJECT
   - DOMAIN,dorgnh.icu,REJECT
   - DOMAIN,doubleclick-cn.net,REJECT
@@ -5299,7 +5348,9 @@ rules:
   - DOMAIN,dsp.youdao.com,REJECT
   - DOMAIN,dsp3.adtelligent.com,REJECT
   - DOMAIN,dspbeacons.error.ihasdsp.inmobi.com,REJECT
+  - DOMAIN,dspimg.adsame.com,REJECT
   - DOMAIN,dspserver.ad.cmvideo.cn,REJECT
+  - DOMAIN,dspwin.adsame.com,REJECT
   - DOMAIN,dsum-sec.casalemedia.com,REJECT
   - DOMAIN,dsum.casalemedia.com,REJECT
   - DOMAIN,dt-percolator-00-dvp-adserving-000-sjc4-prod.rubiconproject.com,REJECT
@@ -5308,6 +5359,7 @@ rules:
   - DOMAIN,dt.webwinkel.ad.nl,REJECT
   - DOMAIN,dtc-adserver-delivery.reviveservers.com,REJECT
   - DOMAIN,dtdjhb.icu,REJECT
+  - DOMAIN,dts.akamai.startappexchange.com,REJECT
   - DOMAIN,dtta.ero-advertising.com,REJECT
   - DOMAIN,dtvc.adsafeprotected.com,REJECT
   - DOMAIN,du1.bbdj.com,REJECT
@@ -5352,6 +5404,7 @@ rules:
   - DOMAIN,e-prod-alb-e-us-east-1.adzerk.net,REJECT
   - DOMAIN,e.ad.xiaomi.com,REJECT
   - DOMAIN,e.ads.cn.miaozhen.com,REJECT
+  - DOMAIN,e.cn.miaozhen.com,REJECT
   - DOMAIN,e.de.inmobi.com,REJECT
   - DOMAIN,e.domob.cn,REJECT
   - DOMAIN,e1wluazgt.com,REJECT
@@ -5365,12 +5418,16 @@ rules:
   - DOMAIN,e7x2ccuv9.com,REJECT
   - DOMAIN,e90m7tos2.com,REJECT
   - DOMAIN,e9569c4ylc.com,REJECT
+  - DOMAIN,eagle.adsame.com,REJECT
+  - DOMAIN,eagleasp.adsame.com,REJECT
+  - DOMAIN,eaglepro.adsame.com,REJECT
   - DOMAIN,eap.big5.enorth.com.cn,REJECT
   - DOMAIN,eap.enorth.com.cn,REJECT
   - DOMAIN,east.ads.simpli.fi,REJECT
   - DOMAIN,eastus-ssp.appgwv2.inmobi.com,REJECT
   - DOMAIN,eastus.trafficmanager.inmobi.com,REJECT
   - DOMAIN,easy-ads.com,REJECT
+  - DOMAIN,easynews.adsame.com,REJECT
   - DOMAIN,eats-ads-event-capture.coupang.com,REJECT
   - DOMAIN,ebgock7kz.com,REJECT
   - DOMAIN,ebp.renren.com,REJECT
@@ -5388,6 +5445,7 @@ rules:
   - DOMAIN,ecs.mb.moatads.com,REJECT
   - DOMAIN,ecuc6mmwt.com,REJECT
   - DOMAIN,edge.ads.twitch.tv,REJECT
+  - DOMAIN,edp2.adriver.ru,REJECT
   - DOMAIN,edu.jiukang.org,REJECT
   - DOMAIN,eduad.baidu.com,REJECT
   - DOMAIN,ee.shixunwang.net,REJECT
@@ -5490,6 +5548,7 @@ rules:
   - DOMAIN,exapi-eu.rubiconproject.com,REJECT
   - DOMAIN,exapi-us-west.rubiconproject.com,REJECT
   - DOMAIN,exchange.inmobi.com,REJECT
+  - DOMAIN,exchange.ipdx.cn.miaozhen.com,REJECT
   - DOMAIN,exchange.nativeads.com,REJECT
   - DOMAIN,exhibits86.com,REJECT
   - DOMAIN,expediency36.com,REJECT
@@ -5521,6 +5580,7 @@ rules:
   - DOMAIN,facf31c1c8559131d653f3c5ad4ecc78.safeframe.googlesyndication.com,REJECT
   - DOMAIN,fadrvppkhuhdhs.com,REJECT
   - DOMAIN,fam-ad.com,REJECT
+  - DOMAIN,fancy-cm.cn.miaozhen.com,REJECT
   - DOMAIN,fancymedia-cm.admaster.com.cn,REJECT
   - DOMAIN,fanners.ero-advertising.com,REJECT
   - DOMAIN,fanserv.us-east-1.stinger-ad.bidr.io,REJECT
@@ -5672,7 +5732,9 @@ rules:
   - DOMAIN,g.admedia.com,REJECT
   - DOMAIN,g.adnxs.com,REJECT
   - DOMAIN,g.ads.cn.miaozhen.com,REJECT
+  - DOMAIN,g.cn.miaozhen.com,REJECT
   - DOMAIN,g.doubleclick.net,REJECT
+  - DOMAIN,g.dtv.cn.miaozhen.com,REJECT
   - DOMAIN,g.gegeyingshi.com,REJECT
   - DOMAIN,g.hsw.cn,REJECT
   - DOMAIN,g.lznews.cn,REJECT
@@ -5702,6 +5764,7 @@ rules:
   - DOMAIN,gads.pubmatic.com,REJECT
   - DOMAIN,gam.adnxs.com,REJECT
   - DOMAIN,game-advertising-online.com,REJECT
+  - DOMAIN,game.adwo.com,REJECT
   - DOMAIN,gan.doubleclick.net,REJECT
   - DOMAIN,ganjituiguang.ganji.com,REJECT
   - DOMAIN,gardenia25.com,REJECT
@@ -5811,6 +5874,7 @@ rules:
   - DOMAIN,gnczi.cn,REJECT
   - DOMAIN,gnla02051qp.com,REJECT
   - DOMAIN,go.ad-venture-x.com,REJECT
+  - DOMAIN,go.admost.com,REJECT
   - DOMAIN,go.ads2.pagol.bet.br,REJECT
   - DOMAIN,go.hangzhou.com.cn,REJECT
   - DOMAIN,go.inmobi.com,REJECT
@@ -5953,6 +6017,8 @@ rules:
   - DOMAIN,hk.as.criteo.net,REJECT
   - DOMAIN,hk5.vip.prod.criteo.com,REJECT
   - DOMAIN,hk5.vip.prod.criteo.net,REJECT
+  - DOMAIN,hm.l.qq.com,REJECT
+  - DOMAIN,hnb2c.adsame.com,REJECT
   - DOMAIN,holmesmind.com,REJECT
   - DOMAIN,holxlriacffphq.com,REJECT
   - DOMAIN,horribletrainer.com,REJECT
@@ -5983,6 +6049,8 @@ rules:
   - DOMAIN,htsqbw.com,REJECT
   - DOMAIN,httpkafka.unityads.unity3d.com,REJECT
   - DOMAIN,humiliatedaboveboardwho.com,REJECT
+  - DOMAIN,hunantv-ipdx.cn.miaozhen.com,REJECT
+  - DOMAIN,hunantv.m.cn.miaozhen.com,REJECT
   - DOMAIN,hunzlj.icu,REJECT
   - DOMAIN,huohuo.huamuwo.com,REJECT
   - DOMAIN,hurriedly18.com,REJECT
@@ -6000,15 +6068,20 @@ rules:
   - DOMAIN,hy.huangye88.net,REJECT
   - DOMAIN,hy851xvexj.com,REJECT
   - DOMAIN,hyaplnr.com,REJECT
+  - DOMAIN,hybird.rayjump.com,REJECT
   - DOMAIN,hybrid-prd.ad-prd.s.joyn.de,REJECT
   - DOMAIN,hyperion.adtech.fr,REJECT
   - DOMAIN,hyperion.adtech.us,REJECT
   - DOMAIN,hzhyhm.com,REJECT
   - DOMAIN,hztrfbokggvlle.com,REJECT
   - DOMAIN,hzvnt399h7.com,REJECT
+  - DOMAIN,i.adfurikun.jp,REJECT
+  - DOMAIN,i.adsame.com,REJECT
   - DOMAIN,i.casalemedia.com,REJECT
   - DOMAIN,i.gdt.qq.com,REJECT
   - DOMAIN,i.l-dsp.inmobicdn.net,REJECT
+  - DOMAIN,i.l-new.inmobicdn.net,REJECT
+  - DOMAIN,i.l.inmobicdn.net,REJECT
   - DOMAIN,i.smartnews-ads.com,REJECT
   - DOMAIN,i.w.inmobi.cn,REJECT
   - DOMAIN,i.w.inmobi.com,REJECT
@@ -6092,6 +6165,7 @@ rules:
   - DOMAIN,iek8slb.adsafeprotected.com,REJECT
   - DOMAIN,iemshbwfg.com,REJECT
   - DOMAIN,ifawj9hvvl.com,REJECT
+  - DOMAIN,ifeng.adsame.com,REJECT
   - DOMAIN,iff.inmobi.com,REJECT
   - DOMAIN,ifnb6hfem.com,REJECT
   - DOMAIN,ifs.tanx.com,REJECT
@@ -6117,6 +6191,7 @@ rules:
   - DOMAIN,imads.ero-advertising.com,REJECT
   - DOMAIN,image-ad.sm.cn,REJECT
   - DOMAIN,image-static.adflex.vn,REJECT
+  - DOMAIN,image.cauly.co.kr,REJECT
   - DOMAIN,image.static.adflex.vn,REJECT
   - DOMAIN,image2.pubmatic.com,REJECT
   - DOMAIN,image3.pubmatic.com,REJECT
@@ -6132,12 +6207,14 @@ rules:
   - DOMAIN,images.ads.whaleads.com,REJECT
   - DOMAIN,images.outbrain.com,REJECT
   - DOMAIN,images.proxena-adserver.com,REJECT
+  - DOMAIN,images.startappservice.com,REJECT
   - DOMAIN,images.taboola.com,REJECT
   - DOMAIN,images8.gaotie.cn,REJECT
   - DOMAIN,imageserv.adtech.fr,REJECT
   - DOMAIN,imageserv.adtech.us,REJECT
   - DOMAIN,imageshh.com,REJECT
   - DOMAIN,imagesnep.admaster.cc,REJECT
+  - DOMAIN,imc.l.qq.com,REJECT
   - DOMAIN,imces.dfw1.vip.inmobi.com,REJECT
   - DOMAIN,imces.inmobi.com,REJECT
   - DOMAIN,imeds.ero-advertising.com,REJECT
@@ -6160,6 +6237,7 @@ rules:
   - DOMAIN,img.zuowen8.com,REJECT
   - DOMAIN,img1.126.net,REJECT
   - DOMAIN,img1.hblds.com,REJECT
+  - DOMAIN,img1.nend.net,REJECT
   - DOMAIN,img11.biyan8.com,REJECT
   - DOMAIN,img16.diyifanwen.com,REJECT
   - DOMAIN,img2.titan007.com,REJECT
@@ -6167,6 +6245,7 @@ rules:
   - DOMAIN,img301.com,REJECT
   - DOMAIN,img50.pingguolv.com,REJECT
   - DOMAIN,imgoss820.top,REJECT
+  - DOMAIN,imp-adedge.i-mobile.co.jp,REJECT
   - DOMAIN,imp-dsp.bidgear.com,REJECT
   - DOMAIN,imp.ad-plus.cn,REJECT
   - DOMAIN,imp.ad.xelements.cn,REJECT
@@ -6175,6 +6254,7 @@ rules:
   - DOMAIN,impr.taboola.com,REJECT
   - DOMAIN,imprammp.taboola.com,REJECT
   - DOMAIN,imprchmp.taboola.com,REJECT
+  - DOMAIN,impression-asia.liftoff.io,REJECT
   - DOMAIN,imprhkmp.taboola.com,REJECT
   - DOMAIN,imprlatbmp.taboola.com,REJECT
   - DOMAIN,imprnjmp.taboola.com,REJECT
@@ -6211,7 +6291,9 @@ rules:
   - DOMAIN,inferna.iad-03.braze.com,REJECT
   - DOMAIN,infinite-ads.com,REJECT
   - DOMAIN,info.admtech.com.au,REJECT
+  - DOMAIN,info.static.startappservice.com,REJECT
   - DOMAIN,ingest.vungle.com,REJECT
+  - DOMAIN,init.startappexchange.com,REJECT
   - DOMAIN,init.supersonicads.com,REJECT
   - DOMAIN,injsbwqug6.com,REJECT
   - DOMAIN,inline.admedia.com,REJECT
@@ -6242,10 +6324,12 @@ rules:
   - DOMAIN,ipad.pc899.cn,REJECT
   - DOMAIN,ipdata.adtech.fr,REJECT
   - DOMAIN,ipdata.adtech.us,REJECT
+  - DOMAIN,ipua.adfurikun.jp,REJECT
   - DOMAIN,ipv4.gdt.qq.com,REJECT
   - DOMAIN,ipv6-wildcard.applovin.com.edgekey.net,REJECT
   - DOMAIN,iq001.adtech.fr,REJECT
   - DOMAIN,iq001.adtech.us,REJECT
+  - DOMAIN,iqiyi.m.cn.miaozhen.com,REJECT
   - DOMAIN,iqqwi8tyq1.com,REJECT
   - DOMAIN,iqzn-useast.adnxs.com,REJECT
   - DOMAIN,ir-ca.amazon-adsystem.com,REJECT
@@ -6320,6 +6404,7 @@ rules:
   - DOMAIN,jdpbpd.icu,REJECT
   - DOMAIN,jdzxdlmc3.com,REJECT
   - DOMAIN,jerhzr.icu,REJECT
+  - DOMAIN,jfdaily.adsame.com,REJECT
   - DOMAIN,jfxefv.icu,REJECT
   - DOMAIN,jgdzthrmmhnddc.com,REJECT
   - DOMAIN,jgp0ohuv2.com,REJECT
@@ -6375,6 +6460,7 @@ rules:
   - DOMAIN,jr.ads.zaloapp.com,REJECT
   - DOMAIN,jr.stg.ads.zalo.me,REJECT
   - DOMAIN,jr9v5lx1ro.com,REJECT
+  - DOMAIN,jrj.adsame.com,REJECT
   - DOMAIN,js-ad.a.yximgs.com,REJECT
   - DOMAIN,js.263y.com,REJECT
   - DOMAIN,js.92aliyun.com,REJECT
@@ -6389,6 +6475,7 @@ rules:
   - DOMAIN,js.entm.top,REJECT
   - DOMAIN,js.ero-advertising.com,REJECT
   - DOMAIN,js.hs-banner.com,REJECT
+  - DOMAIN,js.miaozhen.com,REJECT
   - DOMAIN,js.moatads.com,REJECT
   - DOMAIN,js.shangxueba.com,REJECT
   - DOMAIN,js.shunqi.com,REJECT
@@ -6397,6 +6484,7 @@ rules:
   - DOMAIN,js.yjbys.com,REJECT
   - DOMAIN,js1.dadiniu.cn,REJECT
   - DOMAIN,js1.haoge500.com,REJECT
+  - DOMAIN,js1.nend.net,REJECT
   - DOMAIN,js154azzn.com,REJECT
   - DOMAIN,js1lw9n6w.com,REJECT
   - DOMAIN,js2.ad-score.com,REJECT
@@ -6407,6 +6495,7 @@ rules:
   - DOMAIN,jsconfig.adsafeprotected.com,REJECT
   - DOMAIN,jsdikro5nj.com,REJECT
   - DOMAIN,jsf.cnlinfo.net,REJECT
+  - DOMAIN,jsmedia.adsame.com,REJECT
   - DOMAIN,jsnznlmiboptzo.com,REJECT
   - DOMAIN,jsyunjihui.com,REJECT
   - DOMAIN,jtzyk9iypb.com,REJECT
@@ -6497,6 +6586,7 @@ rules:
   - DOMAIN,l0npl51iwv.com,REJECT
   - DOMAIN,l1bj5pxqzk.com,REJECT
   - DOMAIN,l1owmrzjdw.com,REJECT
+  - DOMAIN,l2.l.qq.com,REJECT
   - DOMAIN,l3j3glzp6g.com,REJECT
   - DOMAIN,l7n5uc7at.com,REJECT
   - DOMAIN,l8opsdgim.com,REJECT
@@ -6521,6 +6611,7 @@ rules:
   - DOMAIN,lb-adsdis.mng-ads.com,REJECT
   - DOMAIN,lb-adsmob.mng-ads.com,REJECT
   - DOMAIN,lb-rtb-europe.liftoff.io,REJECT
+  - DOMAIN,lb.l.qq.com,REJECT
   - DOMAIN,lbhs95fqkd.com,REJECT
   - DOMAIN,lbnyj2.bidder.owneriq.net,REJECT
   - DOMAIN,lbr3rnhge.com,REJECT
@@ -6554,6 +6645,7 @@ rules:
   - DOMAIN,lelzbtm2o.com,REJECT
   - DOMAIN,letv.axp.admaster.com.cn,REJECT
   - DOMAIN,letv.cm.admaster.com.cn,REJECT
+  - DOMAIN,letv.m.cn.miaozhen.com,REJECT
   - DOMAIN,lezplamgzs.com,REJECT
   - DOMAIN,lf3-ad-union-sdk.pglstatp-toutiao.com,REJECT
   - DOMAIN,lf6-ad-union-sdk.pglstatp-toutiao.com,REJECT
@@ -6572,6 +6664,11 @@ rules:
   - DOMAIN,linuxpark.adtech.fr,REJECT
   - DOMAIN,linuxpark.adtech.us,REJECT
   - DOMAIN,live.chartboost.com,REJECT
+  - DOMAIN,livec.l.qq.com,REJECT
+  - DOMAIN,livem.l.qq.com,REJECT
+  - DOMAIN,livep.l.qq.com,REJECT
+  - DOMAIN,lives.l.qq.com,REJECT
+  - DOMAIN,livew.l.qq.com,REJECT
   - DOMAIN,lixiangmo.com,REJECT
   - DOMAIN,lj43bm3y8.com,REJECT
   - DOMAIN,ljvt4pnl9.com,REJECT
@@ -6623,6 +6720,7 @@ rules:
   - DOMAIN,logger.torimochi-ad.net,REJECT
   - DOMAIN,logging.pw.adn.cloud,REJECT
   - DOMAIN,logs.ads.vungle.com,REJECT
+  - DOMAIN,logs.ironsrc.mobi,REJECT
   - DOMAIN,loqeuzassx.icu,REJECT
   - DOMAIN,love.furenkeji.com,REJECT
   - DOMAIN,lp70zi3ou3.com,REJECT
@@ -6630,6 +6728,7 @@ rules:
   - DOMAIN,lq72mfje7.com,REJECT
   - DOMAIN,lqdhllq.com,REJECT
   - DOMAIN,lqxzx.com,REJECT
+  - DOMAIN,ls.l.qq.com,REJECT
   - DOMAIN,lsdkrd95t.com,REJECT
   - DOMAIN,lt51ysm6y7.com,REJECT
   - DOMAIN,ltdzz.com,REJECT
@@ -6676,6 +6775,7 @@ rules:
   - DOMAIN,m11bkuusyb.com,REJECT
   - DOMAIN,m2.lelemh.com,REJECT
   - DOMAIN,m2fnnugqp.com,REJECT
+  - DOMAIN,m2m1.inner-active.mobi,REJECT
   - DOMAIN,m2wrsmrsbj.com,REJECT
   - DOMAIN,m30bh0coz2.com,REJECT
   - DOMAIN,m3rsa3rnbm.com,REJECT
@@ -6706,6 +6806,8 @@ rules:
   - DOMAIN,manage001.adtech.fr,REJECT
   - DOMAIN,manage001.adtech.us,REJECT
   - DOMAIN,mapbbqy.com,REJECT
+  - DOMAIN,mapping.adsame.com,REJECT
+  - DOMAIN,mark.l.qq.com,REJECT
   - DOMAIN,markab.iad-03.braze.com,REJECT
   - DOMAIN,market.21cn.com,REJECT
   - DOMAIN,market.duowan.com,REJECT
@@ -6718,11 +6820,14 @@ rules:
   - DOMAIN,match.adsrvr.org,REJECT
   - DOMAIN,match.sync.ad.cpe.dotomi.com,REJECT
   - DOMAIN,match.taboola.com,REJECT
+  - DOMAIN,material.jfdaily.adsame.com,REJECT
   - DOMAIN,mathilde-ads.com,REJECT
   - DOMAIN,matomo.ads-expert.eu,REJECT
   - DOMAIN,matwbp.iask.sina.com.cn,REJECT
   - DOMAIN,maws-aax-us-east-test4.amazon-adsystem.com,REJECT
   - DOMAIN,max-adserv.com,REJECT
+  - DOMAIN,max.adsame.com,REJECT
+  - DOMAIN,maxsys.adsame.com,REJECT
   - DOMAIN,mb.gulongbbs.com,REJECT
   - DOMAIN,mb.moatads.com,REJECT
   - DOMAIN,mb.taboola.com,REJECT
@@ -6737,6 +6842,7 @@ rules:
   - DOMAIN,mcg-ads.inmobi.com,REJECT
   - DOMAIN,md.tvzhe.com,REJECT
   - DOMAIN,mebqlxk7o.com,REJECT
+  - DOMAIN,med-api.admost.com,REJECT
   - DOMAIN,media-ads.zaloapp.com,REJECT
   - DOMAIN,media-event.adsafeprotected.com,REJECT
   - DOMAIN,media-impression.adsafeprotected.com,REJECT
@@ -6748,6 +6854,7 @@ rules:
   - DOMAIN,mediation.adnxs.com,REJECT
   - DOMAIN,mediavisor.doubleclick.net,REJECT
   - DOMAIN,mega-ad.de,REJECT
+  - DOMAIN,meihua.adsame.com,REJECT
   - DOMAIN,member.ad.org.vn,REJECT
   - DOMAIN,mesure.ad-works.fr,REJECT
   - DOMAIN,metrics-ad-drcn.dt.hihonorcloud.com,REJECT
@@ -6773,6 +6880,7 @@ rules:
   - DOMAIN,mintegral.net,REJECT
   - DOMAIN,minutemedia-prebid.com,REJECT
   - DOMAIN,mip37c9nf.com,REJECT
+  - DOMAIN,mix.adsame.com,REJECT
   - DOMAIN,mixer.sina.cn,REJECT
   - DOMAIN,mj2fdb4kdq.com,REJECT
   - DOMAIN,mjf6aq4jua.com,REJECT
@@ -6811,6 +6919,7 @@ rules:
   - DOMAIN,mobileads.ero-advertising.com,REJECT
   - DOMAIN,mobvista.com,REJECT
   - DOMAIN,mon.adx.vn,REJECT
+  - DOMAIN,monitor.l.qq.com,REJECT
   - DOMAIN,moon.ibytecdn.cn,REJECT
   - DOMAIN,mountain.zhidao.baidu.com,REJECT
   - DOMAIN,movieads.ero-advertising.com,REJECT
@@ -6831,10 +6940,13 @@ rules:
   - DOMAIN,ms-ads.presage.io,REJECT
   - DOMAIN,ms-ads.prod.cloud.ogury.io,REJECT
   - DOMAIN,ms.applovin.com,REJECT
+  - DOMAIN,ms.applvn.com,REJECT
   - DOMAIN,ms.cnbanbao.com,REJECT
   - DOMAIN,ms4.applovin.com,REJECT
+  - DOMAIN,ms4.applvn.com,REJECT
   - DOMAIN,msft-ssp-emea.adnxs.com,REJECT
   - DOMAIN,msft-ssp.adnxs.com,REJECT
+  - DOMAIN,msg.cn.miaozhen.com,REJECT
   - DOMAIN,msg3zn5w9.com,REJECT
   - DOMAIN,mtgvrhc.com,REJECT
   - DOMAIN,mtjaiko.com,REJECT
@@ -6850,6 +6962,8 @@ rules:
   - DOMAIN,multiwall-ads.shop,REJECT
   - DOMAIN,musclesaskewfeeding.com,REJECT
   - DOMAIN,mv.outbrain.com,REJECT
+  - DOMAIN,mw.adwo.com,REJECT
+  - DOMAIN,mweb-hb.presage.io,REJECT
   - DOMAIN,mwzbp.iask.com.cn,REJECT
   - DOMAIN,mx.adserver.yahoo.com,REJECT
   - DOMAIN,mx.ero-advertising.com,REJECT
@@ -6910,6 +7024,7 @@ rules:
   - DOMAIN,nduvmxrh.com,REJECT
   - DOMAIN,nenlnl.icu,REJECT
   - DOMAIN,net.24-ads.com,REJECT
+  - DOMAIN,net.rayjump.com,REJECT
   - DOMAIN,neurologist19.com,REJECT
   - DOMAIN,newchallenges-dsp.com,REJECT
   - DOMAIN,news.jiukang.org,REJECT
@@ -6923,6 +7038,7 @@ rules:
   - DOMAIN,nhgbdjs.com,REJECT
   - DOMAIN,nhlrzf.icu,REJECT
   - DOMAIN,nhuk707eex.com,REJECT
+  - DOMAIN,nhz.adwo.com,REJECT
   - DOMAIN,niljvt71w5.com,REJECT
   - DOMAIN,nine-a.p.adnxs.com,REJECT
   - DOMAIN,njawz0tlek.com,REJECT
@@ -6940,6 +7056,7 @@ rules:
   - DOMAIN,nonmutt.eastus.trafficmanager.inmobi.com,REJECT
   - DOMAIN,nonmutt.sgp.trafficmanager.inmobi.com,REJECT
   - DOMAIN,noti-us.adsmoloco.com,REJECT
+  - DOMAIN,notifiter.youmi.net,REJECT
   - DOMAIN,nova-ads.aimatch.com,REJECT
   - DOMAIN,novel.pangolin-sdk-toutiao.com,REJECT
   - DOMAIN,noxtzixkdg.com,REJECT
@@ -6995,6 +7112,7 @@ rules:
   - DOMAIN,odb.outbrain.com,REJECT
   - DOMAIN,odj3j8dsff.com,REJECT
   - DOMAIN,odzfjvbsd.com,REJECT
+  - DOMAIN,oeeee.adsame.com,REJECT
   - DOMAIN,of224usrpq.com,REJECT
   - DOMAIN,office.ad1.ru,REJECT
   - DOMAIN,ofmxtlbgqp.com,REJECT
@@ -7061,6 +7179,7 @@ rules:
   - DOMAIN,outcome-cdn.supersonicads.com,REJECT
   - DOMAIN,outcome-ssp.supersonicads.com,REJECT
   - DOMAIN,outcome.supersonicads.com,REJECT
+  - DOMAIN,output.nend.net,REJECT
   - DOMAIN,overflow33.com,REJECT
   - DOMAIN,ovgadhtcyvak.in,REJECT
   - DOMAIN,ow-gateway.supersonicads.com,REJECT
@@ -7078,13 +7197,16 @@ rules:
   - DOMAIN,p.ads.roku.com,REJECT
   - DOMAIN,p.junshi881.com,REJECT
   - DOMAIN,p.junshifuxin.com,REJECT
+  - DOMAIN,p.l.qq.com,REJECT
   - DOMAIN,p.tanx.com,REJECT
   - DOMAIN,p.zol-img.com.cn,REJECT
   - DOMAIN,p0h1nfzc2.com,REJECT
   - DOMAIN,p0m1qlvawp.com,REJECT
   - DOMAIN,p1-ad.adukwai.com,REJECT
   - DOMAIN,p1-be-pack-sign.pglstatp-toutiao.com,REJECT
+  - DOMAIN,p1-jx.adukwai.com,REJECT
   - DOMAIN,p1-lm.adkwai.com,REJECT
+  - DOMAIN,p1-lm.adukwai.com,REJECT
   - DOMAIN,p1.360soucha.com,REJECT
   - DOMAIN,p1.adkwai.com,REJECT
   - DOMAIN,p1.chinakaoyan.com,REJECT
@@ -7094,13 +7216,17 @@ rules:
   - DOMAIN,p1oo54kz6d.com,REJECT
   - DOMAIN,p2-ad.adukwai.com,REJECT
   - DOMAIN,p2-be-pack-sign.pglstatp-toutiao.com,REJECT
+  - DOMAIN,p2-jx.adukwai.com,REJECT
   - DOMAIN,p2-lm.adkwai.com,REJECT
+  - DOMAIN,p2-lm.adukwai.com,REJECT
+  - DOMAIN,p2.l.qq.com,REJECT
   - DOMAIN,p3-ad-sign.byteimg.com,REJECT
   - DOMAIN,p3-ad-sign.byteimg.com.queniusy.com,REJECT
   - DOMAIN,p3-ad.adukwai.com,REJECT
   - DOMAIN,p3-be-pack-sign.pglstatp-toutiao.com,REJECT
   - DOMAIN,p3-lm.adkwai.com,REJECT
   - DOMAIN,p3.adkwai.com,REJECT
+  - DOMAIN,p3.l.qq.com,REJECT
   - DOMAIN,p3bqgc0pi.com,REJECT
   - DOMAIN,p4-ad.adukwai.com,REJECT
   - DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com,REJECT
@@ -7114,6 +7240,7 @@ rules:
   - DOMAIN,p4dt2-uma55.ads.tremorhub.com,REJECT
   - DOMAIN,p5-ad.adukwai.com,REJECT
   - DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com,REJECT
+  - DOMAIN,p5-tube.adukwai.com,REJECT
   - DOMAIN,p5doaulee2.com,REJECT
   - DOMAIN,p5jrngqnp.com,REJECT
   - DOMAIN,p5regbg09.com,REJECT
@@ -7141,6 +7268,7 @@ rules:
   - DOMAIN,pagead46.l.doubleclick.net,REJECT
   - DOMAIN,pagepeel.ero-advertising.com,REJECT
   - DOMAIN,paid.outbrain.com,REJECT
+  - DOMAIN,panda.adsame.com,REJECT
   - DOMAIN,panda.kdnet.net,REJECT
   - DOMAIN,pangle-b.io,REJECT
   - DOMAIN,pangle.io,REJECT
@@ -7153,9 +7281,11 @@ rules:
   - DOMAIN,par.vip.prod.criteo.net,REJECT
   - DOMAIN,partner-ads.com,REJECT
   - DOMAIN,partner.ads.placeiq.com,REJECT
+  - DOMAIN,partner.googleadservices.com,REJECT
   - DOMAIN,partnerad.l.doubleclick.net,REJECT
   - DOMAIN,partners.content.ad,REJECT
   - DOMAIN,pata.ero-advertising.com,REJECT
+  - DOMAIN,pb.adriver.ru,REJECT
   - DOMAIN,pb.shuxigua.com,REJECT
   - DOMAIN,pbeldhnbk.com,REJECT
   - DOMAIN,pbs.inmobi.com,REJECT
@@ -7291,6 +7421,7 @@ rules:
   - DOMAIN,ppsn1dzi3h.com,REJECT
   - DOMAIN,pptv.adx.admaster.com.cn,REJECT
   - DOMAIN,pptv.cm.admaster.com.cn,REJECT
+  - DOMAIN,pptv.m.cn.miaozhen.com,REJECT
   - DOMAIN,pqurxlh7xk.com,REJECT
   - DOMAIN,prd.ads.aws.fwmrm.net,REJECT
   - DOMAIN,pre.ads.justpremium.com,REJECT
@@ -7442,6 +7573,7 @@ rules:
   - DOMAIN,qfc8iw6zn.com,REJECT
   - DOMAIN,qgckb3ov46.com,REJECT
   - DOMAIN,qgvvtce98.com,REJECT
+  - DOMAIN,qianlong.adsame.com,REJECT
   - DOMAIN,qiey8zrxz.com,REJECT
   - DOMAIN,qifake.com,REJECT
   - DOMAIN,qim0lvk6m.com,REJECT
@@ -7479,12 +7611,16 @@ rules:
   - DOMAIN,r.ad1.ru,REJECT
   - DOMAIN,r.casalemedia.com,REJECT
   - DOMAIN,r.domob.cn,REJECT
+  - DOMAIN,r.edge.inmobicdn.net,REJECT
   - DOMAIN,r.openx.net,REJECT
   - DOMAIN,r.ow.domob.cn,REJECT
   - DOMAIN,r.w.inmobi.com,REJECT
+  - DOMAIN,r.youmi.net,REJECT
   - DOMAIN,r12ukq68l8.com,REJECT
   - DOMAIN,r1jprcr42.com,REJECT
   - DOMAIN,r1owcxiy50.com,REJECT
+  - DOMAIN,r2.adwo.com,REJECT
+  - DOMAIN,r3.adwo.com,REJECT
   - DOMAIN,r30vhf31sv.com,REJECT
   - DOMAIN,r3qyp7j9t4.com,REJECT
   - DOMAIN,r40xff8q48.com,REJECT
@@ -7501,6 +7637,7 @@ rules:
   - DOMAIN,rat.fr.eu.criteo.com,REJECT
   - DOMAIN,rat.nl.eu.criteo.com,REJECT
   - DOMAIN,rata.ero-advertising.com,REJECT
+  - DOMAIN,rayli.adsame.com,REJECT
   - DOMAIN,rb.adnxs.com,REJECT
   - DOMAIN,rbmg4agmo.com,REJECT
   - DOMAIN,rbru3ubey.com,REJECT
@@ -7555,6 +7692,7 @@ rules:
   - DOMAIN,reportimage.adtech.us,REJECT
   - DOMAIN,repostuj.push-ad.com,REJECT
   - DOMAIN,represent27.com,REJECT
+  - DOMAIN,req.startappservice.com,REJECT
   - DOMAIN,requisite57.com,REJECT
   - DOMAIN,res-ad-kr.kajicam.com,REJECT
   - DOMAIN,res-ad.kajicam.com,REJECT
@@ -7572,6 +7710,7 @@ rules:
   - DOMAIN,restroom23.com,REJECT
   - DOMAIN,retailmedia-static.criteo.com,REJECT
   - DOMAIN,retrieval-bd.duote.com,REJECT
+  - DOMAIN,return.adsame.com,REJECT
   - DOMAIN,revee.outbrain.com,REJECT
   - DOMAIN,revive-adserver.com,REJECT
   - DOMAIN,revive-adserver.net,REJECT
@@ -7614,6 +7753,7 @@ rules:
   - DOMAIN,rsrldrnubehntu.com,REJECT
   - DOMAIN,rt.ad-score.com,REJECT
   - DOMAIN,rt.applovin.com,REJECT
+  - DOMAIN,rt.applvn.com,REJECT
   - DOMAIN,rt36a6gqfk.com,REJECT
   - DOMAIN,rtax.criteo.com,REJECT
   - DOMAIN,rtax.hk5.vip.prod.criteo.com,REJECT
@@ -7940,6 +8080,7 @@ rules:
   - DOMAIN,s.update.openx.com,REJECT
   - DOMAIN,s.update.rubiconproject.com,REJECT
   - DOMAIN,s.update.wtag.adaptv.advertising.com,REJECT
+  - DOMAIN,s.youmi.net,REJECT
   - DOMAIN,s.zixuntop.com,REJECT
   - DOMAIN,s0.doubleclick.net,REJECT
   - DOMAIN,s00hv1jp8.com,REJECT
@@ -7968,13 +8109,20 @@ rules:
   - DOMAIN,s6cfki4v4.com,REJECT
   - DOMAIN,s7.adaces.ero-advertising.com,REJECT
   - DOMAIN,s7jkxkm72.com,REJECT
+  - DOMAIN,s8t.teads.tv,REJECT
   - DOMAIN,sa.outbrain.com,REJECT
   - DOMAIN,sa.sina.cn,REJECT
   - DOMAIN,safeframe.googlesyndication.com,REJECT
   - DOMAIN,sagan.iad-03.braze.com,REJECT
   - DOMAIN,salary.xiao84.com,REJECT
+  - DOMAIN,samba.adsame.com,REJECT
+  - DOMAIN,sambaclk.adsame.com,REJECT
+  - DOMAIN,sambasys.adsame.com,REJECT
   - DOMAIN,same.chinadaily.com.cn,REJECT
   - DOMAIN,same.eastmoney.com,REJECT
+  - DOMAIN,sammax.adsame.com,REJECT
+  - DOMAIN,sammix.adsame.com,REJECT
+  - DOMAIN,samrt.adsame.com,REJECT
   - DOMAIN,samyonews-d.openx.net,REJECT
   - DOMAIN,sanme2.taisantech.com,REJECT
   - DOMAIN,sapatoru.widget.criteo.com,REJECT
@@ -8002,6 +8150,7 @@ rules:
   - DOMAIN,sdk.ad.smaato.net,REJECT
   - DOMAIN,sdk.adflex.vn,REJECT
   - DOMAIN,sdk.adx.adwangmai.com,REJECT
+  - DOMAIN,sdk.e.qq.com,REJECT
   - DOMAIN,sdk.iad-01.braze.com,REJECT
   - DOMAIN,sdk.iad-02.braze.com,REJECT
   - DOMAIN,sdk.iad-03.appboy.com,REJECT
@@ -8016,9 +8165,11 @@ rules:
   - DOMAIN,sdkconfig.ad.xiaomi.com,REJECT
   - DOMAIN,sdkm.w.inmobi.cn,REJECT
   - DOMAIN,sdkm.w.inmobi.com,REJECT
+  - DOMAIN,sdkreport.e.qq.com,REJECT
   - DOMAIN,sdktm.w.inmobi.cn,REJECT
   - DOMAIN,sdktm.w.inmobi.com,REJECT
   - DOMAIN,sdnc.top,REJECT
+  - DOMAIN,sdu.adwo.com,REJECT
   - DOMAIN,sdveio8xk2.com,REJECT
   - DOMAIN,se.adserver.yahoo.com,REJECT
   - DOMAIN,sea.advertising.yahoo.com,REJECT
@@ -8061,6 +8212,7 @@ rules:
   - DOMAIN,server.ad.logic.viasat.io,REJECT
   - DOMAIN,server.adform.net,REJECT
   - DOMAIN,server.iad.liveperson.net,REJECT
+  - DOMAIN,servers1.adriver.ru,REJECT
   - DOMAIN,serverside.doubleclick.net,REJECT
   - DOMAIN,service-ad-image-ga-weighted.prd.pluto.tv,REJECT
   - DOMAIN,service-ad-image-ga.prd.pluto.tv,REJECT
@@ -8160,7 +8312,9 @@ rules:
   - DOMAIN,smuc.cnnfootballclub.com,REJECT
   - DOMAIN,snmytvt.com,REJECT
   - DOMAIN,so.auto999.cn,REJECT
+  - DOMAIN,sohu-dtv.m.cn.miaozhen.com,REJECT
   - DOMAIN,sohutv.cm.admaster.com.cn,REJECT
+  - DOMAIN,sohutv.m.cn.miaozhen.com,REJECT
   - DOMAIN,sokmil-ad.com,REJECT
   - DOMAIN,sokrates.adtech.fr,REJECT
   - DOMAIN,sokrates.adtech.us,REJECT
@@ -8169,6 +8323,14 @@ rules:
   - DOMAIN,sp.advertising.com,REJECT
   - DOMAIN,sp.dnqc.com,REJECT
   - DOMAIN,spaces.ero-advertising.com,REJECT
+  - DOMAIN,spad.i-mobile.co.jp,REJECT
+  - DOMAIN,spap.adingo.jp,REJECT
+  - DOMAIN,spapi.i-mobile.co.jp,REJECT
+  - DOMAIN,spcdnpc.i-mobile.co.jp,REJECT
+  - DOMAIN,spcnv.i-mobile.co.jp,REJECT
+  - DOMAIN,spdeliver.i-mobile.co.jp,REJECT
+  - DOMAIN,spdmg-backend.i-mobile.co.jp,REJECT
+  - DOMAIN,spdmg.i-mobile.co.jp,REJECT
   - DOMAIN,specific34.com,REJECT
   - DOMAIN,speed4cksa.ero-advertising.com,REJECT
   - DOMAIN,speedclecks.ero-advertising.com,REJECT
@@ -8180,6 +8342,8 @@ rules:
   - DOMAIN,spixel.adsafeprotected.com,REJECT
   - DOMAIN,splash-ad.classting.com,REJECT
   - DOMAIN,splash-screen.voodoo-ads.io,REJECT
+  - DOMAIN,spnet2-1.i-mobile.co.jp,REJECT
+  - DOMAIN,spnet33.i-mobile.co.jp,REJECT
   - DOMAIN,sponsored-ads-eu.amazon-adsystem.com,REJECT
   - DOMAIN,sportingbeteur.adsrv.eacdn.com,REJECT
   - DOMAIN,sprout-ad.genieesspv.jp,REJECT
@@ -8262,6 +8426,7 @@ rules:
   - DOMAIN,st.admin.iad.eclick.vn,REJECT
   - DOMAIN,st.n.ads2-adnow.com,REJECT
   - DOMAIN,st.pubmatic.com,REJECT
+  - DOMAIN,st.yandexadexchange.net,REJECT
   - DOMAIN,stage-a.applovin.com,REJECT
   - DOMAIN,stage-assets.applovin.com,REJECT
   - DOMAIN,stage-bid.applovin.com,REJECT
@@ -8271,6 +8436,8 @@ rules:
   - DOMAIN,staircase59.com,REJECT
   - DOMAIN,star-advertising.com,REJECT
   - DOMAIN,stas.outbrain.com,REJECT
+  - DOMAIN,stat.gw.youmi.net,REJECT
+  - DOMAIN,stat.mobgi.com,REJECT
   - DOMAIN,static-ads.zaloapp.com,REJECT
   - DOMAIN,static-analytics.nativeads.com,REJECT
   - DOMAIN,static-cn.plista.com,REJECT
@@ -8302,6 +8469,7 @@ rules:
   - DOMAIN,static.ads.fantagiroditalia.it,REJECT
   - DOMAIN,static.ads.fantasanremo.com,REJECT
   - DOMAIN,static.adsafeprotected.com,REJECT
+  - DOMAIN,static.adwo.com,REJECT
   - DOMAIN,static.adzerk.net,REJECT
   - DOMAIN,static.am5.vip.prod.criteo.net,REJECT
   - DOMAIN,static.analytics.nativeads.com,REJECT
@@ -8320,6 +8488,7 @@ rules:
   - DOMAIN,static.rongkao.com,REJECT
   - DOMAIN,static.va1.vip.prod.criteo.net,REJECT
   - DOMAIN,static.wjxcdn.com,REJECT
+  - DOMAIN,static.youmi.net,REJECT
   - DOMAIN,static2.adflex.vn,REJECT
   - DOMAIN,staticjs-au.adsafeprotected.com,REJECT
   - DOMAIN,staticjs-ie.adsafeprotected.com,REJECT
@@ -8357,6 +8526,9 @@ rules:
   - DOMAIN,stg-data.ads.heytapmobi.com,REJECT
   - DOMAIN,sticking09.com,REJECT
   - DOMAIN,stinger-ad.bidr.io,REJECT
+  - DOMAIN,stm-cdn.cn.miaozhen.com,REJECT
+  - DOMAIN,stm-collect.cn.miaozhen.com,REJECT
+  - DOMAIN,stnn.adsame.com,REJECT
   - DOMAIN,stockbook-ads.firebaseapp.com,REJECT
   - DOMAIN,stockbook-ads.firebaseio.com,REJECT
   - DOMAIN,storage-ad.com,REJECT
@@ -8369,6 +8541,7 @@ rules:
   - DOMAIN,super.kdnet.net,REJECT
   - DOMAIN,supersonicads-a.akamaihd.net,REJECT
   - DOMAIN,supersonicads.com,REJECT
+  - DOMAIN,supply.inmobicdn.net,REJECT
   - DOMAIN,surmount35.com,REJECT
   - DOMAIN,survey.g.doubleclick.net,REJECT
   - DOMAIN,susi.adtech.fr,REJECT
@@ -8405,10 +8578,14 @@ rules:
   - DOMAIN,t.chartboost.com,REJECT
   - DOMAIN,t.dsp.mediav.com,REJECT
   - DOMAIN,t.gdt.qq.com,REJECT
+  - DOMAIN,t.l.qq.com,REJECT
   - DOMAIN,t.pubmatic.com,REJECT
+  - DOMAIN,t.teads.tv,REJECT
   - DOMAIN,t.track.ad.xiaomi.com,REJECT
+  - DOMAIN,t.youmi.net,REJECT
   - DOMAIN,t1.612.com,REJECT
   - DOMAIN,t1.adserver.com,REJECT
+  - DOMAIN,t1.teads.tv,REJECT
   - DOMAIN,t1.xuefen.com.cn,REJECT
   - DOMAIN,t1ufw6nz5f.com,REJECT
   - DOMAIN,t2.chartboost.com,REJECT
@@ -8434,6 +8611,7 @@ rules:
   - DOMAIN,tags.pw.adn.cloud,REJECT
   - DOMAIN,taiverturena.com,REJECT
   - DOMAIN,tali.iad-03.braze.com,REJECT
+  - DOMAIN,tangram.e.qq.com,REJECT
   - DOMAIN,tap-cdn.rubiconproject.com,REJECT
   - DOMAIN,tap-t.rubiconproject.com,REJECT
   - DOMAIN,tap.rubiconproject.com,REJECT
@@ -8444,6 +8622,8 @@ rules:
   - DOMAIN,td.doubleclick.net,REJECT
   - DOMAIN,te4k34oqgm.com,REJECT
   - DOMAIN,tech.jiukang.org,REJECT
+  - DOMAIN,techweb.adsame.com,REJECT
+  - DOMAIN,techweb.iv.adsame.com,REJECT
   - DOMAIN,tecraccimk.com,REJECT
   - DOMAIN,tek3shnfk.com,REJECT
   - DOMAIN,telemetry-eastus.trafficmanager.inmobi.com,REJECT
@@ -8452,6 +8632,7 @@ rules:
   - DOMAIN,tempest22.top,REJECT
   - DOMAIN,templates.inmobi.com,REJECT
   - DOMAIN,temptation.ad.nl,REJECT
+  - DOMAIN,tencent-dtv.m.cn.miaozhen.com,REJECT
   - DOMAIN,ter-adserver-origin-ap.prod.adtechjp.com,REJECT
   - DOMAIN,test-ad.lucia-c.com,REJECT
   - DOMAIN,test-ad.mens-lucia.com,REJECT
@@ -8521,11 +8702,13 @@ rules:
   - DOMAIN,tpat.api.vungle.com,REJECT
   - DOMAIN,tpc.googlesyndication-cn.com,REJECT
   - DOMAIN,tpc.googlesyndication.com,REJECT
+  - DOMAIN,tpptv.ipdx.cn.miaozhen.com,REJECT
   - DOMAIN,tpvqrzryebtfhu.com,REJECT
   - DOMAIN,tr-asia.adsmoloco.com,REJECT
   - DOMAIN,tr-eu.adsmoloco.com,REJECT
   - DOMAIN,tr-us.adsmoloco.com,REJECT
   - DOMAIN,tr.ad-stir.com,REJECT
+  - DOMAIN,tr.adsame.com,REJECT
   - DOMAIN,tr.outbrain.com,REJECT
   - DOMAIN,tr.ssp.bance.jp,REJECT
   - DOMAIN,trace.ad7.com,REJECT
@@ -8533,9 +8716,12 @@ rules:
   - DOMAIN,track.ad.xiaomi.com,REJECT
   - DOMAIN,track.adflex.vn,REJECT
   - DOMAIN,track.adform.net,REJECT
+  - DOMAIN,track.adwo.com,REJECT
+  - DOMAIN,track.dmp.youmi.net,REJECT
   - DOMAIN,track.pubmatic.com,REJECT
   - DOMAIN,track.push-ad.com,REJECT
   - DOMAIN,track.sigmob.cn,REJECT
+  - DOMAIN,tracker.cauly.co.kr,REJECT
   - DOMAIN,tracker.ero-advertising.com,REJECT
   - DOMAIN,tracking.ad-brix.com,REJECT
   - DOMAIN,tracking.ad-survey.com,REJECT
@@ -8575,6 +8761,7 @@ rules:
   - DOMAIN,tvfvxr.icu,REJECT
   - DOMAIN,tvj8lylgv.com,REJECT
   - DOMAIN,tvlmzx.icu,REJECT
+  - DOMAIN,tvsohu-cm.cn.miaozhen.com,REJECT
   - DOMAIN,tvxvhx.icu,REJECT
   - DOMAIN,tw.adserver.yahoo.com,REJECT
   - DOMAIN,tw2.adserver.yahoo.com,REJECT
@@ -8586,10 +8773,13 @@ rules:
   - DOMAIN,txkepwuxr.com,REJECT
   - DOMAIN,txtvrp.icu,REJECT
   - DOMAIN,txutayo.com,REJECT
+  - DOMAIN,tyaqy.m.cn.miaozhen.com,REJECT
   - DOMAIN,typo3.ero-advertising.com,REJECT
+  - DOMAIN,tytx.m.cn.miaozhen.com,REJECT
   - DOMAIN,tzifhmvuju.com,REJECT
   - DOMAIN,u-ad.info,REJECT
   - DOMAIN,u-ads.adap.tv,REJECT
+  - DOMAIN,u.l.qq.com,REJECT
   - DOMAIN,u.openx.net,REJECT
   - DOMAIN,u.qxen.com,REJECT
   - DOMAIN,u0056.com,REJECT
@@ -8699,6 +8889,7 @@ rules:
   - DOMAIN,us.criteo.net,REJECT
   - DOMAIN,us.doubleclick.net,REJECT
   - DOMAIN,us.inmobi.koneomobiledsp.com,REJECT
+  - DOMAIN,us.l.qq.com,REJECT
   - DOMAIN,usc.adserver.snapads.com,REJECT
   - DOMAIN,use-tor.adsrvr.org,REJECT
   - DOMAIN,usedirect.adsrvr.org,REJECT
@@ -8721,6 +8912,7 @@ rules:
   - DOMAIN,uu22332.com,REJECT
   - DOMAIN,uu22662.com,REJECT
   - DOMAIN,uu8bq6rnj.com,REJECT
+  - DOMAIN,uusee.adsame.com,REJECT
   - DOMAIN,uvaf6ko09w.com,REJECT
   - DOMAIN,uwerpyh.cn,REJECT
   - DOMAIN,uxawyas.com,REJECT
@@ -8740,6 +8932,7 @@ rules:
   - DOMAIN,v0v9ko8q4.com,REJECT
   - DOMAIN,v1-ad.adukwai.com,REJECT
   - DOMAIN,v1-ad.video.yximgs.com,REJECT
+  - DOMAIN,v1-lm.adukwai.com,REJECT
   - DOMAIN,v1.19purify.com,REJECT
   - DOMAIN,v1.phb123.com,REJECT
   - DOMAIN,v1.wphonelife.com,REJECT
@@ -8747,6 +8940,7 @@ rules:
   - DOMAIN,v13-reading-ad.qznovelvod.com,REJECT
   - DOMAIN,v16-ad.byteoversea.com,REJECT
   - DOMAIN,v2-ad.video.yximgs.com,REJECT
+  - DOMAIN,v2-lm.adukwai.com,REJECT
   - DOMAIN,v2.api.adflex.vn,REJECT
   - DOMAIN,v2.chartboost.com,REJECT
   - DOMAIN,v2.gdt.qq.com,REJECT
@@ -8760,6 +8954,7 @@ rules:
   - DOMAIN,v3.gdt.qq.com,REJECT
   - DOMAIN,v3ekghfm2l.com,REJECT
   - DOMAIN,v4-ad.adukwai.com,REJECT
+  - DOMAIN,v4-lm.adukwai.com,REJECT
   - DOMAIN,v4hxv1tw0.com,REJECT
   - DOMAIN,v4r9z-3jgr1.ads.tremorhub.com,REJECT
   - DOMAIN,v4r9z-fjydq.ads.tremorhub.com,REJECT
@@ -8817,6 +9012,9 @@ rules:
   - DOMAIN,vbhbzhjaeudztw.com,REJECT
   - DOMAIN,vcdn.adnxs.com,REJECT
   - DOMAIN,vclunl.icu,REJECT
+  - DOMAIN,vd.l.qq.com,REJECT
+  - DOMAIN,vd6.l.qq.com,REJECT
+  - DOMAIN,vdcci.adsame.com,REJECT
   - DOMAIN,vdfgjn.icu,REJECT
   - DOMAIN,ve9gs6j44.com,REJECT
   - DOMAIN,veenmedia-ads.reviveservers.com,REJECT
@@ -8850,6 +9048,7 @@ rules:
   - DOMAIN,vhunantv.admaster.com.cn,REJECT
   - DOMAIN,vhwrju18p.com,REJECT
   - DOMAIN,vhxahf.icu,REJECT
+  - DOMAIN,vi.l.qq.com,REJECT
   - DOMAIN,vice-ads-cdn.vice.com,REJECT
   - DOMAIN,vid-io-iad.springserve.com,REJECT
   - DOMAIN,vid.applovin.com,REJECT
@@ -8910,6 +9109,7 @@ rules:
   - DOMAIN,vsjalz.icu,REJECT
   - DOMAIN,vslider.admedia.com,REJECT
   - DOMAIN,vsohu.admaster.com.cn,REJECT
+  - DOMAIN,vtechweb.adsame.com,REJECT
   - DOMAIN,vtrabj.icu,REJECT
   - DOMAIN,vtrdn-wjdav.ads.tremorhub.com,REJECT
   - DOMAIN,vuhhryua.com,REJECT
@@ -8933,6 +9133,7 @@ rules:
   - DOMAIN,w.eastus.trafficmanager.inmobi.com,REJECT
   - DOMAIN,w.inmobi.cn,REJECT
   - DOMAIN,w.inmobi.com,REJECT
+  - DOMAIN,w.l.qq.com,REJECT
   - DOMAIN,w0057.com,REJECT
   - DOMAIN,w0079.com,REJECT
   - DOMAIN,w0082.com,REJECT
@@ -9027,6 +9228,7 @@ rules:
   - DOMAIN,win-rtb2-uswest.appmonsta.ai,REJECT
   - DOMAIN,win-rtb2-uswest.branchdsp.io,REJECT
   - DOMAIN,win.gdt.qq.com,REJECT
+  - DOMAIN,wisem-cm.cn.miaozhen.com,REJECT
   - DOMAIN,wisemedia.cm.admaster.com.cn,REJECT
   - DOMAIN,wisteria37.top,REJECT
   - DOMAIN,wityd3uuym.com,REJECT
@@ -9056,6 +9258,7 @@ rules:
   - DOMAIN,ws-fe.amazon-adsystem.com,REJECT
   - DOMAIN,ws-in.amazon-adsystem.com,REJECT
   - DOMAIN,ws-na.amazon-adsystem.com,REJECT
+  - DOMAIN,ws.tapjoyads.com,REJECT
   - DOMAIN,ws.wenshenxiu.com,REJECT
   - DOMAIN,wsa1ov5uo.com,REJECT
   - DOMAIN,wsbjknoa.com,REJECT
@@ -9068,6 +9271,7 @@ rules:
   - DOMAIN,wuliao.epro.sogou.com,REJECT
   - DOMAIN,wuos2fhox.com,REJECT
   - DOMAIN,wurren.iad-03.braze.com,REJECT
+  - DOMAIN,wv.inner-active.mobi,REJECT
   - DOMAIN,wvuiaqx.com,REJECT
   - DOMAIN,ww1003.smartadserver.com,REJECT
   - DOMAIN,ww1097.smartadserver.com,REJECT
@@ -9149,9 +9353,11 @@ rules:
   - DOMAIN,xbtw.com,REJECT
   - DOMAIN,xc.gdt.qq.com,REJECT
   - DOMAIN,xc.macd.cn,REJECT
+  - DOMAIN,xcar.adsame.com,REJECT
   - DOMAIN,xcdacc.com,REJECT
   - DOMAIN,xciryzdnl.com,REJECT
   - DOMAIN,xcnfzp.icu,REJECT
+  - DOMAIN,xconf.cauly.co.kr,REJECT
   - DOMAIN,xdhrvr.icu,REJECT
   - DOMAIN,xdlipr.icu,REJECT
   - DOMAIN,xdnjqtn.com,REJECT
@@ -9171,8 +9377,12 @@ rules:
   - DOMAIN,xhtkm35sw.com,REJECT
   - DOMAIN,xhuqhgmc.com,REJECT
   - DOMAIN,xhxtdjx.com,REJECT
+  - DOMAIN,xiangchaokankan.m.cn.miaozhen.com,REJECT
+  - DOMAIN,xiaomi-dtv.m.cn.miaozhen.com,REJECT
+  - DOMAIN,xiaomi.m.cn.miaozhen.com,REJECT
   - DOMAIN,xiaopinwo.com,REJECT
   - DOMAIN,xiaoshuoyun.cn,REJECT
+  - DOMAIN,xinhuanet.adsame.com,REJECT
   - DOMAIN,xinju.cc,REJECT
   - DOMAIN,xitongku.cc,REJECT
   - DOMAIN,xjwhad.com,REJECT
@@ -9237,6 +9447,7 @@ rules:
   - DOMAIN,y6p7022ep4.com,REJECT
   - DOMAIN,y756n8wwt8.com,REJECT
   - DOMAIN,y84shrg6ui.com,REJECT
+  - DOMAIN,yaolan.adsame.com,REJECT
   - DOMAIN,yatemy.cn,REJECT
   - DOMAIN,yax-winners-ap-southeast-1-rtb.adroll.com,REJECT
   - DOMAIN,yax-winners-eu-west-1-rtb.adroll.com,REJECT
@@ -9263,6 +9474,8 @@ rules:
   - DOMAIN,ykevhhz9x.com,REJECT
   - DOMAIN,ykfqztvfj.com,REJECT
   - DOMAIN,yktd.ads.cn.miaozhen.com,REJECT
+  - DOMAIN,yktd.cm.cn.miaozhen.com,REJECT
+  - DOMAIN,yktd.m.cn.miaozhen.com,REJECT
   - DOMAIN,yktj.yzz.cn,REJECT
   - DOMAIN,ykxwn.com,REJECT
   - DOMAIN,yl04z4v.cn,REJECT
@@ -9273,6 +9486,7 @@ rules:
   - DOMAIN,ynzhby.com,REJECT
   - DOMAIN,yoc-adserver.com,REJECT
   - DOMAIN,yong.chazidian.com,REJECT
+  - DOMAIN,youku-dtv.m.cn.miaozhen.com,REJECT
   - DOMAIN,yptqys.tianqistatic.com,REJECT
   - DOMAIN,yqg.jobui.com,REJECT
   - DOMAIN,yrjxf61zb.com,REJECT

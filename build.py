@@ -102,10 +102,22 @@ assets = {'adstatic.zhihu.com', 'adimg.uve.weibo.com', 'bootpreload.uve.weibo.co
 networks = {'anythinktech.com', 'sigmob.cn', 'tanx.com', 'domob.cn',
             'adkwai.com', 'adsmoloco.com', 'supersonicads.com', 'chartboost.com',
             'mintegral.com', 'ironsrc.com', 'pangle.io'}
+# Additional mobile ad exchanges, SDK delivery and bidding infrastructure.
+networks.update("""
+adsame.com miaozhen.com l.qq.com e.qq.com youmi.net adwo.com adukwai.com
+mobgi.com adchina.com applvn.com inmobicdn.net adriver.ru teads.tv
+startappservice.com startappnetwork.com startappexchange.com rayjump.com
+nend.net liftoff.io inner-active.mobi cauly.co.kr admost.com adfurikun.jp
+i-mobile.co.jp googleadservices.com yandexadexchange.net tapjoyads.com
+presage.io ironsrc.mobi adxcel.com adingo.jp
+""".split())
+skip_labels = {'www', 'support', 'help', 'docs', 'developer', 'mail', 'demo',
+               'preview', 'admin', 'survey', 'dashboard', 'status', 'consent',
+               'blog', 'news', 'sitemonitor', 'adtest', 'eagledemo'}
 for h in candidates:
     if h in assets or (h not in networks and covers(h, networks)
             and sum(covers(h, src) for src in sources) >= 2
-            and not h.startswith(('www.', 'support.', 'help.', 'docs.', 'developer.'))):
+            and not skip_labels.intersection(h.split('.'))):
         if safe(h) and len(h) <= 253:
             selected.add(h)
 hosts = sorted(selected | {h for h in base if safe(h)})
