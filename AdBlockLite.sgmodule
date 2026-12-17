@@ -1572,6 +1572,7 @@ DOMAIN,ad.madserving.com,REJECT
 DOMAIN,ad.magokoro-care-shoku.com,REJECT
 DOMAIN,ad.mail.ru,REJECT
 DOMAIN,ad.mangareader.net,REJECT
+DOMAIN,ad.maoyan.com,REJECT
 DOMAIN,ad.mastermedia.ru,REJECT
 DOMAIN,ad.mdmd.info,REJECT
 DOMAIN,ad.media-servers.net,REJECT
@@ -4999,6 +5000,7 @@ DOMAIN,cpsfouymcpbmur.com,REJECT
 DOMAIN,cpvx.cn,REJECT
 DOMAIN,cpxzyul.com,REJECT
 DOMAIN,cq5nsp7kya.com,REJECT
+DOMAIN,cqdkxp5fh.com,REJECT
 DOMAIN,cqg8zmtt3.com,REJECT
 DOMAIN,cqoqpcc.icu,REJECT
 DOMAIN,crayon.meishichina.com,REJECT
@@ -5053,6 +5055,7 @@ DOMAIN,cvd2jag5ru.com,REJECT
 DOMAIN,cvmnq9cre.com,REJECT
 DOMAIN,cvpovse.com,REJECT
 DOMAIN,cvr.ad-brix.com,REJECT
+DOMAIN,cwi7dgpfj.com,REJECT
 DOMAIN,cws-iad1.conviva.com,REJECT
 DOMAIN,cws-iad4.conviva.com,REJECT
 DOMAIN,cxy88.friok.com,REJECT
@@ -6266,7 +6269,6 @@ DOMAIN,imssl01.adtech.us,REJECT
 DOMAIN,in.adserver.yahoo.com,REJECT
 DOMAIN,in.analytics.glance.inmobi.com,REJECT
 DOMAIN,in.api.glance.inmobi.com,REJECT
-DOMAIN,inari.iad-03.braze.com,REJECT
 DOMAIN,incubation95.top,REJECT
 DOMAIN,index-winners-ap-southeast-1-rtb.adroll.com,REJECT
 DOMAIN,index-winners-eu-west-1-rtb.adroll.com,REJECT
@@ -6845,6 +6847,7 @@ DOMAIN,mega-ad.de,REJECT
 DOMAIN,meihua.adsame.com,REJECT
 DOMAIN,member.ad.org.vn,REJECT
 DOMAIN,mesure.ad-works.fr,REJECT
+DOMAIN,meta.rtb.hurelax.com,REJECT
 DOMAIN,metrics-ad-drcn.dt.hihonorcloud.com,REJECT
 DOMAIN,metrics.iij.ad.jp,REJECT
 DOMAIN,mg.32r.com,REJECT
@@ -9509,6 +9512,7 @@ DOMAIN,z2ke56999.com,REJECT
 DOMAIN,z2uyyp069d.com,REJECT
 DOMAIN,z3uf7yie2f.com,REJECT
 DOMAIN,z3vkcnj9f.com,REJECT
+DOMAIN,z49u4h2o5.com,REJECT
 DOMAIN,z5c4tnjw6p.com,REJECT
 DOMAIN,z84dbowgc.com,REJECT
 DOMAIN,z93grqmdaq.com,REJECT
