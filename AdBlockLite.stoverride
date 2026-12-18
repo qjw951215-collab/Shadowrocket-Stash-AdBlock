@@ -2076,6 +2076,7 @@ rules:
   - DOMAIN,adelphic-partners.tremorhub.com,REJECT
   - DOMAIN,adengine.rt.ru,REJECT
   - DOMAIN,adexp.liftoff.io,REJECT
+  - DOMAIN,adexpo.tencentmusic.com,REJECT
   - DOMAIN,adf.dahe.cn,REJECT
   - DOMAIN,adf.ero-advertising.com,REJECT
   - DOMAIN,adfill.adview.cn,REJECT
@@ -2097,6 +2098,17 @@ rules:
   - DOMAIN,adhitzads.com,REJECT
   - DOMAIN,adhood.com,REJECT
   - DOMAIN,adim.pinduoduo.com,REJECT
+  - DOMAIN,adimage.bwton.com,REJECT
+  - DOMAIN,adimage.sphdigital.com,REJECT
+  - DOMAIN,adimages.associationheadquarters.com,REJECT
+  - DOMAIN,adimages.been.com,REJECT
+  - DOMAIN,adimages.carsoup.com,REJECT
+  - DOMAIN,adimages.go.com,REJECT
+  - DOMAIN,adimages.homestore.com,REJECT
+  - DOMAIN,adimages.infotorg.se,REJECT
+  - DOMAIN,adimages.omroepzeeland.nl,REJECT
+  - DOMAIN,adimages.rtvdrenthe.nl,REJECT
+  - DOMAIN,adimages.sniffies.com,REJECT
   - DOMAIN,adimg.163.com,REJECT
   - DOMAIN,adimg.activeadv.net,REJECT
   - DOMAIN,adimg.com.com,REJECT
@@ -2213,6 +2225,7 @@ rules:
   - DOMAIN,adping.qq.com,REJECT
   - DOMAIN,adplay.tudou.com,REJECT
   - DOMAIN,adproxy.autohome.com.cn,REJECT
+  - DOMAIN,adproxy.tf1.fr,REJECT
   - DOMAIN,adpulse.ads.targetnet.com,REJECT
   - DOMAIN,adpush.cn,REJECT
   - DOMAIN,adpush.goforandroid.com,REJECT
@@ -3585,6 +3598,8 @@ rules:
   - DOMAIN,adsapi.chartbeat.com,REJECT
   - DOMAIN,adsapi.manhuaren.com,REJECT
   - DOMAIN,adsapi.snapchat.com,REJECT
+  - DOMAIN,adsassets.waze.com,REJECT
+  - DOMAIN,adsbanner.game.zing.vn,REJECT
   - DOMAIN,adsbynimbus.com,REJECT
   - DOMAIN,adsc.wasu.tv,REJECT
   - DOMAIN,adscale-emea.adnxs.com,REJECT
@@ -3938,6 +3953,7 @@ rules:
   - DOMAIN,adstaces.ero-advertising.com,REJECT
   - DOMAIN,adstat.4u.pl,REJECT
   - DOMAIN,adstat.izuiyou.com,REJECT
+  - DOMAIN,adstatic.kozoom.com,REJECT
   - DOMAIN,adstatic.zhihu.com,REJECT
   - DOMAIN,adstats.tencentmusic.com,REJECT
   - DOMAIN,adsterra.com,REJECT
@@ -5064,6 +5080,7 @@ rules:
   - DOMAIN,cdn2.admatic.com.tr,REJECT
   - DOMAIN,cdn2.adsdk.com,REJECT
   - DOMAIN,cdn93d99x0e.23bei.com,REJECT
+  - DOMAIN,cdnads.geeksforgeeks.org,REJECT
   - DOMAIN,cdnboostcache.com,REJECT
   - DOMAIN,cdnjs.hro-cosmetics.com,REJECT
   - DOMAIN,cdnjs.mopair-erm.net,REJECT
@@ -5897,6 +5914,7 @@ rules:
   - DOMAIN,fe.ono.axp.amazon-adsystem.com,REJECT
   - DOMAIN,fe7xxmtg3.com,REJECT
   - DOMAIN,feed-ads.com,REJECT
+  - DOMAIN,feedads.feedblitz.com,REJECT
   - DOMAIN,feedads.g.doubleclick.net,REJECT
   - DOMAIN,fet20kdo93.com,REJECT
   - DOMAIN,ff.doubleclick.net,REJECT
@@ -7297,7 +7315,10 @@ rules:
   - DOMAIN,mobile.smartadserver.com,REJECT
   - DOMAIN,mobile.us-east.aps.axp.amazon-adsystem.com,REJECT
   - DOMAIN,mobilead.kuwo.cn,REJECT
+  - DOMAIN,mobileads.dx.cn,REJECT
   - DOMAIN,mobileads.ero-advertising.com,REJECT
+  - DOMAIN,mobileads.google.com,REJECT
+  - DOMAIN,mobileads.msn.com,REJECT
   - DOMAIN,mobvista.com,REJECT
   - DOMAIN,mon.adx.vn,REJECT
   - DOMAIN,monitor.l.qq.com,REJECT
@@ -7415,6 +7436,8 @@ rules:
   - DOMAIN,net.24-ads.com,REJECT
   - DOMAIN,net.rayjump.com,REJECT
   - DOMAIN,neurologist19.com,REJECT
+  - DOMAIN,newad.ifeng.com,REJECT
+  - DOMAIN,newads.bangbros.com,REJECT
   - DOMAIN,newchallenges-dsp.com,REJECT
   - DOMAIN,news.jiukang.org,REJECT
   - DOMAIN,nextacdn.top,REJECT
@@ -9026,6 +9049,8 @@ rules:
   - DOMAIN,static.wjxcdn.com,REJECT
   - DOMAIN,static.youmi.net,REJECT
   - DOMAIN,static2.adflex.vn,REJECT
+  - DOMAIN,staticad.thethao247.vn,REJECT
+  - DOMAIN,staticads.btopenworld.com,REJECT
   - DOMAIN,staticjs-au.adsafeprotected.com,REJECT
   - DOMAIN,staticjs-ie.adsafeprotected.com,REJECT
   - DOMAIN,staticjs-or.adsafeprotected.com,REJECT
@@ -9678,6 +9703,7 @@ rules:
   - DOMAIN,video.adaptv.advertising.com,REJECT
   - DOMAIN,video.adsafeprotected.com,REJECT
   - DOMAIN,video.moatads.com,REJECT
+  - DOMAIN,videoads.hotstar.com,REJECT
   - DOMAIN,videoclientsservicescalls.outbrain.com,REJECT
   - DOMAIN,videoevents.outbrain.com,REJECT
   - DOMAIN,vidstat.taboola.com,REJECT
