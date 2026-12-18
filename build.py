@@ -52,6 +52,8 @@ amazonaws.com cloudfront.net azureedge.net windows.net appspot.com github.com gi
 """.split())
 # The Stash cloud list uses suffix rules for OpenAI and ChatGPT subdomains.
 ai_sources = {
+    'Apple-ai/main/SiriAI.stoverride': (15, {'apple.com', 'icloud.com'}),
+    'Apple-ai/main/SiriAI.yaml': (20, {'guzzoni.apple.com', 'apple-relay.apple.com', 'openai.com', 'chatgpt.com'}),
     'Shadowrocket-AI/main/AppleAI.sgmodule': (20, {'guzzoni.apple.com', 'openai.com', 'chatgpt.com'}),
     'Apple-ai/main/AppleAI.stoverride': (2, {'guzzoni.apple.com', 'smoot.apple.com'}),
     'Apple-ai/main/AppleIntelligence.yaml': (19, {'apple-relay.apple.com', 'openai.com', 'chatgpt.com'}),
