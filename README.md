@@ -1,5 +1,10 @@
 # Stash、Shadowrocket 与 AdGuard Home 综合去广告
 
+Daily maintained DNS and domain ad-blocking lists for Stash, Shadowrocket and AdGuard Home, with China and international app coverage. Domain filtering does not remove all ads.
+
+**快速入口 / Quick links：** [Stash 覆写](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.stoverride) · [Shadowrocket 模块](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.sgmodule) · [AdGuard Home DNS 清单](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdGuardHome.txt)
+
+
 适合想减少网页横幅、应用开屏和游戏插屏广告的用户。三个客户端的域名规则使用同一份清单，**无需安装证书或开启 HTTPS 解密**。可与现有 AI 分流配置一起使用。
 
 ## 国内外应用覆盖范围
@@ -120,3 +125,10 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 - [anti-AD](https://github.com/privacy-protection-tools/anti-AD) · [MIT](notices/anti-AD.txt)
 - [AdRules](https://github.com/Cats-Team/AdRules) · [0BSD](notices/AdRules.txt)
 - [AdAway](https://github.com/AdAway/adaway.github.io) · Kicelo、Dominik Schuermann 和其他贡献者 · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [署名与原始文件](notices/AdAway.txt)
+
+
+## 支持与反馈 / Support
+
+如果项目对你有帮助，欢迎在仓库右上角点击 ⭐ Star，方便之后找到更新。If this project helps, consider starring it. [反馈问题 / Issues](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/issues) 时请不要附上账号、密码或私有订阅地址。
+
+**相关项目 / Related projects：** [Apple-ai](https://github.com/qjw951215-collab/Apple-ai) · [Shadowrocket-AI](https://github.com/qjw951215-collab/Shadowrocket-AI) · [Shadowrocket-CN](https://github.com/qjw951215-collab/Shadowrocket-CN)
