@@ -60,6 +60,19 @@ for path, (minimum, required) in ai_sources.items():
     if len(names) < minimum or not required <= names:
         raise ValueError('Incomplete AI rules: ' + path)
     protected.update(names)
+
+# Check both exact domains and children of suffix rules even with Python -O.
+def check_ai(blocked):
+    for host in blocked:
+        if covers(host, protected):
+            raise ValueError('Protected service matched: ' + host)
+
+for probe in ('guzzoni.apple.com', 'api-siri-prod.apple.com', 'apple-relay.cloudflare.com',
+              'gateway.icloud.com', 'api.openai.com', 'chatgpt.com', 'auth.openai.com',
+              'cdn.oaistatic.com', 'files.oaiusercontent.com', 'challenges.cloudflare.com'):
+    if not covers(probe, protected):
+        raise ValueError('Missing AI protection: ' + probe)
+
 base=set(Path('base.txt').read_text().splitlines())
 ad=re.compile(r'(^|[.-])(?:ads?|adx|adserv(?:er|ice)?|ads?[a-z]?(?:cdn|sdk|api|img|media|mob|click|view|tracker|exchange|network|tech|push|union|delivery|system|slot)|advert(?:ising|isement|s)?|pagead|cpro|mobads|gdt|bannerads|splashad|adshow|adlog|admaster|adsclick|admarket|adengine|adroll|adform|adnxs|doubleclick|googlesyndication|applovin|inmobi|vungle|unityads|pubmatic|rubiconproject|openx|criteo|pangle|pangolin-sdk|adsrvr|adcolony|adzerk|admarvel|admatic|adtarget|adzone|adsense|adpass|adtraffic|adpartner|adsterra|adwords)[0-9]*(?:[.-]|$)')
 def safe(h):
@@ -81,14 +94,29 @@ mobile = re.compile(r'(^|[.-])(?:iad|adsense|adpush|adnet|adunion|adn|admob|adma
     r'adxserver|adservice|adtrack|ad-delivery|adstir|adzerk|adform|'
     r'adflex|adfox|adsafeprotected|adroll|adscale|adsrvr|adtraffic|adtechus)'
     r'[0-9]*(?:[.-]|$)', re.I)
+# Strong ad-serving labels only. Shared platform roots are never inferred.
+delivery = re.compile(
+    r'(^|[.-])(?:adserver|adsrv|adserving|adexchange|admanager|adnetwork|'
+    r'adsdk|adlaunch|adreq|adtrack|adtracking|adclick|adimg|adstore|'
+    r'advideo|video-ad|adpush|adunion|adsystem|adnet|adslot|adstream|'
+    r'adbanner|bannerads|splashads?|adloader|advertising|adverts?|'
+    r'adbox|adgeo|adping|adsfile|adstat|adsstat|adstattrack|adsdkapi|adsapi|adsense|adpushup|adview|adzerk|adform|adflux|admedia|'
+    r'clickads|popads|popunder|popcash|adpop|adsterra|adservice|'
+    r'prebid|adbid|adserverpub|adsense|adsbygoogle|'
+    r'adsdelivery|adtraffic|adtech|adstats|adrotate|adtag|adrequest|'
+    r'advertisement|adzone|adunit|adcode|adserve|'
+    r'adnxs|taboola|outbrain|criteo|smartadserver|chartboost|'
+    r'vungle|supersonicads|amazon-adsystem|moatads|bidswitch|'
+    r'tanx|adkwai|mintegral|adsmoloco|pangolin|admob|adcolony)'
+    r'[0-9]*(?:[.-]|$)')
 selected = set()
 for h in set.union(*sources, away, steven):
-    if not (ad.search(h) or mobile.search(h) or h in china):
+    if not (ad.search(h) or mobile.search(h) or delivery.search(h) or h in china):
         continue
     if not safe(h) or len(h)>253 or h.startswith(('www.', 'support.', 'help.', 'docs.')):
         continue
     votes = sum(covers(h, src) for src in sources) + (h in away) + (h in steven)
-    if (ad.search(h) and votes>=2) or (mobile.search(h) and votes>=3) or (
+    if ((ad.search(h) or delivery.search(h)) and votes>=2) or (mobile.search(h) and votes>=3) or (
             h in china and votes>=4 and (h in guard or h in light)):
         selected.add(h)
 # Reviewed host families. Emit exact matches only, never the shared CDN suffix.
@@ -118,6 +146,21 @@ nend.net liftoff.io inner-active.mobi cauly.co.kr admost.com adfurikun.jp
 i-mobile.co.jp googleadservices.com yandexadexchange.net tapjoyads.com
 presage.io ironsrc.mobi adxcel.com adingo.jp
 """.split())
+# Exact hosts from dedicated ad exchanges, SDKs and creative delivery networks.
+networks.update("""
+doubleclick.net googlesyndication.com applovin.com applovin.net unityads.unity3d.com
+vungle.com inmobi.com inmobi.cn moloco.com mobvista.com mintegral.net
+pangolin-sdk-toutiao.com pglstatp-toutiao.com pangolin-sdk.com
+gdt.qq.com mobads.baidu.com adcolony.com
+adnxs.com rubiconproject.com pubmatic.com openx.net criteo.com criteo.net
+adsrvr.org amazon-adsystem.com casalemedia.com
+bidswitch.net smartadserver.com adform.net taboola.com outbrain.com
+adroll.com moatads.com indexww.com yieldmo.com sharethrough.com
+lijit.com 33across.com contextweb.com admanmedia.com sonobi.com
+smaato.net smaato.com mopub.com tapjoy.com fyber.com
+adjoe.io startapp.com applifier.com unityads.unity.cn
+adsafeprotected.com doubleverify.com serving-sys.com adtelligent.com
+""".split())
 skip_labels = {'www', 'support', 'help', 'docs', 'developer', 'mail', 'demo',
                'preview', 'admin', 'survey', 'dashboard', 'status', 'consent',
                'blog', 'news', 'sitemonitor', 'adtest', 'eagledemo'}
@@ -128,7 +171,7 @@ for h in candidates:
         if safe(h) and len(h) <= 253:
             selected.add(h)
 hosts = sorted(selected | {h for h in base if safe(h)})
-assert not any(covers(h, protected) for h in hosts)
+check_ai(hosts)
 assert not set(hosts).intersection({'ad.abchina.com', 'adcdn.pingan.com', 'ad.10010.com',
     'api.openai.com','guzzoni.apple.com','apple-relay.apple.com','humb.apple.com',
     'challenges.cloudflare.com','api.mch.weixin.qq.com','openapi.alipay.com'})
@@ -156,6 +199,7 @@ endpoints = [
     ('sdkapp.uve.weibo.com', r'interface/sdk/actionad\.php([?]|$)'),
 ]
 mitm = list(dict.fromkeys(h for h, _ in endpoints))
+check_ai(mitm)
 assert all(safe(h) and h not in hosts for h in mitm)
 patterns = ['^https://' + re.escape(h) + '/' + path for h, path in endpoints]
 for pattern in patterns:
