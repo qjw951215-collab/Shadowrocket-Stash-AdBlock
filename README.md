@@ -1,10 +1,10 @@
-# Stash 与 Shadowrocket 综合去广告
+# Stash、Shadowrocket 与 AdGuard Home 综合去广告
 
-适合想减少网页横幅、应用开屏和游戏插屏广告的用户。Stash 和 Shadowrocket 的域名规则使用同一份清单，**无需安装证书或开启 HTTPS 解密**。可与现有 AI 分流配置一起使用。
+适合想减少网页横幅、应用开屏和游戏插屏广告的用户。三个客户端的域名规则使用同一份清单，**无需安装证书或开启 HTTPS 解密**。可与现有 AI 分流配置一起使用。
 
 ## 国内外应用覆盖范围
 
-两端按请求匹配，所有经客户端代理的应用共用同一份清单。新增覆盖包括腾讯广告、快手广告素材、有米、AppLovin、InMobi、Liftoff、StartApp、日本 i-mobile 和韩国 Cauly 等平台的部分主机。每天按来源更新，具体主机可能变化。未扩大 HTTPS 解密范围。
+Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给它的 DNS 查询。新增覆盖包括腾讯广告、快手广告素材、有米、AppLovin、InMobi、Liftoff、StartApp、日本 i-mobile 和韩国 Cauly 等平台的部分主机。每天按来源更新，具体主机可能变化。未扩大 HTTPS 解密范围。
 
 应用即使使用这些平台，也可能通过其他接口投放广告。无法保证每款应用都去除广告。若游戏奖励无法领取或视频加载异常，可临时停用本订阅进行对比。
 
@@ -55,7 +55,17 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.sgmodule
 ~~~
 
-## 两端开屏与广告接口过滤（实验性）
+### AdGuard Home DNS 拦截列表
+
+在「过滤器 → DNS 拦截列表 → 添加拦截列表 → 添加自定义列表」中，名称填写「综合去广告」，粘贴下方地址并保存。
+
+~~~
+https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdGuardHome.txt
+~~~
+
+每行一个完整域名，只拦截该域名，不自动扩展到子域名。设备需使用这台 AdGuard Home 解析 DNS。可在查询日志中查看命中记录。此订阅不包含下方的 HTTPS 接口规则。
+
+## Stash 与 Shadowrocket 开屏与广告接口过滤（实验性）
 
 刷新对应客户端的原订阅即可获取知乎、微博、淘宝、闲鱼和百度地图的六条接口规则。无需再叠加 Splash.stoverride。未做真机验证，缓存广告和新版接口可能仍会显示。
 
@@ -87,7 +97,7 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 
 ## 来源与许可
 
-清单经提取、交叉筛选、排除例外、去重并转换为两个客户端格式。合并生成的规则按 [GPLv3](notices/GPL-3.0.txt) 提供，保留上游署名和许可。运行 `python3 build.py` 可使用最新来源重新生成。
+清单经提取、交叉筛选、排除例外、去重并转换为三种订阅格式。合并生成的规则按 [GPLv3](notices/GPL-3.0.txt) 提供，保留上游署名和许可。运行 `python3 build.py` 可使用最新来源重新生成。
 
 - [AdGuard DNS Filter](https://github.com/AdguardTeam/AdGuardSDNSFilter) · GPLv3
 - [HaGeZi Multi LIGHT](https://github.com/hagezi/dns-blocklists) · GPLv3

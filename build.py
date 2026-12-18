@@ -173,3 +173,9 @@ for stash in [True,False]:
     ext='stoverride' if stash else 'sgmodule'
     Path('AdBlockLite.'+ext).write_text(header+'# Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main/notices\n'+''.join(('  - ' if stash else '')+r+'\n' for r in rules)
         + ('' if stash else module))
+
+# AdGuard Home treats bare domains as exact matches, excluding subdomains.
+Path('AdGuardHome.txt').write_text(
+    '! Title: 综合去广告 (AdGuard Home)\n'
+    '! Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main#来源与许可\n'
+    + '\n'.join(hosts) + '\n', encoding='utf-8')

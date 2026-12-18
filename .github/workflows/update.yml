@@ -15,15 +15,17 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
-      - name: Build and check both subscriptions
+      - name: Build and check all subscriptions
         run: |
           python3 build.py
           diff <(grep '^DOMAIN,' AdBlockLite.sgmodule) <(sed -n 's/^  - //p' AdBlockLite.stoverride)
+          sed -n 's/^DOMAIN,\([^,]*\),REJECT$/\1/p' AdBlockLite.sgmodule > "$RUNNER_TEMP/domains.txt"
+          grep -v '^!' AdGuardHome.txt | diff "$RUNNER_TEMP/domains.txt" -
           echo "Rules: $(grep -c '^DOMAIN,' AdBlockLite.sgmodule)" >> "$GITHUB_STEP_SUMMARY"
         shell: bash
       - name: Publish changed files together
         run: |
-          git add AdBlockLite.sgmodule AdBlockLite.stoverride
+          git add AdGuardHome.txt AdBlockLite.sgmodule AdBlockLite.stoverride
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
