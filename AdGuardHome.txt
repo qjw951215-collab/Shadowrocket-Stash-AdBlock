@@ -1191,6 +1191,7 @@ ad-hub.dable.io
 ad-hub.it
 ad-im-cmg.streamguys1.com
 ad-img.diyidan.net
+ad-incentive.ximalaya.com
 ad-indicator.com
 ad-kraft.aloe-tallow.com
 ad-link.jp
@@ -1372,6 +1373,7 @@ ad.bubblestat.com
 ad.buzzvil.com
 ad.bwton.com
 ad.byfuh.com
+ad.c.ximalaya.com
 ad.ca.doubleclick.net
 ad.cacafly.com
 ad.caiyunapp.com
@@ -1442,6 +1444,7 @@ ad.eporner.com
 ad.eroplay.tech
 ad.es.doubleclick.net
 ad.ettoday.net
+ad.eu.xiaomi.com
 ad.eurosport.com
 ad.eva.vn
 ad.everytime.kr
@@ -1509,6 +1512,7 @@ ad.iloveinterracial.com
 ad.imediaaudiences.com
 ad.imp.joins.com
 ad.in.doubleclick.net
+ad.india.xiaomi.com
 ad.infoseek.com
 ad.inhaabit.com
 ad.insight.a-i-ad.com
@@ -1591,6 +1595,7 @@ ad.mediba.jp
 ad.medyanetads.com
 ad.mi.com
 ad.missena.io
+ad.miui.com
 ad.mo.doubleclick.net
 ad.mobadme.jp
 ad.mobile.youku.com
@@ -1682,6 +1687,7 @@ ad.richmob.cn
 ad.ro.doubleclick.net
 ad.rs.doubleclick.net
 ad.ru.doubleclick.net
+ad.rus.xiaomi.com
 ad.samsungadhub.com
 ad.santa.lv
 ad.se.doubleclick.net
@@ -1748,6 +1754,7 @@ ad.us.sinaimg.cn
 ad.usatoday.com
 ad.userporn.com
 ad.utop.ir
+ad.v6.kuaishou.com
 ad.val.jp
 ad.valuecalling.com
 ad.ve.doubleclick.net
@@ -1891,6 +1898,7 @@ ad2.lupa.cz
 ad2.nationalreview.com
 ad2.nend.net
 ad2.pl
+ad2.sina.com.cn
 ad2.speedbit.com
 ad2.thumbs.ero-advertising.com
 ad2.turn.com
@@ -1921,6 +1929,7 @@ ad3.iinfo.cz
 ad3.lbn.ru
 ad3.nationalreview.com
 ad3.nend.net
+ad3.sina.com.cn
 ad3.speedbit.com
 ad3.udn.com
 ad3.xrea.com
@@ -1945,6 +1954,7 @@ ad4.gueb.com
 ad4.i2i.jp
 ad4.layerads.ero-advertising.com
 ad4.lbn.ru
+ad4.sina.com.cn
 ad4.speedbit.com
 ad4.thumbs.ero-advertising.com
 ad4.udn.com
@@ -2013,14 +2023,19 @@ adashx.ut.taobao.com
 adashx.ut.youku.com
 adasset.ethersaga.online
 adasset.flixfiend.top
+adavideo.baidu.com
 adbanner.adxcore.com
 adbd.liuxue86.com
+adbehavior.wsa.ximalaya.com
+adbehavior.ximalaya.com
 adbfkaoxvm.in
+adbkwai.com
 adblade.com
 adbox.lv
 adbox.sina.com.cn
 adbro.me
 adbroker.de
+adbs.ximalaya.com
 adbsdk.flyermobi.com
 adc-ad-assets.adtilt.com
 adc3-assets.adcolony.com
@@ -2036,6 +2051,7 @@ adclick.tencentmusic.com
 adcode.adengage.com
 adcode.rontar.com
 adcolony.com
+adcontrol.tudou.com
 addelivery-engine-api.voodoo-ads.io
 addelivery.thestreet.com
 additional59.top
@@ -2063,6 +2079,7 @@ adgeo.corp.163.com
 adgrx.com
 adhitzads.com
 adhood.com
+adim.pinduoduo.com
 adimg.163.com
 adimg.activeadv.net
 adimg.com.com
@@ -2081,8 +2098,10 @@ adingo.jp
 aditude.prebid-server.com
 adiy42o0w.com
 adjb.5nd.com
+adjs-default-scd.e.kuaishou.com
 adkmob.com
 adkwai.com
+adlaunch.moji.com
 adlaunch.qingting.fm
 adlaunch.qtfm.cn
 adlog-js.e.kuaishou.com
@@ -2095,8 +2114,11 @@ adlog.tagtic.cn
 adlog.vivo.com.cn
 adm.52swine.com
 adm.6park.com
+adm.baidu.cn
+adm.baidu.com
 adm.beimg.com
 adm.cloud.cnfol.com
+adm.sina.com.cn
 admanager.btopenworld.com
 admanager.carsoup.com
 admanager.collegepublisher.com
@@ -2144,6 +2166,7 @@ adnet.biz
 adnet.com
 adnet.de
 adnet.lt
+adnet.qq.com
 adnet.ru
 adnet.sohu.com
 adnetwork-adserver.aiactiv.io
@@ -2156,6 +2179,7 @@ adnetwork.net
 adnetwork.nextgen.net
 adnetwork.rovicorp.com
 adnetwork.vn
+adnewnc.app.autohome.com.cn
 adnium.com
 adnxs-simple.com
 adnxs.com
@@ -2163,12 +2187,15 @@ adnxs.net
 adnxs.revsci.net
 ado35vj3i.com
 adotube.com
+adp.atm.youku.com
 adp.cnool.net
 adpai.thepaper.cn
 adpartner.pro
 adpass.co.uk
 adpimg.yicha.jp
 adping.qq.com
+adplay.tudou.com
+adproxy.autohome.com.cn
 adpulse.ads.targetnet.com
 adpush.cn
 adpush.goforandroid.com
@@ -2226,10 +2253,13 @@ ads-drcn.platform.hihonorcloud.com
 ads-game-187f4.firebaseapp.com
 ads-game-configuration-master.ads.prd.ie.internal.unity3d.com
 ads-gdl.imovideo.ru
+ads-hera-s1.xhscdn.com
 ads-i1.xhscdn.com
+ads-i10.xhscdn.com
 ads-i2.xhscdn.com
 ads-i3.xhscdn.com
 ads-i4.xhscdn.com
+ads-i8.xhscdn.com
 ads-image.production-public.tubi.io
 ads-img-al.xhscdn.com
 ads-img-bak.xhscdn.com
@@ -2238,6 +2268,7 @@ ads-img.mozilla.org
 ads-interfaces.sc-cdn.net
 ads-ios-sdk.ogury.co
 ads-leaseweb.appsgeyser.com
+ads-leona-s1.xhscdn.com
 ads-lot.ru
 ads-m.rustore.ru
 ads-marketing-vivofs.vivo.com.cn
@@ -2268,8 +2299,13 @@ ads-server.mxplay.com
 ads-service.api.linkme.global
 ads-sg.tiktok.com
 ads-shopping.shouqianba.com
+ads-splash-i1.xhscdn.com
+ads-splash-i2.xhscdn.com
+ads-splash-v1.xhscdn.com
+ads-splash-v2.xhscdn.com
 ads-static.conde.digital
 ads-static.phonepe.com
+ads-static.xhscdn.com
 ads-stats.com
 ads-t.ru
 ads-thanhnien-vn.cdn.ampproject.org
@@ -2283,6 +2319,7 @@ ads-ttp2.tiktokw.eu
 ads-twitter.com
 ads-union.jd.com
 ads-us.pictela.net
+ads-v1.xhscdn.com
 ads-video-al.xhscdn.com
 ads-video-qc.xhscdn.com
 ads-vp5.xhscdn.com
@@ -3546,9 +3583,14 @@ adsdk.picooapps.com
 adsdk.vivo.com.cn
 adsdk.vrvm.com
 adsdk.yandex.ru
+adse.wsa.ximalaya.com
 adse.ximalaya.com
+adsebs.ximalaya.com
+adsehera.ximalaya.com
+adsence.sogou.com
 adsense.com
 adsense.google.cn
+adsense.html5.qq.com
 adserv.bravenet.com
 adserv.lwmn.net
 adserv.maineguide.com
@@ -3817,18 +3859,25 @@ adservice.kugou.com
 adservice.sbs.co.kr
 adservice.sigmob.cn
 adservice.tohsoft.com
+adserviceretry.kugou.com
 adserving.aan.speedshiftmedia.com
 adserving.menatech.net
 adserving.speedshiftmedia.com
 adserving.unibet.com
 adsfile.bssdlbig.kugou.com
 adsfile.qq.com
+adsfilebssdlbig.ali.kugou.com
+adsfileretry.service.kugou.com
+adshare.toutiao.com
 adshow.58.com
 adshow.it168.com
 adshows.21cn.com
 adsimg.kompas.com
 adslot.com
 adslot.uc.cn
+adslvfile.qq.com
+adslvseed.qq.com
+adsmind.apdcdn.tc.qq.com
 adsmind.gdtimg.com
 adsmind.ugdtimg.com
 adsmogo.mobi
@@ -3846,6 +3895,8 @@ adspages.ero-advertising.com
 adspcces.ero-advertising.com
 adsplay.net
 adspruce.com
+adsqqclick.qq.com
+adsrich.qq.com
 adsrv.deviantart.com
 adsrv.dispatch.com
 adsrv.eacdn.com
@@ -3861,6 +3912,7 @@ adsrv2.wilmingtonstar.com
 adsrvr.com
 adsrvr.io
 adsrvr.org
+adss.video.qq.com
 adssl01.adtech.fr
 adssl01.adtech.us
 adssl02.adtech.fr
@@ -3872,6 +3924,8 @@ adstat.izuiyou.com
 adstatic.zhihu.com
 adstats.tencentmusic.com
 adsterra.com
+adstextview.qq.com
+adstrategy.biz.weibo.com
 adstream.123.sogoucdn.com
 adstream.cardboardfish.com
 adsunion.com
@@ -3914,6 +3968,7 @@ adtechus.com
 adtheorent.com
 adtimaserver.vn
 adtrack-intl.ucweb.com
+adtrack.58.com
 adtrack.adleadevent.com
 adtrack.alchemy-web.jp
 adtrack.appcpi.net
@@ -3935,6 +3990,7 @@ adtracker.medproad.com
 adtracker.mkjigsaw.com
 adtracker.oilpainting.colorbynumber.veraxen.com
 adtracking.vinden.nl
+adui.tg.meitu.com
 adunit.cdn.auditude.com
 adunit.chango.com
 adv-adserver.com
@@ -4015,6 +4071,7 @@ adview.com
 adview.pl
 advmob.cn
 adw.ero-advertising.com
+adwbs.ximalaya.com
 adwords-community.com
 adwords.com
 adwords2.paretologic.revenuewire.net
@@ -4046,6 +4103,7 @@ adx-saas.advlion.com
 adx-sg-req.bridgeoos.com
 adx-sg.ads.heytapmobi.com
 adx-sg.ads.heytapmobile.com
+adx-static.ksosoft.com
 adx-strategy-api-cn.statisticslinks.com
 adx-th.ads.heytapmobile.com
 adx-tk.rayjump.com
@@ -4175,6 +4233,7 @@ alhgxftiz.com
 ali-ad.a.yximgs.com
 alimama.alicdn.com
 alitui.weibo.com
+alitui.weibo.com.cn
 alizfv2ls3.com
 alldcs.outbrain.com
 alldcs.outbrain.org
@@ -4299,6 +4358,7 @@ api.glance.inmobi.com
 api.iad-05.braze.com
 api.inmobi.com
 api.mobgi.com
+api.newad.ifeng.com
 api.sgp777-ads.vip
 api.smartnews-ads.com
 api.ssp.xcultur.com
@@ -4538,6 +4598,7 @@ banner.themediaplanets.com
 banner.titan-dsl.de
 banner.titanpoker.com
 banner.trangvangvietnam.com
+bannera.kingsoft-office-service.com
 bannerads.anytimenews.com
 bannerads.de
 bannerads.zwire.com
@@ -5076,6 +5137,8 @@ click.liftoff.io
 click.speee-ad.jp
 click.ssp.d2c.ne.jp
 click.tanx.com
+click.uve.mobile.sina.cn
+click.uve.weibo.com
 clickc.admaster.com.cn
 clicktrack.pubmatic.com
 clik2008.popunder.ru
@@ -5166,6 +5229,7 @@ cp.qbaobei.com
 cp2.eastmoney.com
 cpa.adcolony.com
 cpanel.nativeads.com
+cpc.sogou.com
 cpi.adflex.vn
 cpm.cm.kankan.com
 cpm.reload.ad
@@ -5346,6 +5410,7 @@ dbta.ero-advertising.com
 dbzolzzy7s.com
 dc.ads.linkedin.com
 dc.sigmob.cn
+dcads.sina.com.cn
 dcci.adsame.com
 dcdn.adnxs.com
 dcfxk68sp2.com
@@ -5469,6 +5534,7 @@ dneimig.com
 dnminullwq.com
 dnnxq2b16.com
 do7gsv4xsf.com
+docerad.wps.cn
 dofmwousyu.icu
 dolphin-center.adsame.com
 dolphin.adsame.com
@@ -5535,6 +5601,8 @@ dsp.nativeads.com
 dsp.newsbreak.com
 dsp.reacheffect.com
 dsp.send.microad-cn.com
+dsp.simba.taobao.com
+dsp.toutiao.com
 dsp.v.fwmrm.net
 dsp.wtf
 dsp.xapads.com
@@ -5543,6 +5611,8 @@ dsp3.adtelligent.com
 dspbeacons.error.ihasdsp.inmobi.com
 dspimg.adsame.com
 dsplog-adnet.vivo.com.cn
+dspmnt.autohome.com.cn
+dspsdk.pinduoduo.com
 dspserver.ad.cmvideo.cn
 dspwin.adsame.com
 dsum-sec.casalemedia.com
@@ -5975,6 +6045,7 @@ g86a0qbf1h.com
 g89eyc8a1.com
 g94qqcmsqw.com
 ga1.3dmgame.com
+gad.kugou.com
 gads.pubmatic.com
 gajime.popunder.ru
 gam.adnxs.com
@@ -6085,6 +6156,9 @@ gla3sr9r1m.com
 glance-internal.inmobi.com
 glance.inmobi.com
 glb.adtechus.com
+global-ad-extranet-pri-azams.alb.xiaomi.com
+global-ad-extranet-pri-azpn.alb.xiaomi.com
+global-ad-intl-pri-alisgp.alb.xiaomi.com
 global.adserver.yahoo.com
 global.event.prod.bidr.io
 globalapi.ad.xiaomi.com
@@ -6189,6 +6263,7 @@ h7ima6w5k.com
 h8cjr6nhm.com
 h9806gjhz.com
 hades.qyer.com
+haitaoad.nosdn.127.net
 halo.ad.gt
 hanlinzhijia.net
 haokoubei.top
@@ -6365,6 +6440,7 @@ iad6.ipromote.com
 iad61-nessy-float1.dotomi.com
 iad7.ipromote.com
 iad8.ipromote.com
+iadmatvideo.nosdn.127.net
 iadsvbox2.com
 iari2sq1ve.com
 ib.3lift.com
@@ -7203,11 +7279,13 @@ mobile.eu-west.aps.axp.amazon-adsystem.com
 mobile.mng-ads.com
 mobile.smartadserver.com
 mobile.us-east.aps.axp.amazon-adsystem.com
+mobilead.kuwo.cn
 mobileads.ero-advertising.com
 mobvista.com
 mon.adx.vn
 monitor.l.qq.com
 moon.ibytecdn.cn
+motu.p4p.sina.com.cn
 mountain.zhidao.baidu.com
 movieads.ero-advertising.com
 mp1sy1nri8.com
@@ -7253,6 +7331,7 @@ multiply06.com
 multiwall-ads.shop
 musclesaskewfeeding.com
 mv.outbrain.com
+mvads.kugou.com
 mw-encyclopediabritannica.adsbynimbus.com
 mw.adwo.com
 mweb-hb.presage.io
@@ -7540,6 +7619,7 @@ p4dt2-9fzxj.ads.tremorhub.com
 p4dt2-hr9oj.ads.tremorhub.com
 p4dt2-scyd6.ads.tremorhub.com
 p4dt2-uma55.ads.tremorhub.com
+p4p.sina.com.cn
 p5-ad.adukwai.com
 p5-be-pack-sign.pglstatp-toutiao.com
 p5-tube.adukwai.com
@@ -7579,6 +7659,9 @@ pangle.io
 pangle.io.edgekey.net
 pangolin-dsp-toutiao-b.com
 pangolin-dsp-toutiao.com
+pangolin-hl.snssdk.com
+pangolin-lf.snssdk.com
+pangolin-lq.snssdk.com
 pangolin-sdk-toutiao-b.com
 pangolin-sdk-toutiao.com
 pangolin-sdk-toutiao1.com
@@ -7623,11 +7706,14 @@ perceptive47.com
 permutation63.com
 pfac2u4n5.com
 pfh01c50p.com
+pfp.sina.com.cn
 pg-ad-b1.nosdn.127.net
 pg-prebid-server-aws-ane1.rubiconproject.com
 pg-prebid-server-aws-usw2.rubiconproject.com
 pg-prebid-server.rubiconproject.com
 pg308-zmbra.ads.tremorhub.com
+pgdt.gtimg.cn
+pgdt.ugdtimg.com
 pge.unityads.unity3d.com
 ph-ad01.focalink.com
 ph-ad02.focalink.com
@@ -7824,6 +7910,7 @@ prod.html5-ads.vk-apps.com
 prod.tahoe-analytics.publishers.advertising.a2z.com
 profile.adkmob.com
 profitablecpmratenetwork.com
+promote.biz.weibo.cn
 property58.top
 prosecute39.top
 ps-eu.amazon-adsystem.com
@@ -8418,6 +8505,7 @@ s.ad.smaato.net
 s.adroll.com
 s.ads.sohu.com
 s.adx.io
+s.alitui.weibo.com
 s.amazon-adsystem.com
 s.console.adtarget.com.tr
 s.cpro.baidu.com
@@ -8486,6 +8574,18 @@ sanme2.taisantech.com
 sapatoru.widget.criteo.com
 sapi.ads.oppomobile.com
 sargas.iad-03.braze.com
+sax.mobile.sina.cn
+sax.sina.cn
+sax1.sina.com.cn
+sax2.sina.com.cn
+sax3.sina.com.cn
+sax4.sina.com.cn
+sax5.sina.com.cn
+sax6.sina.com.cn
+sax7.sina.com.cn
+sax8.sina.com.cn
+sax9.sina.com.cn
+saxd.sina.com.cn
 sayhello.popunder.ru
 sbbd1.qulishi.com
 sbjwi560s.com
@@ -8523,6 +8623,7 @@ sdk.inmobi.cn
 sdk.inmobi.com
 sdk.mediav.com
 sdk.mobads.adwangmai.com
+sdkclick.mobile.sina.cn
 sdkconfig.ad.india.xiaomi.com
 sdkconfig.ad.intl.xiaomi.com
 sdkconfig.ad.xiaomi.com
@@ -8746,7 +8847,9 @@ spike669.popunder.ru
 spire.aarki.net
 spixel.adsafeprotected.com
 splash-ad.classting.com
+splash-online-decision.xiaohongshu.com
 splash-screen.voodoo-ads.io
+splashimgbssdl.yun.kugou.com
 spnet2-1.i-mobile.co.jp
 spnet33.i-mobile.co.jp
 sponsored-ads-eu.amazon-adsystem.com
@@ -8806,6 +8909,7 @@ ssp.igaw.io
 ssp.imedia.cz
 ssp.inmobi.com
 ssp.kdnet.net
+ssp.kssws.ks-cdn.com
 ssp.lkqd.net
 ssp.mediation.trnox.com
 ssp.moeli.net
@@ -8816,6 +8920,7 @@ ssp.send.microad.jp
 ssp.send.microadinc.com
 ssp.seznam.cz
 ssp.streamrail.net
+ssp.xiaomi.com
 ssp.zf313.com
 sspservice.ad-survey.com
 sssvd.china.com
@@ -9662,8 +9767,13 @@ w97nv5ibv4.com
 wackighuqaposf.com
 wahacondrax.iad-03.braze.com
 waj301k9sb.com
+wangmeng.baidu.cn
+wangmeng.baidu.com
+wangmeng.sogou.com
 wap1.laogu.wang
+wapwbclick.mobile.sina.cn
 wat.ad.daum.net
+wbclick.mobile.sina.cn
 wcu79k85a.com
 wcx3gf.site
 wd.adcolony.com
@@ -9850,6 +9960,7 @@ wydk6zdk2.com
 wyqqanziid.com
 wz2jy3t94.com
 wzwkckcqfmpmil.com
+x.adnet.qq.com
 x.bidswitch.net
 x1.52aoteman.com
 x2.mookie1.com

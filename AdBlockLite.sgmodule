@@ -1196,6 +1196,7 @@ DOMAIN,ad-hub.dable.io,REJECT
 DOMAIN,ad-hub.it,REJECT
 DOMAIN,ad-im-cmg.streamguys1.com,REJECT
 DOMAIN,ad-img.diyidan.net,REJECT
+DOMAIN,ad-incentive.ximalaya.com,REJECT
 DOMAIN,ad-indicator.com,REJECT
 DOMAIN,ad-kraft.aloe-tallow.com,REJECT
 DOMAIN,ad-link.jp,REJECT
@@ -1377,6 +1378,7 @@ DOMAIN,ad.bubblestat.com,REJECT
 DOMAIN,ad.buzzvil.com,REJECT
 DOMAIN,ad.bwton.com,REJECT
 DOMAIN,ad.byfuh.com,REJECT
+DOMAIN,ad.c.ximalaya.com,REJECT
 DOMAIN,ad.ca.doubleclick.net,REJECT
 DOMAIN,ad.cacafly.com,REJECT
 DOMAIN,ad.caiyunapp.com,REJECT
@@ -1447,6 +1449,7 @@ DOMAIN,ad.eporner.com,REJECT
 DOMAIN,ad.eroplay.tech,REJECT
 DOMAIN,ad.es.doubleclick.net,REJECT
 DOMAIN,ad.ettoday.net,REJECT
+DOMAIN,ad.eu.xiaomi.com,REJECT
 DOMAIN,ad.eurosport.com,REJECT
 DOMAIN,ad.eva.vn,REJECT
 DOMAIN,ad.everytime.kr,REJECT
@@ -1514,6 +1517,7 @@ DOMAIN,ad.iloveinterracial.com,REJECT
 DOMAIN,ad.imediaaudiences.com,REJECT
 DOMAIN,ad.imp.joins.com,REJECT
 DOMAIN,ad.in.doubleclick.net,REJECT
+DOMAIN,ad.india.xiaomi.com,REJECT
 DOMAIN,ad.infoseek.com,REJECT
 DOMAIN,ad.inhaabit.com,REJECT
 DOMAIN,ad.insight.a-i-ad.com,REJECT
@@ -1596,6 +1600,7 @@ DOMAIN,ad.mediba.jp,REJECT
 DOMAIN,ad.medyanetads.com,REJECT
 DOMAIN,ad.mi.com,REJECT
 DOMAIN,ad.missena.io,REJECT
+DOMAIN,ad.miui.com,REJECT
 DOMAIN,ad.mo.doubleclick.net,REJECT
 DOMAIN,ad.mobadme.jp,REJECT
 DOMAIN,ad.mobile.youku.com,REJECT
@@ -1687,6 +1692,7 @@ DOMAIN,ad.richmob.cn,REJECT
 DOMAIN,ad.ro.doubleclick.net,REJECT
 DOMAIN,ad.rs.doubleclick.net,REJECT
 DOMAIN,ad.ru.doubleclick.net,REJECT
+DOMAIN,ad.rus.xiaomi.com,REJECT
 DOMAIN,ad.samsungadhub.com,REJECT
 DOMAIN,ad.santa.lv,REJECT
 DOMAIN,ad.se.doubleclick.net,REJECT
@@ -1753,6 +1759,7 @@ DOMAIN,ad.us.sinaimg.cn,REJECT
 DOMAIN,ad.usatoday.com,REJECT
 DOMAIN,ad.userporn.com,REJECT
 DOMAIN,ad.utop.ir,REJECT
+DOMAIN,ad.v6.kuaishou.com,REJECT
 DOMAIN,ad.val.jp,REJECT
 DOMAIN,ad.valuecalling.com,REJECT
 DOMAIN,ad.ve.doubleclick.net,REJECT
@@ -1896,6 +1903,7 @@ DOMAIN,ad2.lupa.cz,REJECT
 DOMAIN,ad2.nationalreview.com,REJECT
 DOMAIN,ad2.nend.net,REJECT
 DOMAIN,ad2.pl,REJECT
+DOMAIN,ad2.sina.com.cn,REJECT
 DOMAIN,ad2.speedbit.com,REJECT
 DOMAIN,ad2.thumbs.ero-advertising.com,REJECT
 DOMAIN,ad2.turn.com,REJECT
@@ -1926,6 +1934,7 @@ DOMAIN,ad3.iinfo.cz,REJECT
 DOMAIN,ad3.lbn.ru,REJECT
 DOMAIN,ad3.nationalreview.com,REJECT
 DOMAIN,ad3.nend.net,REJECT
+DOMAIN,ad3.sina.com.cn,REJECT
 DOMAIN,ad3.speedbit.com,REJECT
 DOMAIN,ad3.udn.com,REJECT
 DOMAIN,ad3.xrea.com,REJECT
@@ -1950,6 +1959,7 @@ DOMAIN,ad4.gueb.com,REJECT
 DOMAIN,ad4.i2i.jp,REJECT
 DOMAIN,ad4.layerads.ero-advertising.com,REJECT
 DOMAIN,ad4.lbn.ru,REJECT
+DOMAIN,ad4.sina.com.cn,REJECT
 DOMAIN,ad4.speedbit.com,REJECT
 DOMAIN,ad4.thumbs.ero-advertising.com,REJECT
 DOMAIN,ad4.udn.com,REJECT
@@ -2018,14 +2028,19 @@ DOMAIN,adashx.ut.taobao.com,REJECT
 DOMAIN,adashx.ut.youku.com,REJECT
 DOMAIN,adasset.ethersaga.online,REJECT
 DOMAIN,adasset.flixfiend.top,REJECT
+DOMAIN,adavideo.baidu.com,REJECT
 DOMAIN,adbanner.adxcore.com,REJECT
 DOMAIN,adbd.liuxue86.com,REJECT
+DOMAIN,adbehavior.wsa.ximalaya.com,REJECT
+DOMAIN,adbehavior.ximalaya.com,REJECT
 DOMAIN,adbfkaoxvm.in,REJECT
+DOMAIN,adbkwai.com,REJECT
 DOMAIN,adblade.com,REJECT
 DOMAIN,adbox.lv,REJECT
 DOMAIN,adbox.sina.com.cn,REJECT
 DOMAIN,adbro.me,REJECT
 DOMAIN,adbroker.de,REJECT
+DOMAIN,adbs.ximalaya.com,REJECT
 DOMAIN,adbsdk.flyermobi.com,REJECT
 DOMAIN,adc-ad-assets.adtilt.com,REJECT
 DOMAIN,adc3-assets.adcolony.com,REJECT
@@ -2041,6 +2056,7 @@ DOMAIN,adclick.tencentmusic.com,REJECT
 DOMAIN,adcode.adengage.com,REJECT
 DOMAIN,adcode.rontar.com,REJECT
 DOMAIN,adcolony.com,REJECT
+DOMAIN,adcontrol.tudou.com,REJECT
 DOMAIN,addelivery-engine-api.voodoo-ads.io,REJECT
 DOMAIN,addelivery.thestreet.com,REJECT
 DOMAIN,additional59.top,REJECT
@@ -2068,6 +2084,7 @@ DOMAIN,adgeo.corp.163.com,REJECT
 DOMAIN,adgrx.com,REJECT
 DOMAIN,adhitzads.com,REJECT
 DOMAIN,adhood.com,REJECT
+DOMAIN,adim.pinduoduo.com,REJECT
 DOMAIN,adimg.163.com,REJECT
 DOMAIN,adimg.activeadv.net,REJECT
 DOMAIN,adimg.com.com,REJECT
@@ -2086,8 +2103,10 @@ DOMAIN,adingo.jp,REJECT
 DOMAIN,aditude.prebid-server.com,REJECT
 DOMAIN,adiy42o0w.com,REJECT
 DOMAIN,adjb.5nd.com,REJECT
+DOMAIN,adjs-default-scd.e.kuaishou.com,REJECT
 DOMAIN,adkmob.com,REJECT
 DOMAIN,adkwai.com,REJECT
+DOMAIN,adlaunch.moji.com,REJECT
 DOMAIN,adlaunch.qingting.fm,REJECT
 DOMAIN,adlaunch.qtfm.cn,REJECT
 DOMAIN,adlog-js.e.kuaishou.com,REJECT
@@ -2100,8 +2119,11 @@ DOMAIN,adlog.tagtic.cn,REJECT
 DOMAIN,adlog.vivo.com.cn,REJECT
 DOMAIN,adm.52swine.com,REJECT
 DOMAIN,adm.6park.com,REJECT
+DOMAIN,adm.baidu.cn,REJECT
+DOMAIN,adm.baidu.com,REJECT
 DOMAIN,adm.beimg.com,REJECT
 DOMAIN,adm.cloud.cnfol.com,REJECT
+DOMAIN,adm.sina.com.cn,REJECT
 DOMAIN,admanager.btopenworld.com,REJECT
 DOMAIN,admanager.carsoup.com,REJECT
 DOMAIN,admanager.collegepublisher.com,REJECT
@@ -2149,6 +2171,7 @@ DOMAIN,adnet.biz,REJECT
 DOMAIN,adnet.com,REJECT
 DOMAIN,adnet.de,REJECT
 DOMAIN,adnet.lt,REJECT
+DOMAIN,adnet.qq.com,REJECT
 DOMAIN,adnet.ru,REJECT
 DOMAIN,adnet.sohu.com,REJECT
 DOMAIN,adnetwork-adserver.aiactiv.io,REJECT
@@ -2161,6 +2184,7 @@ DOMAIN,adnetwork.net,REJECT
 DOMAIN,adnetwork.nextgen.net,REJECT
 DOMAIN,adnetwork.rovicorp.com,REJECT
 DOMAIN,adnetwork.vn,REJECT
+DOMAIN,adnewnc.app.autohome.com.cn,REJECT
 DOMAIN,adnium.com,REJECT
 DOMAIN,adnxs-simple.com,REJECT
 DOMAIN,adnxs.com,REJECT
@@ -2168,12 +2192,15 @@ DOMAIN,adnxs.net,REJECT
 DOMAIN,adnxs.revsci.net,REJECT
 DOMAIN,ado35vj3i.com,REJECT
 DOMAIN,adotube.com,REJECT
+DOMAIN,adp.atm.youku.com,REJECT
 DOMAIN,adp.cnool.net,REJECT
 DOMAIN,adpai.thepaper.cn,REJECT
 DOMAIN,adpartner.pro,REJECT
 DOMAIN,adpass.co.uk,REJECT
 DOMAIN,adpimg.yicha.jp,REJECT
 DOMAIN,adping.qq.com,REJECT
+DOMAIN,adplay.tudou.com,REJECT
+DOMAIN,adproxy.autohome.com.cn,REJECT
 DOMAIN,adpulse.ads.targetnet.com,REJECT
 DOMAIN,adpush.cn,REJECT
 DOMAIN,adpush.goforandroid.com,REJECT
@@ -2231,10 +2258,13 @@ DOMAIN,ads-drcn.platform.hihonorcloud.com,REJECT
 DOMAIN,ads-game-187f4.firebaseapp.com,REJECT
 DOMAIN,ads-game-configuration-master.ads.prd.ie.internal.unity3d.com,REJECT
 DOMAIN,ads-gdl.imovideo.ru,REJECT
+DOMAIN,ads-hera-s1.xhscdn.com,REJECT
 DOMAIN,ads-i1.xhscdn.com,REJECT
+DOMAIN,ads-i10.xhscdn.com,REJECT
 DOMAIN,ads-i2.xhscdn.com,REJECT
 DOMAIN,ads-i3.xhscdn.com,REJECT
 DOMAIN,ads-i4.xhscdn.com,REJECT
+DOMAIN,ads-i8.xhscdn.com,REJECT
 DOMAIN,ads-image.production-public.tubi.io,REJECT
 DOMAIN,ads-img-al.xhscdn.com,REJECT
 DOMAIN,ads-img-bak.xhscdn.com,REJECT
@@ -2243,6 +2273,7 @@ DOMAIN,ads-img.mozilla.org,REJECT
 DOMAIN,ads-interfaces.sc-cdn.net,REJECT
 DOMAIN,ads-ios-sdk.ogury.co,REJECT
 DOMAIN,ads-leaseweb.appsgeyser.com,REJECT
+DOMAIN,ads-leona-s1.xhscdn.com,REJECT
 DOMAIN,ads-lot.ru,REJECT
 DOMAIN,ads-m.rustore.ru,REJECT
 DOMAIN,ads-marketing-vivofs.vivo.com.cn,REJECT
@@ -2273,8 +2304,13 @@ DOMAIN,ads-server.mxplay.com,REJECT
 DOMAIN,ads-service.api.linkme.global,REJECT
 DOMAIN,ads-sg.tiktok.com,REJECT
 DOMAIN,ads-shopping.shouqianba.com,REJECT
+DOMAIN,ads-splash-i1.xhscdn.com,REJECT
+DOMAIN,ads-splash-i2.xhscdn.com,REJECT
+DOMAIN,ads-splash-v1.xhscdn.com,REJECT
+DOMAIN,ads-splash-v2.xhscdn.com,REJECT
 DOMAIN,ads-static.conde.digital,REJECT
 DOMAIN,ads-static.phonepe.com,REJECT
+DOMAIN,ads-static.xhscdn.com,REJECT
 DOMAIN,ads-stats.com,REJECT
 DOMAIN,ads-t.ru,REJECT
 DOMAIN,ads-thanhnien-vn.cdn.ampproject.org,REJECT
@@ -2288,6 +2324,7 @@ DOMAIN,ads-ttp2.tiktokw.eu,REJECT
 DOMAIN,ads-twitter.com,REJECT
 DOMAIN,ads-union.jd.com,REJECT
 DOMAIN,ads-us.pictela.net,REJECT
+DOMAIN,ads-v1.xhscdn.com,REJECT
 DOMAIN,ads-video-al.xhscdn.com,REJECT
 DOMAIN,ads-video-qc.xhscdn.com,REJECT
 DOMAIN,ads-vp5.xhscdn.com,REJECT
@@ -3551,9 +3588,14 @@ DOMAIN,adsdk.picooapps.com,REJECT
 DOMAIN,adsdk.vivo.com.cn,REJECT
 DOMAIN,adsdk.vrvm.com,REJECT
 DOMAIN,adsdk.yandex.ru,REJECT
+DOMAIN,adse.wsa.ximalaya.com,REJECT
 DOMAIN,adse.ximalaya.com,REJECT
+DOMAIN,adsebs.ximalaya.com,REJECT
+DOMAIN,adsehera.ximalaya.com,REJECT
+DOMAIN,adsence.sogou.com,REJECT
 DOMAIN,adsense.com,REJECT
 DOMAIN,adsense.google.cn,REJECT
+DOMAIN,adsense.html5.qq.com,REJECT
 DOMAIN,adserv.bravenet.com,REJECT
 DOMAIN,adserv.lwmn.net,REJECT
 DOMAIN,adserv.maineguide.com,REJECT
@@ -3822,18 +3864,25 @@ DOMAIN,adservice.kugou.com,REJECT
 DOMAIN,adservice.sbs.co.kr,REJECT
 DOMAIN,adservice.sigmob.cn,REJECT
 DOMAIN,adservice.tohsoft.com,REJECT
+DOMAIN,adserviceretry.kugou.com,REJECT
 DOMAIN,adserving.aan.speedshiftmedia.com,REJECT
 DOMAIN,adserving.menatech.net,REJECT
 DOMAIN,adserving.speedshiftmedia.com,REJECT
 DOMAIN,adserving.unibet.com,REJECT
 DOMAIN,adsfile.bssdlbig.kugou.com,REJECT
 DOMAIN,adsfile.qq.com,REJECT
+DOMAIN,adsfilebssdlbig.ali.kugou.com,REJECT
+DOMAIN,adsfileretry.service.kugou.com,REJECT
+DOMAIN,adshare.toutiao.com,REJECT
 DOMAIN,adshow.58.com,REJECT
 DOMAIN,adshow.it168.com,REJECT
 DOMAIN,adshows.21cn.com,REJECT
 DOMAIN,adsimg.kompas.com,REJECT
 DOMAIN,adslot.com,REJECT
 DOMAIN,adslot.uc.cn,REJECT
+DOMAIN,adslvfile.qq.com,REJECT
+DOMAIN,adslvseed.qq.com,REJECT
+DOMAIN,adsmind.apdcdn.tc.qq.com,REJECT
 DOMAIN,adsmind.gdtimg.com,REJECT
 DOMAIN,adsmind.ugdtimg.com,REJECT
 DOMAIN,adsmogo.mobi,REJECT
@@ -3851,6 +3900,8 @@ DOMAIN,adspages.ero-advertising.com,REJECT
 DOMAIN,adspcces.ero-advertising.com,REJECT
 DOMAIN,adsplay.net,REJECT
 DOMAIN,adspruce.com,REJECT
+DOMAIN,adsqqclick.qq.com,REJECT
+DOMAIN,adsrich.qq.com,REJECT
 DOMAIN,adsrv.deviantart.com,REJECT
 DOMAIN,adsrv.dispatch.com,REJECT
 DOMAIN,adsrv.eacdn.com,REJECT
@@ -3866,6 +3917,7 @@ DOMAIN,adsrv2.wilmingtonstar.com,REJECT
 DOMAIN,adsrvr.com,REJECT
 DOMAIN,adsrvr.io,REJECT
 DOMAIN,adsrvr.org,REJECT
+DOMAIN,adss.video.qq.com,REJECT
 DOMAIN,adssl01.adtech.fr,REJECT
 DOMAIN,adssl01.adtech.us,REJECT
 DOMAIN,adssl02.adtech.fr,REJECT
@@ -3877,6 +3929,8 @@ DOMAIN,adstat.izuiyou.com,REJECT
 DOMAIN,adstatic.zhihu.com,REJECT
 DOMAIN,adstats.tencentmusic.com,REJECT
 DOMAIN,adsterra.com,REJECT
+DOMAIN,adstextview.qq.com,REJECT
+DOMAIN,adstrategy.biz.weibo.com,REJECT
 DOMAIN,adstream.123.sogoucdn.com,REJECT
 DOMAIN,adstream.cardboardfish.com,REJECT
 DOMAIN,adsunion.com,REJECT
@@ -3919,6 +3973,7 @@ DOMAIN,adtechus.com,REJECT
 DOMAIN,adtheorent.com,REJECT
 DOMAIN,adtimaserver.vn,REJECT
 DOMAIN,adtrack-intl.ucweb.com,REJECT
+DOMAIN,adtrack.58.com,REJECT
 DOMAIN,adtrack.adleadevent.com,REJECT
 DOMAIN,adtrack.alchemy-web.jp,REJECT
 DOMAIN,adtrack.appcpi.net,REJECT
@@ -3940,6 +3995,7 @@ DOMAIN,adtracker.medproad.com,REJECT
 DOMAIN,adtracker.mkjigsaw.com,REJECT
 DOMAIN,adtracker.oilpainting.colorbynumber.veraxen.com,REJECT
 DOMAIN,adtracking.vinden.nl,REJECT
+DOMAIN,adui.tg.meitu.com,REJECT
 DOMAIN,adunit.cdn.auditude.com,REJECT
 DOMAIN,adunit.chango.com,REJECT
 DOMAIN,adv-adserver.com,REJECT
@@ -4020,6 +4076,7 @@ DOMAIN,adview.com,REJECT
 DOMAIN,adview.pl,REJECT
 DOMAIN,advmob.cn,REJECT
 DOMAIN,adw.ero-advertising.com,REJECT
+DOMAIN,adwbs.ximalaya.com,REJECT
 DOMAIN,adwords-community.com,REJECT
 DOMAIN,adwords.com,REJECT
 DOMAIN,adwords2.paretologic.revenuewire.net,REJECT
@@ -4051,6 +4108,7 @@ DOMAIN,adx-saas.advlion.com,REJECT
 DOMAIN,adx-sg-req.bridgeoos.com,REJECT
 DOMAIN,adx-sg.ads.heytapmobi.com,REJECT
 DOMAIN,adx-sg.ads.heytapmobile.com,REJECT
+DOMAIN,adx-static.ksosoft.com,REJECT
 DOMAIN,adx-strategy-api-cn.statisticslinks.com,REJECT
 DOMAIN,adx-th.ads.heytapmobile.com,REJECT
 DOMAIN,adx-tk.rayjump.com,REJECT
@@ -4180,6 +4238,7 @@ DOMAIN,alhgxftiz.com,REJECT
 DOMAIN,ali-ad.a.yximgs.com,REJECT
 DOMAIN,alimama.alicdn.com,REJECT
 DOMAIN,alitui.weibo.com,REJECT
+DOMAIN,alitui.weibo.com.cn,REJECT
 DOMAIN,alizfv2ls3.com,REJECT
 DOMAIN,alldcs.outbrain.com,REJECT
 DOMAIN,alldcs.outbrain.org,REJECT
@@ -4304,6 +4363,7 @@ DOMAIN,api.glance.inmobi.com,REJECT
 DOMAIN,api.iad-05.braze.com,REJECT
 DOMAIN,api.inmobi.com,REJECT
 DOMAIN,api.mobgi.com,REJECT
+DOMAIN,api.newad.ifeng.com,REJECT
 DOMAIN,api.sgp777-ads.vip,REJECT
 DOMAIN,api.smartnews-ads.com,REJECT
 DOMAIN,api.ssp.xcultur.com,REJECT
@@ -4543,6 +4603,7 @@ DOMAIN,banner.themediaplanets.com,REJECT
 DOMAIN,banner.titan-dsl.de,REJECT
 DOMAIN,banner.titanpoker.com,REJECT
 DOMAIN,banner.trangvangvietnam.com,REJECT
+DOMAIN,bannera.kingsoft-office-service.com,REJECT
 DOMAIN,bannerads.anytimenews.com,REJECT
 DOMAIN,bannerads.de,REJECT
 DOMAIN,bannerads.zwire.com,REJECT
@@ -5081,6 +5142,8 @@ DOMAIN,click.liftoff.io,REJECT
 DOMAIN,click.speee-ad.jp,REJECT
 DOMAIN,click.ssp.d2c.ne.jp,REJECT
 DOMAIN,click.tanx.com,REJECT
+DOMAIN,click.uve.mobile.sina.cn,REJECT
+DOMAIN,click.uve.weibo.com,REJECT
 DOMAIN,clickc.admaster.com.cn,REJECT
 DOMAIN,clicktrack.pubmatic.com,REJECT
 DOMAIN,clik2008.popunder.ru,REJECT
@@ -5171,6 +5234,7 @@ DOMAIN,cp.qbaobei.com,REJECT
 DOMAIN,cp2.eastmoney.com,REJECT
 DOMAIN,cpa.adcolony.com,REJECT
 DOMAIN,cpanel.nativeads.com,REJECT
+DOMAIN,cpc.sogou.com,REJECT
 DOMAIN,cpi.adflex.vn,REJECT
 DOMAIN,cpm.cm.kankan.com,REJECT
 DOMAIN,cpm.reload.ad,REJECT
@@ -5351,6 +5415,7 @@ DOMAIN,dbta.ero-advertising.com,REJECT
 DOMAIN,dbzolzzy7s.com,REJECT
 DOMAIN,dc.ads.linkedin.com,REJECT
 DOMAIN,dc.sigmob.cn,REJECT
+DOMAIN,dcads.sina.com.cn,REJECT
 DOMAIN,dcci.adsame.com,REJECT
 DOMAIN,dcdn.adnxs.com,REJECT
 DOMAIN,dcfxk68sp2.com,REJECT
@@ -5474,6 +5539,7 @@ DOMAIN,dneimig.com,REJECT
 DOMAIN,dnminullwq.com,REJECT
 DOMAIN,dnnxq2b16.com,REJECT
 DOMAIN,do7gsv4xsf.com,REJECT
+DOMAIN,docerad.wps.cn,REJECT
 DOMAIN,dofmwousyu.icu,REJECT
 DOMAIN,dolphin-center.adsame.com,REJECT
 DOMAIN,dolphin.adsame.com,REJECT
@@ -5540,6 +5606,8 @@ DOMAIN,dsp.nativeads.com,REJECT
 DOMAIN,dsp.newsbreak.com,REJECT
 DOMAIN,dsp.reacheffect.com,REJECT
 DOMAIN,dsp.send.microad-cn.com,REJECT
+DOMAIN,dsp.simba.taobao.com,REJECT
+DOMAIN,dsp.toutiao.com,REJECT
 DOMAIN,dsp.v.fwmrm.net,REJECT
 DOMAIN,dsp.wtf,REJECT
 DOMAIN,dsp.xapads.com,REJECT
@@ -5548,6 +5616,8 @@ DOMAIN,dsp3.adtelligent.com,REJECT
 DOMAIN,dspbeacons.error.ihasdsp.inmobi.com,REJECT
 DOMAIN,dspimg.adsame.com,REJECT
 DOMAIN,dsplog-adnet.vivo.com.cn,REJECT
+DOMAIN,dspmnt.autohome.com.cn,REJECT
+DOMAIN,dspsdk.pinduoduo.com,REJECT
 DOMAIN,dspserver.ad.cmvideo.cn,REJECT
 DOMAIN,dspwin.adsame.com,REJECT
 DOMAIN,dsum-sec.casalemedia.com,REJECT
@@ -5980,6 +6050,7 @@ DOMAIN,g86a0qbf1h.com,REJECT
 DOMAIN,g89eyc8a1.com,REJECT
 DOMAIN,g94qqcmsqw.com,REJECT
 DOMAIN,ga1.3dmgame.com,REJECT
+DOMAIN,gad.kugou.com,REJECT
 DOMAIN,gads.pubmatic.com,REJECT
 DOMAIN,gajime.popunder.ru,REJECT
 DOMAIN,gam.adnxs.com,REJECT
@@ -6090,6 +6161,9 @@ DOMAIN,gla3sr9r1m.com,REJECT
 DOMAIN,glance-internal.inmobi.com,REJECT
 DOMAIN,glance.inmobi.com,REJECT
 DOMAIN,glb.adtechus.com,REJECT
+DOMAIN,global-ad-extranet-pri-azams.alb.xiaomi.com,REJECT
+DOMAIN,global-ad-extranet-pri-azpn.alb.xiaomi.com,REJECT
+DOMAIN,global-ad-intl-pri-alisgp.alb.xiaomi.com,REJECT
 DOMAIN,global.adserver.yahoo.com,REJECT
 DOMAIN,global.event.prod.bidr.io,REJECT
 DOMAIN,globalapi.ad.xiaomi.com,REJECT
@@ -6194,6 +6268,7 @@ DOMAIN,h7ima6w5k.com,REJECT
 DOMAIN,h8cjr6nhm.com,REJECT
 DOMAIN,h9806gjhz.com,REJECT
 DOMAIN,hades.qyer.com,REJECT
+DOMAIN,haitaoad.nosdn.127.net,REJECT
 DOMAIN,halo.ad.gt,REJECT
 DOMAIN,hanlinzhijia.net,REJECT
 DOMAIN,haokoubei.top,REJECT
@@ -6370,6 +6445,7 @@ DOMAIN,iad6.ipromote.com,REJECT
 DOMAIN,iad61-nessy-float1.dotomi.com,REJECT
 DOMAIN,iad7.ipromote.com,REJECT
 DOMAIN,iad8.ipromote.com,REJECT
+DOMAIN,iadmatvideo.nosdn.127.net,REJECT
 DOMAIN,iadsvbox2.com,REJECT
 DOMAIN,iari2sq1ve.com,REJECT
 DOMAIN,ib.3lift.com,REJECT
@@ -7208,11 +7284,13 @@ DOMAIN,mobile.eu-west.aps.axp.amazon-adsystem.com,REJECT
 DOMAIN,mobile.mng-ads.com,REJECT
 DOMAIN,mobile.smartadserver.com,REJECT
 DOMAIN,mobile.us-east.aps.axp.amazon-adsystem.com,REJECT
+DOMAIN,mobilead.kuwo.cn,REJECT
 DOMAIN,mobileads.ero-advertising.com,REJECT
 DOMAIN,mobvista.com,REJECT
 DOMAIN,mon.adx.vn,REJECT
 DOMAIN,monitor.l.qq.com,REJECT
 DOMAIN,moon.ibytecdn.cn,REJECT
+DOMAIN,motu.p4p.sina.com.cn,REJECT
 DOMAIN,mountain.zhidao.baidu.com,REJECT
 DOMAIN,movieads.ero-advertising.com,REJECT
 DOMAIN,mp1sy1nri8.com,REJECT
@@ -7258,6 +7336,7 @@ DOMAIN,multiply06.com,REJECT
 DOMAIN,multiwall-ads.shop,REJECT
 DOMAIN,musclesaskewfeeding.com,REJECT
 DOMAIN,mv.outbrain.com,REJECT
+DOMAIN,mvads.kugou.com,REJECT
 DOMAIN,mw-encyclopediabritannica.adsbynimbus.com,REJECT
 DOMAIN,mw.adwo.com,REJECT
 DOMAIN,mweb-hb.presage.io,REJECT
@@ -7545,6 +7624,7 @@ DOMAIN,p4dt2-9fzxj.ads.tremorhub.com,REJECT
 DOMAIN,p4dt2-hr9oj.ads.tremorhub.com,REJECT
 DOMAIN,p4dt2-scyd6.ads.tremorhub.com,REJECT
 DOMAIN,p4dt2-uma55.ads.tremorhub.com,REJECT
+DOMAIN,p4p.sina.com.cn,REJECT
 DOMAIN,p5-ad.adukwai.com,REJECT
 DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com,REJECT
 DOMAIN,p5-tube.adukwai.com,REJECT
@@ -7584,6 +7664,9 @@ DOMAIN,pangle.io,REJECT
 DOMAIN,pangle.io.edgekey.net,REJECT
 DOMAIN,pangolin-dsp-toutiao-b.com,REJECT
 DOMAIN,pangolin-dsp-toutiao.com,REJECT
+DOMAIN,pangolin-hl.snssdk.com,REJECT
+DOMAIN,pangolin-lf.snssdk.com,REJECT
+DOMAIN,pangolin-lq.snssdk.com,REJECT
 DOMAIN,pangolin-sdk-toutiao-b.com,REJECT
 DOMAIN,pangolin-sdk-toutiao.com,REJECT
 DOMAIN,pangolin-sdk-toutiao1.com,REJECT
@@ -7628,11 +7711,14 @@ DOMAIN,perceptive47.com,REJECT
 DOMAIN,permutation63.com,REJECT
 DOMAIN,pfac2u4n5.com,REJECT
 DOMAIN,pfh01c50p.com,REJECT
+DOMAIN,pfp.sina.com.cn,REJECT
 DOMAIN,pg-ad-b1.nosdn.127.net,REJECT
 DOMAIN,pg-prebid-server-aws-ane1.rubiconproject.com,REJECT
 DOMAIN,pg-prebid-server-aws-usw2.rubiconproject.com,REJECT
 DOMAIN,pg-prebid-server.rubiconproject.com,REJECT
 DOMAIN,pg308-zmbra.ads.tremorhub.com,REJECT
+DOMAIN,pgdt.gtimg.cn,REJECT
+DOMAIN,pgdt.ugdtimg.com,REJECT
 DOMAIN,pge.unityads.unity3d.com,REJECT
 DOMAIN,ph-ad01.focalink.com,REJECT
 DOMAIN,ph-ad02.focalink.com,REJECT
@@ -7829,6 +7915,7 @@ DOMAIN,prod.html5-ads.vk-apps.com,REJECT
 DOMAIN,prod.tahoe-analytics.publishers.advertising.a2z.com,REJECT
 DOMAIN,profile.adkmob.com,REJECT
 DOMAIN,profitablecpmratenetwork.com,REJECT
+DOMAIN,promote.biz.weibo.cn,REJECT
 DOMAIN,property58.top,REJECT
 DOMAIN,prosecute39.top,REJECT
 DOMAIN,ps-eu.amazon-adsystem.com,REJECT
@@ -8423,6 +8510,7 @@ DOMAIN,s.ad.smaato.net,REJECT
 DOMAIN,s.adroll.com,REJECT
 DOMAIN,s.ads.sohu.com,REJECT
 DOMAIN,s.adx.io,REJECT
+DOMAIN,s.alitui.weibo.com,REJECT
 DOMAIN,s.amazon-adsystem.com,REJECT
 DOMAIN,s.console.adtarget.com.tr,REJECT
 DOMAIN,s.cpro.baidu.com,REJECT
@@ -8491,6 +8579,18 @@ DOMAIN,sanme2.taisantech.com,REJECT
 DOMAIN,sapatoru.widget.criteo.com,REJECT
 DOMAIN,sapi.ads.oppomobile.com,REJECT
 DOMAIN,sargas.iad-03.braze.com,REJECT
+DOMAIN,sax.mobile.sina.cn,REJECT
+DOMAIN,sax.sina.cn,REJECT
+DOMAIN,sax1.sina.com.cn,REJECT
+DOMAIN,sax2.sina.com.cn,REJECT
+DOMAIN,sax3.sina.com.cn,REJECT
+DOMAIN,sax4.sina.com.cn,REJECT
+DOMAIN,sax5.sina.com.cn,REJECT
+DOMAIN,sax6.sina.com.cn,REJECT
+DOMAIN,sax7.sina.com.cn,REJECT
+DOMAIN,sax8.sina.com.cn,REJECT
+DOMAIN,sax9.sina.com.cn,REJECT
+DOMAIN,saxd.sina.com.cn,REJECT
 DOMAIN,sayhello.popunder.ru,REJECT
 DOMAIN,sbbd1.qulishi.com,REJECT
 DOMAIN,sbjwi560s.com,REJECT
@@ -8528,6 +8628,7 @@ DOMAIN,sdk.inmobi.cn,REJECT
 DOMAIN,sdk.inmobi.com,REJECT
 DOMAIN,sdk.mediav.com,REJECT
 DOMAIN,sdk.mobads.adwangmai.com,REJECT
+DOMAIN,sdkclick.mobile.sina.cn,REJECT
 DOMAIN,sdkconfig.ad.india.xiaomi.com,REJECT
 DOMAIN,sdkconfig.ad.intl.xiaomi.com,REJECT
 DOMAIN,sdkconfig.ad.xiaomi.com,REJECT
@@ -8751,7 +8852,9 @@ DOMAIN,spike669.popunder.ru,REJECT
 DOMAIN,spire.aarki.net,REJECT
 DOMAIN,spixel.adsafeprotected.com,REJECT
 DOMAIN,splash-ad.classting.com,REJECT
+DOMAIN,splash-online-decision.xiaohongshu.com,REJECT
 DOMAIN,splash-screen.voodoo-ads.io,REJECT
+DOMAIN,splashimgbssdl.yun.kugou.com,REJECT
 DOMAIN,spnet2-1.i-mobile.co.jp,REJECT
 DOMAIN,spnet33.i-mobile.co.jp,REJECT
 DOMAIN,sponsored-ads-eu.amazon-adsystem.com,REJECT
@@ -8811,6 +8914,7 @@ DOMAIN,ssp.igaw.io,REJECT
 DOMAIN,ssp.imedia.cz,REJECT
 DOMAIN,ssp.inmobi.com,REJECT
 DOMAIN,ssp.kdnet.net,REJECT
+DOMAIN,ssp.kssws.ks-cdn.com,REJECT
 DOMAIN,ssp.lkqd.net,REJECT
 DOMAIN,ssp.mediation.trnox.com,REJECT
 DOMAIN,ssp.moeli.net,REJECT
@@ -8821,6 +8925,7 @@ DOMAIN,ssp.send.microad.jp,REJECT
 DOMAIN,ssp.send.microadinc.com,REJECT
 DOMAIN,ssp.seznam.cz,REJECT
 DOMAIN,ssp.streamrail.net,REJECT
+DOMAIN,ssp.xiaomi.com,REJECT
 DOMAIN,ssp.zf313.com,REJECT
 DOMAIN,sspservice.ad-survey.com,REJECT
 DOMAIN,sssvd.china.com,REJECT
@@ -9667,8 +9772,13 @@ DOMAIN,w97nv5ibv4.com,REJECT
 DOMAIN,wackighuqaposf.com,REJECT
 DOMAIN,wahacondrax.iad-03.braze.com,REJECT
 DOMAIN,waj301k9sb.com,REJECT
+DOMAIN,wangmeng.baidu.cn,REJECT
+DOMAIN,wangmeng.baidu.com,REJECT
+DOMAIN,wangmeng.sogou.com,REJECT
 DOMAIN,wap1.laogu.wang,REJECT
+DOMAIN,wapwbclick.mobile.sina.cn,REJECT
 DOMAIN,wat.ad.daum.net,REJECT
+DOMAIN,wbclick.mobile.sina.cn,REJECT
 DOMAIN,wcu79k85a.com,REJECT
 DOMAIN,wcx3gf.site,REJECT
 DOMAIN,wd.adcolony.com,REJECT
@@ -9855,6 +9965,7 @@ DOMAIN,wydk6zdk2.com,REJECT
 DOMAIN,wyqqanziid.com,REJECT
 DOMAIN,wz2jy3t94.com,REJECT
 DOMAIN,wzwkckcqfmpmil.com,REJECT
+DOMAIN,x.adnet.qq.com,REJECT
 DOMAIN,x.bidswitch.net,REJECT
 DOMAIN,x1.52aoteman.com,REJECT
 DOMAIN,x2.mookie1.com,REJECT

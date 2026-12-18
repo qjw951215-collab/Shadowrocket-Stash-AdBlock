@@ -32,6 +32,7 @@ exceptions = set(re.findall(r'^@@\|\|([a-z0-9.-]+)\^\|?$', '\n'.join(
 assert len(exceptions) > 30
 protected = exceptions | set("""
 weixin.qq.com weixinbridge.com wechat.com wechatpay.cn tenpay.com
+kraken.com kraken.app krakenassets.com krak.app krak.com bybit.com bybitglobal.com bybit.eu bybit.cloud bybitcard.com
 alipay.com alipay.cn alipayobjects.com alipayplus.com antgroup.com aliyuncs.com
 unionpay.com unionpayintl.com 95516.com paypal.com paypalobjects.com visa.com mastercard.com
 icbc.com.cn abchina.com abchina.com.cn boc.cn bankofchina.com ccb.com ccb.com.cn
@@ -73,7 +74,8 @@ for probe in ('guzzoni.apple.com', 'api-siri-prod.apple.com', 'apple-relay.cloud
     if not covers(probe, protected):
         raise ValueError('Missing AI protection: ' + probe)
 
-base=set(Path('base.txt').read_text().splitlines())
+base={line.strip().lower() for line in Path('base.txt').read_text().splitlines()
+      if line.strip() and not line.lstrip().startswith('#')}
 ad=re.compile(r'(^|[.-])(?:ads?|adx|adserv(?:er|ice)?|ads?[a-z]?(?:cdn|sdk|api|img|media|mob|click|view|tracker|exchange|network|tech|push|union|delivery|system|slot)|advert(?:ising|isement|s)?|pagead|cpro|mobads|gdt|bannerads|splashad|adshow|adlog|admaster|adsclick|admarket|adengine|adroll|adform|adnxs|doubleclick|googlesyndication|applovin|inmobi|vungle|unityads|pubmatic|rubiconproject|openx|criteo|pangle|pangolin-sdk|adsrvr|adcolony|adzerk|admarvel|admatic|adtarget|adzone|adsense|adpass|adtraffic|adpartner|adsterra|adwords)[0-9]*(?:[.-]|$)')
 def safe(h):
     return (re.fullmatch(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}',h)
@@ -131,6 +133,25 @@ shared = {h for h in candidates if shared_ads.fullmatch(h) and safe(h)}
 assert 1 <= len(video) <= 150 and 1 <= len(shared) <= 150
 print('Reading ads:', len(video), 'shared ads:', len(shared))
 selected.update(video | shared)
+# Domestic high-confidence creative/SDK host families; only actual exact names
+# present in at least one existing source, never the shared service suffix.
+cn_ad_family = re.compile(
+    r'(?:ads-(?:splash-[iv][0-9]+|[iv][0-9]+|[a-z]+-s[0-9]+|static)\.xhscdn\.com|'
+    r'pangolin-[a-z0-9]+\.snssdk\.com|ad(?:js-[a-z0-9-]+\.e|\.v[0-9]+)\.kuaishou\.com|'
+    r'adse[a-z0-9]*\.ximalaya\.com|sax[0-9]+\.sina\.com\.cn|'
+    r'global-ad-[a-z0-9-]+\.alb\.xiaomi\.com)')
+cn_family = {h for h in candidates if cn_ad_family.fullmatch(h) and safe(h) and len(h) <= 253}
+selected.update(cn_family)
+# Keep shared content, sign-in, messaging and push hosts out of exact DNS blocks.
+shared_services = set("""
+weibo.com weibo.cn api.weibo.cn api.weibo.com mapi.weibo.com m.weibo.cn
+passport.weibo.com login.sina.com.cn push.mcp.weibo.cn gw5.push.mcp.weibo.cn
+gw6.push.mcp.weibo.cn dp.im.weibo.cn sinaimg.cn sax.sina.com.cn
+xiaohongshu.com xhscdn.com edith.xiaohongshu.com sns-webpic-qc.xhscdn.com
+kuaishou.com gifshow.com yximgs.com qznovelvod.com byteimg.com zijieapi.com
+snssdk.com fqnovel.com wukong.com www.wukong.com hongguoduanju.com
+""".split())
+print('Domestic reviewed host families:', len(cn_family))
 # Only exact names found in the source lists, never entire SDK suffixes.
 assets = {'adstatic.zhihu.com', 'adimg.uve.weibo.com', 'bootpreload.uve.weibo.com',
           'ad.browser.qq.com', 'admob.xiaomi.com'}
@@ -200,6 +221,8 @@ away_extra = {h for h in away - selected - base
 print('Additional reviewed AdAway hosts:', len(away_extra))
 selected.update(away_extra)
 hosts = sorted(selected | {h for h in base if safe(h)})
+if shared_services.intersection(hosts):
+    raise ValueError('Shared service included: ' + str(sorted(shared_services.intersection(hosts))))
 check_ai(hosts)
 assert not set(hosts).intersection({'ad.abchina.com', 'adcdn.pingan.com', 'ad.10010.com',
     'api.openai.com','guzzoni.apple.com','apple-relay.apple.com','humb.apple.com',
