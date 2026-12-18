@@ -82,6 +82,7 @@ rules:
   - DOMAIN,0r5e0xvwes.com,REJECT
   - DOMAIN,0s5qb3rfz.com,REJECT
   - DOMAIN,0tc1bdbgsm.com,REJECT
+  - DOMAIN,0tzyd4dq8c.com,REJECT
   - DOMAIN,0u9w05cxo.com,REJECT
   - DOMAIN,0v0qj9fnwf.top,REJECT
   - DOMAIN,0vpekhux1f.com,REJECT
@@ -669,6 +670,7 @@ rules:
   - DOMAIN,7lavkpncj.com,REJECT
   - DOMAIN,7magjd84rd.com,REJECT
   - DOMAIN,7mx63ygcti.com,REJECT
+  - DOMAIN,7ndwfkyel.com,REJECT
   - DOMAIN,7nwt5qq78.com,REJECT
   - DOMAIN,7oavaac8i.com,REJECT
   - DOMAIN,7p03iazo3n.com,REJECT
@@ -1584,7 +1586,6 @@ rules:
   - DOMAIN,ad.magokoro-care-shoku.com,REJECT
   - DOMAIN,ad.mail.ru,REJECT
   - DOMAIN,ad.mangareader.net,REJECT
-  - DOMAIN,ad.maoyan.com,REJECT
   - DOMAIN,ad.mastermedia.ru,REJECT
   - DOMAIN,ad.mdmd.info,REJECT
   - DOMAIN,ad.media-servers.net,REJECT
@@ -4296,6 +4297,7 @@ rules:
   - DOMAIN,atl0g02nj.com,REJECT
   - DOMAIN,atlas.iad-03.braze.com,REJECT
   - DOMAIN,ato.tooopen.com,REJECT
+  - DOMAIN,atpobfe1y.com,REJECT
   - DOMAIN,attainder41.com,REJECT
   - DOMAIN,attrlocalproconnect.ad-rehab.com,REJECT
   - DOMAIN,atuxgizstgpwkl.com,REJECT
@@ -8926,6 +8928,7 @@ rules:
   - DOMAIN,uyux77jurw.com,REJECT
   - DOMAIN,uzhrtuyij.com,REJECT
   - DOMAIN,uzsp2p4ca8.com,REJECT
+  - DOMAIN,uzyywphj4.com,REJECT
   - DOMAIN,v-ak.chartboost.com,REJECT
   - DOMAIN,v.admaster.com.cn,REJECT
   - DOMAIN,v.admedia.com,REJECT
@@ -9013,6 +9016,7 @@ rules:
   - DOMAIN,vavideo.adsafeprotected.com,REJECT
   - DOMAIN,vbaof.admaster.com.cn,REJECT
   - DOMAIN,vbhbzhjaeudztw.com,REJECT
+  - DOMAIN,vcbqs4tmw.com,REJECT
   - DOMAIN,vcdn.adnxs.com,REJECT
   - DOMAIN,vclunl.icu,REJECT
   - DOMAIN,vd.l.qq.com,REJECT
