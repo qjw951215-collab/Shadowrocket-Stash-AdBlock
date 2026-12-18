@@ -49,9 +49,16 @@ recaptcha.net arkoselabs.com sentry.io datadoghq.com intercom.io intercomcdn.com
 ads.google.com accounts.google.com googleapis.com gstatic.com googleusercontent.com microsoftonline.com live.com
 amazonaws.com cloudfront.net azureedge.net windows.net appspot.com github.com githubusercontent.com
 """.split())
-for path in ['Shadowrocket-AI/main/AppleAI.sgmodule','Apple-ai/main/AppleAI.stoverride','Apple-ai/main/AppleIntelligence.yaml']:
-    names = re.findall(r'domain(?:-suffix)?,([a-z0-9.-]+)', fetch('qjw951215-collab/'+path).lower())
-    assert len(names) >= (2 if path.endswith("stoverride") else 20)
+# The Stash cloud list uses suffix rules for OpenAI and ChatGPT subdomains.
+ai_sources = {
+    'Shadowrocket-AI/main/AppleAI.sgmodule': (20, {'guzzoni.apple.com', 'openai.com', 'chatgpt.com'}),
+    'Apple-ai/main/AppleAI.stoverride': (2, {'guzzoni.apple.com', 'smoot.apple.com'}),
+    'Apple-ai/main/AppleIntelligence.yaml': (19, {'apple-relay.apple.com', 'openai.com', 'chatgpt.com'}),
+}
+for path, (minimum, required) in ai_sources.items():
+    names = set(re.findall(r'domain(?:-suffix)?,([a-z0-9.-]+)', fetch('qjw951215-collab/'+path).lower()))
+    if len(names) < minimum or not required <= names:
+        raise ValueError('Incomplete AI rules: ' + path)
     protected.update(names)
 base=set(Path('base.txt').read_text().splitlines())
 ad=re.compile(r'(^|[.-])(?:ads?|adx|adserv(?:er|ice)?|ads?[a-z]?(?:cdn|sdk|api|img|media|mob|click|view|tracker|exchange|network|tech|push|union|delivery|system|slot)|advert(?:ising|isement|s)?|pagead|cpro|mobads|gdt|bannerads|splashad|adshow|adlog|admaster|adsclick|admarket|adengine|adroll|adform|adnxs|doubleclick|googlesyndication|applovin|inmobi|vungle|unityads|pubmatic|rubiconproject|openx|criteo|pangle|pangolin-sdk|adsrvr|adcolony|adzerk|admarvel|admatic|adtarget|adzone|adsense|adpass|adtraffic|adpartner|adsterra|adwords)[0-9]*(?:[.-]|$)')
@@ -166,4 +173,3 @@ for stash in [True,False]:
     ext='stoverride' if stash else 'sgmodule'
     Path('AdBlockLite.'+ext).write_text(header+'# Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main/notices\n'+''.join(('  - ' if stash else '')+r+'\n' for r in rules)
         + ('' if stash else module))
-
