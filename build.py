@@ -170,6 +170,35 @@ for h in candidates:
             and not skip_labels.intersection(h.split('.'))):
         if safe(h) and len(h) <= 253:
             selected.add(h)
+# AdAway also contains analytics, crash reporting and shared infrastructure.
+# Only accept exact entries under reviewed ad networks, corroborated by
+# another DNS list (not StevenBlack, which itself incorporates AdAway).
+away_ads = set("""
+206ads.com 247realmedia.com 2mdn.net 33across.com 360yield.com 3lift.com
+aarki.net aaxads.com ad6media.fr adap.tv adapex.io adblade.com adbro.me
+adfalcon.com adforgames.com adformdsp.net adfurikun.jp adgear.com adgrx.com
+adhitzads.com adhood.com adingo.jp admedo.com admixer.net admost.com
+adnium.com adotube.com adsame.com adsbynimbus.com adsmogo.mobi adsmogo.net
+adsmogo.org adsniper.ru adsplay.net adspruce.com adsymptotic.com adtheorent.com
+adtimaserver.vn adversal.com advertnative.com amoad.com appads.com autoads.asia
+avazunativeads.com biddingx.com bidgear.com bidr.io everestads.net i2ad.jp
+lgsmartad.com microad.jp microad.net msads.net polyad.net samsungads.com
+snapads.com tapjoyads.com uberads.com xad.com mediav.com rayjump.com
+lijit.com tremorhub.com mookie1.com moatpixel.com exelator.com rfihub.com
+openx.net pubmatic.com contextweb.com casalemedia.com adtech.de
+inmobi.com inmobicdn.net mobvista.com mintegral.com vungle.com
+applovin.com unityads.unity3d.com supersonicads.com chartboost.com
+adcolony.com smaato.net presage.io pangle.io youmi.net sigmob.cn
+rubiconproject.com criteo.com criteo.net amazon-adsystem.com
+""".split())
+away_skip = skip_labels | {'policy', 'privacy', 'consent-manager', 'optout',
+                           'login', 'account', 'legal', 'support', 'corp'}
+away_extra = {h for h in away - selected - base
+              if safe(h) and len(h) <= 253 and covers(h, away_ads)
+              and not away_skip.intersection(h.split('.'))
+              and any(covers(h, src) for src in sources)}
+print('Additional reviewed AdAway hosts:', len(away_extra))
+selected.update(away_extra)
 hosts = sorted(selected | {h for h in base if safe(h)})
 check_ai(hosts)
 assert not set(hosts).intersection({'ad.abchina.com', 'adcdn.pingan.com', 'ad.10010.com',
