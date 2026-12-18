@@ -220,6 +220,43 @@ away_extra = {h for h in away - selected - base
               and any(covers(h, src) for src in sources)}
 print('Additional reviewed AdAway hosts:', len(away_extra))
 selected.update(away_extra)
+
+# Discover ad-specific host labels across new apps without an app allowlist.
+# A suffix match alone cannot corroborate a new hostname.
+app_label = re.compile(
+    r'(?:ads?[-]?(?:splash|launch|startup|screen|creative|material|resources?|assets?|'
+    r'static|display|render|video|images?|pic|banner|download|files?|platform|'
+    r'strategy|union|sdk|sdkapi|click|delivery|serve|fetch|request|show|'
+    r'cdn|service|server|proxy|expo|slot|exchange|control|monitor|player|img|bidding)|'
+    r'(?:splash|launch|startup|screen|mobile|sdk|app|native|banner|video|rewarded|feed|'
+    r'union|display|inapp|popup|interstitial|preload|creative|incentive|image|img|cdn|'
+    r'static|appopen|media|mobi|mob|news|game|tv|web|wap|h5|ios|android|float|page|'
+    r'loading|new)-?ads?|pangolin|adkwai|mobads|adsmind|adsclick|adse|adview)[0-9]*')
+def eligible_app_host(h):
+    labels = h.split('.')
+    return (len(labels) >= 3 and len(h) <= 253 and app_label.fullmatch(labels[0])
+            and not (len(labels) == 3 and labels[1] in {'co','com','org','net','gov','edu','ac','ne','or'})
+            and not (set(labels) & (away_skip | {'test','staging','sandbox','dev','push','passport','im'}))
+            and h not in shared_services and not covers(h, {'10010.com','10086.cn','189.cn','qznovelvod.com'})
+            and safe(h))
+for sample in ('splash-ad.example.com', 'ads-splash.example.cn', 'adimages.example.org'):
+    if not eligible_app_host(sample):
+        raise ValueError('App detection regression: ' + sample)
+for sample in ('mobileads.apple.com','adimg.weixin.qq.com','adimg.kraken.com',
+               'adimg.bybit.com','adimg.co.uk','api.weibo.cn','adimg.test.example.com',
+               'reading-video.qznovelvod.com','adimg.10010.com','adimg.openai.com'):
+    if eligible_app_host(sample):
+        raise ValueError('App exclusion regression: ' + sample)
+app_candidates = {h for h in candidates if eligible_app_host(h)}
+app_confirmed = {h for h in app_candidates if sum(h in src for src in sources) >= 2}
+app_extra = app_confirmed - selected - base
+pending = app_candidates - app_confirmed - selected - base
+print('App discovery: confirmed', len(app_confirmed), 'additional', len(app_extra),
+      'unconfirmed (skipped)', len(pending))
+print('Additional app hosts:', sorted(app_extra))
+print('Unconfirmed examples:', sorted(pending)[:60])
+selected.update(app_confirmed)
+
 hosts = sorted(selected | {h for h in base if safe(h)})
 if shared_services.intersection(hosts):
     raise ValueError('Shared service included: ' + str(sorted(shared_services.intersection(hosts))))
