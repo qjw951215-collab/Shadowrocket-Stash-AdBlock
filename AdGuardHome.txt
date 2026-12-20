@@ -138,6 +138,7 @@
 136ckqmwc.com
 137ioe2krr.com
 13afemc28.com
+13ymospvsp.com
 1435575.fls.doubleclick.net
 148a0hqnen.com
 15.taboola.com
@@ -509,6 +510,7 @@
 5enhjla7z.com
 5ew8d-b3mmu.ads.tremorhub.com
 5eyal1g5a9.com
+5ez1vpzobv.com
 5f1qyi04vz.com
 5fth4fidc4.com
 5hdz1gnue.com
@@ -721,6 +723,7 @@
 8fdmj67f5e.com
 8feichai.com
 8fjklyd4os.com
+8ftw3tdxgs.com
 8gptk28oag.com
 8h6whvlpnz.com
 8hvq8jskh.com
@@ -1590,6 +1593,7 @@ ad.madserving.com
 ad.magokoro-care-shoku.com
 ad.mail.ru
 ad.mangareader.net
+ad.maoyan.com
 ad.mastermedia.ru
 ad.mdmd.info
 ad.media-servers.net
@@ -4129,6 +4133,7 @@ adx-static.ksosoft.com
 adx-strategy-api-cn.statisticslinks.com
 adx-th.ads.heytapmobile.com
 adx-tk.rayjump.com
+adx-track.bluexad.ai
 adx-tw.ads.heytapmobile.com
 adx-vn.ads.heytapmobile.com
 adx-west-imp.aarki.net
@@ -4282,6 +4287,7 @@ amplify-imp.outbrain.com
 amplify.outbrain.com
 amplifypixel.outbrain.com
 amradmin.5173.com
+ams-ads.op-mobile.opera.com
 ams-rtb.goadserver.com
 ams1-ib.adnxs.com
 ams1-mobile.adnxs.com
@@ -4587,6 +4593,7 @@ bann1rs.ero-advertising.com
 banne2s.ero-advertising.com
 banne3s.ero-advertising.com
 banne4s.ero-advertising.com
+banner-cdn.linksynergy.com
 banner-gateway.supersonicads.com
 banner-iframe.com
 banner.5giay.vn
@@ -4834,6 +4841,7 @@ bp.adkmob.com
 bp44bqnvdb.com
 bp8mct71pn.com
 bphzzzguoqrnxu.com
+bpk4w2ulox.com
 bpucmkg.com
 bqmbcznkaz.icu
 br.adserver.yahoo.com
@@ -5281,6 +5289,7 @@ crcdn01.adnxs.com
 crcdn09.adnxs.com
 creative-accelerate.ad.mobiuspace.net
 creative.mng-ads.com
+creatives.ads.memob.com
 creatives.doubleclick.net
 creatopy-adtag-production.b-cdn.net
 crirzaitai.com
@@ -5585,6 +5594,7 @@ ds.serving-sys.com
 ds1.kaijia.com
 ds8k3y2d5n.com
 dsa.moatads.com
+dsaki8cere.com
 dshsnxfcjwdhpe.com
 dsm3y3tl4.com
 dsp-creative.demandbase.com
@@ -6366,6 +6376,7 @@ hpr.outbrain.com
 hqeiwwnkce.icu
 hqfhspz.com
 hqvldtiayuvrho.com
+hr9ybtxgwv.com
 hrmwxu.com
 hrro55g56.com
 hrxphjcj.icu
@@ -6699,6 +6710,7 @@ irq0ql8or.com
 is-gateway.supersonicads.com
 is5qd8sk7a.com
 isg01.casalemedia.com
+isrh8hj675.com
 it-gmtdmp.mookie1.com
 it.adserver.yahoo.com
 itkdb58mo.com
@@ -6781,6 +6793,7 @@ jkpzthxjt.com
 jlpfbhmefcthbk.com
 jlulrz094u.com
 jm3uvitq0.com
+jmg2fg667l.com
 jnlenb.icu
 jnno9y1a9.com
 jollyspring.com
@@ -7918,6 +7931,7 @@ prebid.s-onetag.com
 prebid.scope3.com
 prebid.tapatalk.com
 prebid.technoratimedia.com
+prebid.tpdads.com
 prebid.trustedstack.com
 prebid.v.fwmrm.net
 presage.io
@@ -8000,6 +8014,7 @@ putmtmkfjbitxzlhijfc.top
 pvjuzdikhrbblo.com
 pwdh28pof.com
 pwr-ads.com
+px-adx.geo2.op-mobile.opera.com
 px.ads.linkedin.com
 px.moatads.com
 px017w0r62.com
@@ -8235,6 +8250,7 @@ rt.ad-score.com
 rt.applovin.com
 rt.applvn.com
 rt36a6gqfk.com
+rt6zaunou7.com
 rtax.criteo.com
 rtax.hk5.vip.prod.criteo.com
 rtb-1.jizzberry.com
@@ -8243,6 +8259,7 @@ rtb-1.xcafe.com
 rtb-3.xgroovy.com
 rtb-ads.avazu.net
 rtb-adsterra.flshtrk.store
+rtb-apac-v4.adgebra.co
 rtb-apac-v4.admozartexchange.com
 rtb-apac-v4.adscholars.com
 rtb-apac-v4.adsfloow.net
@@ -8260,6 +8277,7 @@ rtb-apac-v4.revbid.net
 rtb-apac-v4.trackifyy.com
 rtb-apac-v4.voisetech.com
 rtb-apac.adcannyads.com
+rtb-apac.adgebra.co
 rtb-apac.admeridianopenrtb.com
 rtb-apac.admidadsp.com
 rtb-apac.affinity.net
@@ -8269,6 +8287,7 @@ rtb-apac.chocolateplatform.com
 rtb-apac.cpmme.com
 rtb-apac.foremedia.net
 rtb-apac.houseofpubs.com
+rtb-apac.intellectscoop.com
 rtb-apac.rtbflairads.com
 rtb-apac.voisetech.com
 rtb-apac.wxadserve.xyz
@@ -8295,6 +8314,7 @@ rtb-eu-v4.pshb.me
 rtb-eu-v4.pubsfusion.com
 rtb-eu-v4.reload.ad
 rtb-eu-v4.revbid.net
+rtb-eu-v4.tenxads.com
 rtb-eu-v4.trackifyy.com
 rtb-eu-v4.vistarsagency.com
 rtb-eu-v4.voisetech.com
@@ -8316,6 +8336,7 @@ rtb-eu.cpmme.com
 rtb-eu.foremedia.net
 rtb-eu.houseofpubs.com
 rtb-eu.hueadsortb.com
+rtb-eu.intellectscoop.com
 rtb-eu.nativeads.com
 rtb-eu.pshb.me
 rtb-eu.pubsfusion.com
@@ -8343,6 +8364,7 @@ rtb-useast-v4.adtapmedia.com
 rtb-useast-v4.adxpoint-ad.com
 rtb-useast-v4.affinity.net
 rtb-useast-v4.agilitydigitalmedia.com
+rtb-useast-v4.appbroda.com
 rtb-useast-v4.applixir.com
 rtb-useast-v4.appmonsta.ai
 rtb-useast-v4.blastmedia.site
@@ -8356,6 +8378,7 @@ rtb-useast-v4.nexrtb.com
 rtb-useast-v4.pshb.me
 rtb-useast-v4.pubsfusion.com
 rtb-useast-v4.revbid.net
+rtb-useast-v4.tenxads.com
 rtb-useast-v4.trackifyy.com
 rtb-useast-v4.vistarsagency.com
 rtb-useast-v4.voisetech.com
@@ -8368,6 +8391,7 @@ rtb-useast.adtapmedia.com
 rtb-useast.affinity.net
 rtb-useast.agilitydigitalmedia.com
 rtb-useast.anyclip-media.com
+rtb-useast.appbroda.com
 rtb-useast.appmonsta.ai
 rtb-useast.arbigo.com
 rtb-useast.blastmedia.site
@@ -8379,6 +8403,7 @@ rtb-useast.foremedia.net
 rtb-useast.greedygame.com
 rtb-useast.houseofpubs.com
 rtb-useast.hueadsortb.com
+rtb-useast.intellectscoop.com
 rtb-useast.pubsfusion.com
 rtb-useast.rtbflairads.com
 rtb-useast.thetrafficboss.com
@@ -8427,6 +8452,7 @@ rtb.ad-stir.com
 rtb.adcel.co
 rtb.adcolony.com
 rtb.adentifi.com
+rtb.adgebra.co
 rtb.adgrx.com
 rtb.admaster.com.cn
 rtb.adtiming.com
@@ -8521,6 +8547,7 @@ rubiconproject.com.edgekey.net
 rubiconproject.net.akadns.net
 rubiconproject883925.s.moatpixel.com
 rucksack85.top
+rv-ads.supplyframe.com
 rv-gateway.supersonicads.com
 rv.adcpx.v1.de.eusem.adaos-ads.net
 rvdkjn.icu
@@ -8536,6 +8563,7 @@ rzxhrl.icu
 s-ad.rmp.rakuten.co.jp
 s-adserver.cxad.cxense.com
 s-adserver.sandbox.cxad.cxense.com
+s-adx.geo2.op-mobile.opera.com
 s-adx.op-mobile.opera.com
 s-adzone.com
 s-jsonp.moatads.com
@@ -10122,6 +10150,7 @@ y66xvgo5i.chuimg.com
 y6a7ap3io3.com
 y756n8wwt8.com
 y84shrg6ui.com
+yango-ads.com
 yaolan.adsame.com
 yatemy.cn
 yax-winners-ap-southeast-1-rtb.adroll.com
