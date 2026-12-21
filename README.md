@@ -1,5 +1,7 @@
 # Stash、Shadowrocket 与 AdGuard Home 综合去广告
 
+[项目与订阅总目录](https://github.com/qjw951215-collab/OpenClash-Loon-Rules#项目与订阅总目录) / 规则源 · 去广告 · [Loon 整合版](https://github.com/qjw951215-collab/Loon-Rules)
+
 Daily maintained DNS and domain ad-blocking lists for Stash, Shadowrocket and AdGuard Home, with China and international app coverage. Domain filtering does not remove all ads.
 
 **快速入口 / Quick links：** [Stash 覆写](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.stoverride) · [Shadowrocket 模块](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.sgmodule) · [AdGuard Home DNS 清单](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdGuardHome.txt)
