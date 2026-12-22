@@ -788,6 +788,7 @@
 9fum.ifeng.com
 9ge9rc85r.com
 9gq160veo.com
+9hjs6w68y.com
 9i5x05ovp7.com
 9j9gc694o4.com
 9jk7puqza.com
@@ -5525,6 +5526,8 @@ diff1.smartadserver.com
 diff2.smartadserver.com
 diff3.smartadserver.com
 diff4.smartadserver.com
+dig.bdurl.net
+dig.zjurl.cn
 digicertwc.rubiconproject.com.edgekey.net
 dingbu.bj.bcebos.com
 diouidlf98.com
@@ -7136,6 +7139,8 @@ log.adtimaserver.vn
 log.outbrain.com
 log.outbrain.org
 log.smaato.net
+log3-applog.fqnovel.com
+log5-applog.fqnovel.com
 logger.torimochi-ad.net
 logging.pw.adn.cloud
 logs.ads.vungle.com
@@ -7802,6 +7807,8 @@ pg308-zmbra.ads.tremorhub.com
 pgdt.gtimg.cn
 pgdt.ugdtimg.com
 pge.unityads.unity3d.com
+pglstatp-toutiao-b.com
+pglstatp-toutiao.com
 ph-ad01.focalink.com
 ph-ad02.focalink.com
 ph-ad03.focalink.com
@@ -7926,6 +7933,7 @@ pptv.cm.admaster.com.cn
 pptv.m.cn.miaozhen.com
 pqurxlh7xk.com
 pr-gmtdmp.mookie1.com
+praisewindow.ugsdk.cn
 prd.ads.aws.fwmrm.net
 pre.ads.justpremium.com
 prebid-a.rubiconproject.com
@@ -8569,6 +8577,8 @@ rtb8.adscience.nl
 rtb9.adscience.nl
 rtdjpmi.com
 rthijnsymshxxi.com
+rtlog3-applog.fqnovel.com
+rtlog5-applog.fqnovel.com
 rua50s4es8.com
 rub-winners-eu-west-1-rtb.adroll.com
 rub-winners-us-east-1-rtb.adroll.com
@@ -8588,6 +8598,7 @@ rwh65noknu.com
 rwhyrlb8r2.com
 rx1iwebx2.com
 rx7pi9v1x.com
+rxdvrdd7t.com
 rxys.cn
 ry7icaih0p.com
 rypebb.icu
@@ -10323,6 +10334,7 @@ zltqrh.icu
 zmdttx.icu
 zmjt3xi8k.com
 zmrzis8ow.com
+zmvntjml7.com
 zmvwfd.icu
 zolcot122t.com
 zonawm.biz.popunder.ru
