@@ -31,7 +31,7 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 
 ## 可以减少哪些广告
 
-对于域名规则，只有广告请求的完整域名命中清单时，客户端才会拒绝连接。下表列出实际收录的主机，平台名称用于说明广告来源，具体效果取决于应用版本和投放方式。
+域名规则主要匹配完整主机名。另有一条番茄和红果广告视频关键词规则。下表列出实际收录的主机，平台名称用于说明广告来源，具体效果取决于应用版本和投放方式。
 
 | 使用场景 | 可能减少的内容 | 清单中的域名示例 |
 | --- | --- | --- |
@@ -42,7 +42,9 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 | 应用与手游 | Unity Ads、AppLovin 等平台的插屏和激励视频 | `adserver.unityads.unity3d.com`、`ads.applovin.com` |
 | 广告竞价与统计 | 部分广告位竞价、点击跟踪和投放日志 | `ads.pubmatic.com`、`mobads-logs.baidu.com` |
 
-### 红果短剧、红果漫剧与悟空浏览器
+### 番茄短剧、红果短剧、红果漫剧与悟空浏览器
+
+- **番茄与红果广告视频**使用 `-reading-ad.qznovelvod.com` 关键词补充匹配不同编号和带后缀的广告素材主机，保留 `-reading-video` 和 `-novel-sign`。无需开启 HTTPS 解密。参考[社区对广告与正片域名的记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)。启用综合去广告后请检查请求记录，确保 REJECT 先于国内直连。开屏、缓存、与正片共用接口的广告可能仍会显示。AdGuard Home 继续仅用精确主机名。
 
 - **红果短剧、红果漫剧**：针对部分广告视频、穿山甲广告素材和广告调度请求。例如 `v5-reading-ad.qznovelvod.com`。不整域拦截视频 CDN，保留正片使用的 `reading-video` 主机。若看广告解锁下一集时卡住，可暂时停用去广告再试。
 - **悟空浏览器（部分覆盖）**：补充字节系广告平台的共用主机，例如 `pangolin.snssdk.com`、`ads5-normal-xh.zijieapi.com`。只对实际访问这些主机的请求生效。尚未确认专属接口，搜索结果中的推广和信息流广告可能仍会显示。

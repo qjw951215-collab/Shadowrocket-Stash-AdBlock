@@ -18,7 +18,8 @@ jobs:
       - name: Build and check all subscriptions
         run: |
           python3 build.py
-          diff <(grep '^DOMAIN,' AdBlockLite.sgmodule) <(sed -n 's/^  - //p' AdBlockLite.stoverride)
+          diff <(grep -E '^DOMAIN(-KEYWORD)?,' AdBlockLite.sgmodule) <(sed -n 's/^  - \(DOMAIN[^,]*,.*\)$/\1/p' AdBlockLite.stoverride)
+          grep -Fxq 'DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT' AdBlockLite.sgmodule
           sed -n 's/^DOMAIN,\([^,]*\),REJECT$/\1/p' AdBlockLite.sgmodule > "$RUNNER_TEMP/domains.txt"
           grep -v '^!' AdGuardHome.txt | diff "$RUNNER_TEMP/domains.txt" -
           echo "Rules: $(grep -c '^DOMAIN,' AdBlockLite.sgmodule)" >> "$GITHUB_STEP_SUMMARY"

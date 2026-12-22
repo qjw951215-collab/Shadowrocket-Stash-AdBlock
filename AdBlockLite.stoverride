@@ -10374,3 +10374,4 @@ rules:
   - DOMAIN,zyy25t69u.com,REJECT
   - DOMAIN,zzfxfz.com,REJECT
   - DOMAIN,zzuccikqt.com,REJECT
+  - DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT

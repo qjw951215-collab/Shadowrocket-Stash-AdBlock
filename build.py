@@ -274,7 +274,12 @@ previous = set(re.findall(r'^DOMAIN,([^,]+),REJECT$',
     Path('AdBlockLite.sgmodule').read_text(), re.M))
 if len(previous.symmetric_difference(hosts)) > len(previous)*0.20:
     raise ValueError('Change exceeds 20%, review upstream lists before publication')
+# A narrow substring also covers numbered CDN variants and DNS aliases.
+reading_key = '-reading-ad.qznovelvod.com'
+assert all(reading_key in h for h in video)
+assert not any(reading_key in h for h in protected | {'v5-reading-video.qznovelvod.com','p3-novel-sign.byteimg.com'})
 rules=['DOMAIN,'+h+',REJECT' for h in hosts]
+rules.append('DOMAIN-KEYWORD,' + reading_key + ',REJECT')
 print(len(hosts), 'hosts;',len(protected),'protected entries')
 icon = 'https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/assets/adblock.png'
 metadata = {'name': '综合去广告', 'desc': '精确匹配广告主机，排除已知 AI 与支付服务',
