@@ -7947,6 +7947,7 @@ prebid-server-iad6.rubiconproject.com
 prebid-server-perf.rubiconproject.net.akadns.net
 prebid-server-sin1.rubiconproject.com
 prebid-server-sjc4.rubiconproject.com
+prebid-server.connatix.com
 prebid-server.newsbreak.com
 prebid-server.rubiconproject.com
 prebid-server.rubiconproject.net.akadns.net
