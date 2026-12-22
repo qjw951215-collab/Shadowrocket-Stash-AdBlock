@@ -2813,7 +2813,6 @@ rules:
   - DOMAIN,ads.ibryte.com,REJECT
   - DOMAIN,ads.icloseli.com,REJECT
   - DOMAIN,ads.icq.com,REJECT
-  - DOMAIN,ads.idgworldexpo.com,REJECT
   - DOMAIN,ads.idiscountmall.net,REJECT
   - DOMAIN,ads.ign.com,REJECT
   - DOMAIN,ads.illuminatednation.com,REJECT
