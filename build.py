@@ -259,7 +259,40 @@ print('Additional app hosts:', sorted(app_extra))
 print('Unconfirmed examples:', sorted(pending)[:60])
 selected.update(app_confirmed)
 
-hosts = sorted(selected | {h for h in base if safe(h)})
+# Fanqie Novel / short-drama: reviewed exact ad and attribution hosts.
+# References: https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md
+# https://github.com/k6nfmm7dbr-commits/hongguo-lite
+# https://clashios.app/stoverride/lodepuly_vpn_tool/DragonRead_remove_ads
+fanqie_ads = set("""
+dig.bdurl.net
+dig.zjurl.cn
+pglstatp-toutiao.com
+pglstatp-toutiao-b.com
+praisewindow.ugsdk.cn
+log3-applog.fqnovel.com
+log5-applog.fqnovel.com
+rtlog3-applog.fqnovel.com
+rtlog5-applog.fqnovel.com
+""".split())
+fanqie_content = set("""
+is.snssdk.com
+api3-normal-sinfonlinea.fqnovel.com
+api5-normal-sinfonlinea.fqnovel.com
+fqnovelvod.com
+fqnovelpic.com
+qznovelvod.com
+bytegecko.com
+douyincdn.com
+v5-reading-video.qznovelvod.com
+p3-novel-sign.byteimg.com
+""".split())
+# Only exact names; no shared CDN, account, device-registration or
+# video-delivery suffixes. Keep the existing upstream exception checks.
+selected.update(h for h in fanqie_ads if safe(h))
+hosts = sorted((selected | {h for h in base if safe(h)}) - fanqie_content)
+if set(hosts) & fanqie_content:
+    raise ValueError('Fanqie content host included')
+print('Fanqie reviewed exact hosts:', len(fanqie_ads.intersection(hosts)))
 if shared_services.intersection(hosts):
     raise ValueError('Shared service included: ' + str(sorted(shared_services.intersection(hosts))))
 check_ai(hosts)
@@ -279,7 +312,12 @@ reading_key = '-reading-ad.qznovelvod.com'
 assert all(reading_key in h for h in video)
 assert not any(reading_key in h for h in protected | {'v5-reading-video.qznovelvod.com','p3-novel-sign.byteimg.com'})
 rules=['DOMAIN,'+h+',REJECT' for h in hosts]
-rules.append('DOMAIN-KEYWORD,' + reading_key + ',REJECT')
+# Ad asset signing hosts and aliases, separate from novel-sign content.
+sign_key = '-ad-sign.byteimg.com'
+assert not any(sign_key in h or reading_key in h for h in protected | fanqie_content)
+assert sign_key in 'p6-ad-sign.byteimg.com' and sign_key in 'p99-ad-sign.byteimg.com'
+assert sign_key not in 'p6-novel-sign.byteimg.com'
+rules.extend('DOMAIN-KEYWORD,' + k + ',REJECT' for k in (reading_key, sign_key))
 print(len(hosts), 'hosts;',len(protected),'protected entries')
 icon = 'https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/assets/adblock.png'
 metadata = {'name': '综合去广告', 'desc': '精确匹配广告主机，排除已知 AI 与支付服务',
