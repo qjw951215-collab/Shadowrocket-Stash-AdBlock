@@ -31,7 +31,7 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 
 ## 可以减少哪些广告
 
-域名规则主要匹配完整主机名。另有一条番茄和红果广告视频关键词规则。下表列出实际收录的主机，平台名称用于说明广告来源，具体效果取决于应用版本和投放方式。
+域名规则主要匹配完整主机名。另有两条番茄和红果广告视频及广告素材签名关键词规则。下表列出实际收录的主机，平台名称用于说明广告来源，具体效果取决于应用版本和投放方式。
 
 | 使用场景 | 可能减少的内容 | 清单中的域名示例 |
 | --- | --- | --- |
@@ -43,6 +43,8 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 | 广告竞价与统计 | 部分广告位竞价、点击跟踪和投放日志 | `ads.pubmatic.com`、`mobads-logs.baidu.com` |
 
 ### 番茄短剧、红果短剧、红果漫剧与悟空浏览器
+
+**2026-12-22 番茄小说短剧补漏：** 新增 9 个经社区资料核对的精确主机，涉及穿山甲广告素材、弹窗、点击归因与番茄应用上报；另新增 `-ad-sign.byteimg.com` 关键词，以覆盖更多编号的广告素材签名地址。原 `-reading-ad.qznovelvod.com` 规则保留。保留正片、小说图片、设备注册及 `sinfonlinea` 核心服务，不新增 MITM 主机。参考 [番茄/红果域名记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)、[红果短剧规则核对](https://github.com/k6nfmm7dbr-commits/hongguo-lite) 和 [番茄小说 Stash 规则](https://clashios.app/stoverride/lodepuly_vpn_tool/DragonRead_remove_ads)。广告和正片共用的接口、已缓存广告仍可能显示；激励视频或任务奖励可能受到影响。AdGuard Home 仍只接收精确域名；新关键词同步至 Stash、Shadowrocket、Loon、OpenClash 的规则模式。尚未进行番茄小说真机播放验证。
 
 - **番茄与红果广告视频**使用 `-reading-ad.qznovelvod.com` 关键词补充匹配不同编号和带后缀的广告素材主机，保留 `-reading-video` 和 `-novel-sign`。无需开启 HTTPS 解密。参考[社区对广告与正片域名的记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)。启用综合去广告后请检查请求记录，确保 REJECT 先于国内直连。开屏、缓存、与正片共用接口的广告可能仍会显示。AdGuard Home 继续仅用精确主机名。
 
