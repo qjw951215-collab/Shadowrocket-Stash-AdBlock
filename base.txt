@@ -141,3 +141,43 @@ wangmeng.sogou.com
 wapwbclick.mobile.sina.cn
 wbclick.mobile.sina.cn
 x.adnet.qq.com
+
+# Short-drama ads. Match observed hostnames only, never the parent CDN.
+# https://github.com/217heidai/adblockfilters/blob/dist/adblockdomainlite.txt
+ads3-normal-hl.zijieapi.com.queniurc.com
+ads3-normal-hl.zijieapi.com.w.cdngslb.com
+ads3-normal-lf.zijieapi.com.queniuiq.com
+ads3-normal-lf.zijieapi.com.w.cdngslb.com
+ads3-normal-lq.zijieapi.com.queniuiq.com
+ads3-normal-lq.zijieapi.com.w.cdngslb.com
+ads3-normal.zijieapi.com.queniusz.com
+ads5-normal-hl.zijieapi.com.c.dsa.cdnbuild.net
+ads5-normal-lf.zijieapi.com.c.dsa.cdnbuild.net
+ads5-normal-lq.zijieapi.com.c.dsa.cdnbuild.net
+ads5-normal.zijieapi.com.c.dsa.cdnbuild.net
+api-access.pangolin-sdk-toutiao-b.com.bytedns1.com
+api-access.pangolin-sdk-toutiao-b.com.queniuyk.com
+api-access.pangolin-sdk-toutiao-b.com.w.cdngslb.com
+api-access.pangolin-sdk-toutiao.com.bytedns1.com
+api-access.pangolin-sdk-toutiao.com.queniuyk.com
+api-access.pangolin-sdk-toutiao.com.w.cdngslb.com
+api-access.pangolin-sdk-toutiao1.com.bytedns1.com
+api-access.pangolin-sdk-toutiao1.com.queniuiq.com
+api-access.pangolin-sdk-toutiao1.com.w.cdngslb.com
+gromore.pangolin-sdk-toutiao.com.230b2a2545cfa773.queniuck.com
+gromore.pangolin-sdk-toutiao.com.bytedns1.com
+log-api.pangolin-sdk-toutiao-b.com.bytedns1.com
+log-api.pangolin-sdk-toutiao.com.bytedns1.com
+log-api.pangolin-sdk-toutiao.com.queniuyk.com
+log-api.pangolin-sdk-toutiao.com.w.cdngslb.com
+p3-ad-sign.byteimg.com.w.kunluncan.com
+p66-ad.adkwai.com.v1.kwaiselfcdn.com
+p9-ad-sign.byteimg.com.bsgslb.com
+sf3-fe-tos.pglstatp-toutiao.com.queniuuf.com
+v5-se-bjtc-reading-ad.qznovelvod.com.ctlcdn.cn
+v5-se-sjy-daily-reading-ad.dizgslb.com
+# Cross-checked mobile ad endpoints (anti-AD, AWAvenue, 217heidai).
+api.e.kuaishou.com
+nadvideo.baidu.com
+nadvideo2.baidu.com
+sf16-static.i18n-pglstatp.com

@@ -44,6 +44,8 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 
 ### 番茄短剧、红果短剧、红果漫剧与悟空浏览器
 
+**2026-12-23 备用域名补充**　加入 32 个广告视频、广告请求和 SDK 的完整别名，以及 4 个快手、穿山甲和百度的独立主机。比如 `v5-se-sjy-daily-reading-ad.dizgslb.com` 和 `ads5-normal-lf.zijieapi.com.c.dsa.cdnbuild.net`。参考 [217heidai 的域名清单](https://github.com/217heidai/adblockfilters/blob/dist/adblockdomainlite.txt)（20261223051906）、[AWAvenue](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 和 [anti-AD](https://github.com/privacy-protection-tools/anti-AD)。这些主机由 `base.txt` 保留，生成时仍检查例外。共用的加速域名保持原分流。别名只有在客户端或 DNS 过滤器实际看到该名称时才能命中。本次没有启用 HTTPS 解密，也没有修改播放或解锁逻辑。
+
 **2026-12-23 集间插播更新**　Shadowrocket、Stash 和 AdGuard Home 补充穿山甲、快手联盟及腾讯广告的素材和请求域名。明确的广告服务用后缀匹配，快手和腾讯的共享业务站点下只补指定主机。AdGuard Home 新增 3 条正则，匹配不同编号的广告视频、广告签名和字节广告请求。参考[番茄广告与正片域名记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)、[穿山甲记录](https://github.com/k6nfmm7dbr-commits/hongguo-lite)、[快手和腾讯规则](https://github.com/zsokami/ACL4SSR/blob/main/BanProgramAD1.list)及 [AdGuard 语法](https://adguard-dns.io/kb/general/dns-filtering-syntax/)。
 
 这次更新无需开启 HTTPS 解密。只在请求走规则模式或 DNS 查询到达 AdGuard Home 时生效。连播前先刷新原订阅，退出应用，重连后查看插播时的匹配结果。广告素材被拦截后，应用自身的倒计时仍可能显示。激励广告、看广告解锁或领金币可能受影响。
