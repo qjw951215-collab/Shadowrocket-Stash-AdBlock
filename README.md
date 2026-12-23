@@ -7,7 +7,7 @@ Daily maintained DNS and domain ad-blocking lists for Stash, Shadowrocket and Ad
 **快速入口 / Quick links：** [Stash 覆写](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.stoverride) · [Shadowrocket 模块](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdBlockLite.sgmodule) · [AdGuard Home DNS 清单](https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdGuardHome.txt)
 
 
-适合想减少网页横幅、应用开屏和游戏插屏广告的用户。三个客户端的域名规则使用同一份清单，**无需安装证书或开启 HTTPS 解密**。可与现有 AI 分流配置一起使用。
+适合想减少网页横幅、应用开屏和游戏插屏广告的用户。三个客户端共用精确主机和广告专用后缀清单，**无需安装证书或开启 HTTPS 解密**。可与现有 AI 分流配置一起使用。
 
 ## 国内外应用覆盖范围
 
@@ -44,9 +44,13 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 
 ### 番茄短剧、红果短剧、红果漫剧与悟空浏览器
 
-**2026-12-22 番茄小说短剧补漏：** 新增 9 个经社区资料核对的精确主机，涉及穿山甲广告素材、弹窗、点击归因与番茄应用上报；另新增 `-ad-sign.byteimg.com` 关键词，以覆盖更多编号的广告素材签名地址。原 `-reading-ad.qznovelvod.com` 规则保留。保留正片、小说图片、设备注册及 `sinfonlinea` 核心服务，不新增 MITM 主机。参考 [番茄/红果域名记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)、[红果短剧规则核对](https://github.com/k6nfmm7dbr-commits/hongguo-lite) 和 [番茄小说 Stash 规则](https://clashios.app/stoverride/lodepuly_vpn_tool/DragonRead_remove_ads)。广告和正片共用的接口、已缓存广告仍可能显示；激励视频或任务奖励可能受到影响。AdGuard Home 仍只接收精确域名；新关键词同步至 Stash、Shadowrocket、Loon、OpenClash 的规则模式。尚未进行番茄小说真机播放验证。
+**2026-12-23 集间插播更新**　Shadowrocket、Stash 和 AdGuard Home 补充穿山甲、快手联盟及腾讯广告的素材和请求域名。明确的广告服务用后缀匹配，快手和腾讯的共享业务站点下只补指定主机。AdGuard Home 新增 3 条正则，匹配不同编号的广告视频、广告签名和字节广告请求。参考[番茄广告与正片域名记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)、[穿山甲记录](https://github.com/k6nfmm7dbr-commits/hongguo-lite)、[快手和腾讯规则](https://github.com/zsokami/ACL4SSR/blob/main/BanProgramAD1.list)及 [AdGuard 语法](https://adguard-dns.io/kb/general/dns-filtering-syntax/)。
 
-- **番茄与红果广告视频**使用 `-reading-ad.qznovelvod.com` 关键词补充匹配不同编号和带后缀的广告素材主机，保留 `-reading-video` 和 `-novel-sign`。无需开启 HTTPS 解密。参考[社区对广告与正片域名的记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)。启用综合去广告后请检查请求记录，确保 REJECT 先于国内直连。开屏、缓存、与正片共用接口的广告可能仍会显示。AdGuard Home 继续仅用精确主机名。
+这次更新无需开启 HTTPS 解密。只在请求走规则模式或 DNS 查询到达 AdGuard Home 时生效。连播前先刷新原订阅，退出应用，重连后查看插播时的匹配结果。广告素材被拦截后，应用自身的倒计时仍可能显示。激励广告、看广告解锁或领金币可能受影响。
+
+**2026-12-22 番茄小说短剧补漏：** 新增 9 个经社区资料核对的精确主机，涉及穿山甲广告素材、弹窗、点击归因与番茄应用上报；另新增 `-ad-sign.byteimg.com` 关键词，以覆盖更多编号的广告素材签名地址。原 `-reading-ad.qznovelvod.com` 规则保留。保留正片、小说图片、设备注册及 `sinfonlinea` 核心服务，不新增 MITM 主机。参考 [番茄/红果域名记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)、[红果短剧规则核对](https://github.com/k6nfmm7dbr-commits/hongguo-lite) 和 [番茄小说 Stash 规则](https://clashios.app/stoverride/lodepuly_vpn_tool/DragonRead_remove_ads)。广告和正片共用的接口、已缓存广告仍可能显示；激励视频或任务奖励可能受到影响。当日 AdGuard Home 仅接收精确域名，次日新增正则。新关键词同步至 Stash、Shadowrocket、Loon、OpenClash 的规则模式。尚未进行番茄小说真机播放验证。
+
+- **番茄与红果广告视频**使用 `-reading-ad.qznovelvod.com` 关键词补充匹配不同编号和带后缀的广告素材主机，保留 `-reading-video` 和 `-novel-sign`。无需开启 HTTPS 解密。参考[社区对广告与正片域名的记录](https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md)。启用综合去广告后请检查请求记录，确保 REJECT 先于国内直连。开屏、缓存、与正片共用接口的广告可能仍会显示。AdGuard Home 使用独立的编号匹配规则。
 
 - **红果短剧、红果漫剧**：针对部分广告视频、穿山甲广告素材和广告调度请求。例如 `v5-reading-ad.qznovelvod.com`。不整域拦截视频 CDN，保留正片使用的 `reading-video` 主机。若看广告解锁下一集时卡住，可暂时停用去广告再试。
 - **悟空浏览器（部分覆盖）**：补充字节系广告平台的共用主机，例如 `pangolin.snssdk.com`、`ads5-normal-xh.zijieapi.com`。只对实际访问这些主机的请求生效。尚未确认专属接口，搜索结果中的推广和信息流广告可能仍会显示。
@@ -88,7 +92,7 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdGuardHome.txt
 ~~~
 
-每行一个完整域名，只拦截该域名，不自动扩展到子域名。设备需使用这台 AdGuard Home 解析 DNS。可在查询日志中查看命中记录。此订阅不包含下方的 HTTPS 接口规则。
+普通域名行精确匹配，`||域名^` 匹配指定广告服务及其子域名，`/正则/` 匹配轮换主机。设备需使用这台 AdGuard Home 解析 DNS。可在查询日志中查看命中记录。此订阅不包含下方的 HTTPS 接口规则。
 
 ## Stash 与 Shadowrocket 开屏与广告接口过滤（实验性）
 

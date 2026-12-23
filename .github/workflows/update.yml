@@ -18,10 +18,12 @@ jobs:
       - name: Build and check all subscriptions
         run: |
           python3 build.py
-          diff <(grep -E '^DOMAIN(-KEYWORD)?,' AdBlockLite.sgmodule) <(sed -n 's/^  - \(DOMAIN[^,]*,.*\)$/\1/p' AdBlockLite.stoverride)
+          diff <(grep -E '^DOMAIN(-KEYWORD|-SUFFIX)?,' AdBlockLite.sgmodule) <(sed -n 's/^  - \(DOMAIN[^,]*,.*\)$/\1/p' AdBlockLite.stoverride)
           grep -Fxq 'DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT' AdBlockLite.sgmodule
           sed -n 's/^DOMAIN,\([^,]*\),REJECT$/\1/p' AdBlockLite.sgmodule > "$RUNNER_TEMP/domains.txt"
-          grep -v '^!' AdGuardHome.txt | diff "$RUNNER_TEMP/domains.txt" -
+          grep -vE '^(!|/|\|\|)' AdGuardHome.txt | diff "$RUNNER_TEMP/domains.txt" -
+          diff <(sed -n 's/^DOMAIN-SUFFIX,\([^,]*\),REJECT$/||\1^/p' AdBlockLite.sgmodule) <(grep -F '||' AdGuardHome.txt)
+          test "$(grep -c '^/.*\/$' AdGuardHome.txt)" -eq 3
           echo "Rules: $(grep -c '^DOMAIN,' AdBlockLite.sgmodule)" >> "$GITHUB_STEP_SUMMARY"
         shell: bash
       - name: Publish changed files together

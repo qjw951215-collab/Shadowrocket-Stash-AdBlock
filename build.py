@@ -286,6 +286,47 @@ douyincdn.com
 v5-reading-video.qznovelvod.com
 p3-novel-sign.byteimg.com
 """.split())
+# Keep the root of shared video/image services out of suffix rules.
+# Reviewed SDK and creative-only domains, including alternate SDK hosts.
+# https://github.com/abclq/home-dns-adblock/blob/main/docs/domain-list.md
+# https://github.com/k6nfmm7dbr-commits/hongguo-lite
+# https://github.com/zsokami/ACL4SSR/blob/main/BanProgramAD1.list
+drama_suffixes = (
+    'pangolin-sdk-toutiao.com', 'pangolin-sdk-toutiao-b.com',
+    *(f'pangolin-sdk-toutiao{i}.com' for i in range(1, 6)),
+    'pangolin-dsp-toutiao.com', 'pangolin-dsp-toutiao-b.com',
+    'pglstatp-toutiao.com', 'pglstatp-toutiao-b.com',
+    'adkwai.com', 'adukwai.com', 'pgdt.gtimg.cn', 'pgdt.ugdtimg.com',
+    'wmzfylgdsz.com',
+)
+drama_hosts = {'open.e.kuaishou.com', 'open.e.kuaishou.cn', 'api.iegadp.qq.com'}
+# AdGuard Home regular expressions use RE2 syntax. Restrict aliases to
+# observed CDN families, and never match normal video/cover hostnames.
+dns_patterns = (
+    r'^v[0-9]+(-[a-z0-9]+)*-reading-ad\.qznovelvod\.com(\.([a-z0-9-]+\.)*queniubg\.com)?$',
+    r'^p[0-9]+-ad-sign\.byteimg\.com(\.([a-z0-9-]+\.)*queniusy\.com)?$',
+    r'^ads[0-9]+-normal(-[a-z0-9]+)?\.zijieapi\.com$',
+)
+private_hosts = protected | fanqie_content | shared_services
+if not all(safe(d) and d not in shared_services for d in drama_suffixes):
+    raise ValueError('Unsafe ad suffix')
+def drama_dns(h):
+    return covers(h, drama_suffixes) or any(re.search(p,h) for p in dns_patterns)
+if any(drama_dns(h) for h in private_hosts):
+    raise ValueError('Protected or excepted domain would be blocked')
+for probe in ('v999-test-zone-reading-ad.qznovelvod.com',
+              'v5-reading-ad.qznovelvod.com.230b2a2545cfa773.queniubg.com',
+              'p98-ad-sign.byteimg.com', 'p3-ad-sign.byteimg.com.queniusy.com',
+              'ads9-normal-lf.zijieapi.com', 'api-access.pangolin-sdk-toutiao3.com',
+              'p99-be-pack-sign.pglstatp-toutiao.com', 'p66-ad.adkwai.com'):
+    assert drama_dns(probe), probe
+for probe in ('qznovelvod.com', 'v5-reading-video.qznovelvod.com', 'p6-novel-sign.byteimg.com',
+              'api5-normal-sinfonlinea.fqnovel.com', 'api3-normal.zijieapi.com',
+              'p3-ad-sign.byteimg.com.invalid', 'foo.notadkwai.com', 'gecko.snssdk.com',
+              'id.kraken.com', 'bopenapi.bgwapi.io', 'api.bybit.com', 'www.kuaishou.com'):
+    assert not drama_dns(probe), probe
+fanqie_ads.update(drama_hosts)
+
 # Only exact names; no shared CDN, account, device-registration or
 # video-delivery suffixes. Keep the existing upstream exception checks.
 selected.update(h for h in fanqie_ads if safe(h))
@@ -317,6 +358,7 @@ sign_key = '-ad-sign.byteimg.com'
 assert not any(sign_key in h or reading_key in h for h in protected | fanqie_content)
 assert sign_key in 'p6-ad-sign.byteimg.com' and sign_key in 'p99-ad-sign.byteimg.com'
 assert sign_key not in 'p6-novel-sign.byteimg.com'
+rules.extend('DOMAIN-SUFFIX,' + d + ',REJECT' for d in drama_suffixes)
 rules.extend('DOMAIN-KEYWORD,' + k + ',REJECT' for k in (reading_key, sign_key))
 print(len(hosts), 'hosts;',len(protected),'protected entries')
 icon = 'https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/assets/adblock.png'
@@ -356,4 +398,6 @@ for stash in [True,False]:
 Path('AdGuardHome.txt').write_text(
     '! Title: 综合去广告 (AdGuard Home)\n'
     '! Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main#来源与许可\n'
-    + '\n'.join(hosts) + '\n', encoding='utf-8')
+    + '\n'.join(hosts) + '\n'
+    + ''.join('||'+d+'^\n' for d in drama_suffixes)
+    + ''.join('/'+p+'/\n' for p in dns_patterns), encoding='utf-8')
