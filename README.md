@@ -11,13 +11,13 @@ Daily maintained DNS and domain ad-blocking lists for Stash, Shadowrocket and Ad
 
 ## 国内外应用覆盖范围
 
-Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给它的 DNS 查询。新增覆盖包括腾讯广告、快手广告素材、有米、AppLovin、InMobi、Liftoff、StartApp、日本 i-mobile 和韩国 Cauly 等平台的部分主机。每天按来源更新，具体主机可能变化。未扩大 HTTPS 解密范围。
+Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给它的 DNS 查询。新增覆盖包括腾讯广告、快手广告素材、有米、AppLovin、InMobi、Liftoff、StartApp、日本 i-mobile 和韩国 Cauly 等平台的部分主机。每 4 小时按来源检查更新，具体主机可能变化。未扩大 HTTPS 解密范围。
 
 应用即使使用这些平台，也可能通过其他接口投放广告。无法保证每款应用都去除广告。若游戏奖励无法领取或视频加载异常，可临时停用本订阅进行对比。
 
 ## 新应用广告域名自动发现
 
-每天北京时间 05:47 计划刷新。除原有筛选外，新增检测会从 anti-AD、AdRules、AdGuard DNS、HaGeZi LIGHT、EasyList China 中查找开屏、插屏、激励视频、广告素材和 SDK 主机，不依赖固定 App 名单。此通道要求至少两份列表明确列出同一个完整主机名，父域不算一票。各列表可能共享来源。只被一个来源命中且未被原规则覆盖的主机仅在 Actions 日志列出样例。搜索日志中的 `App discovery` 查看结果。
+每 4 小时计划刷新（北京时间 00:47、04:47、08:47、12:47、16:47、20:47）。除原有筛选外，新增检测会从 anti-AD、AdRules、AdGuard DNS、HaGeZi LIGHT、EasyList China 中查找开屏、插屏、激励视频、广告素材和 SDK 主机，不依赖固定 App 名单。此通道要求至少两份列表明确列出同一个完整主机名，父域不算一票。各列表可能共享来源。只被一个来源命中且未被原规则覆盖的主机仅在 Actions 日志列出样例。搜索日志中的 `App discovery` 查看结果。
 
 新主机会随来源变化自动加入或退出，此通道不写入永久基础清单。继续执行服务排除和 20% 变更检查。未收录的应用、与正常内容共用接口的推广和本地缓存广告可能仍会显示。不会自动扩大 HTTPS 解密范围。
 
@@ -27,7 +27,7 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 
 微博补充广告创意、广告点击与竞价主机（如 `adstrategy.biz.weibo.com`、`click.uve.weibo.com`、`sdkclick.mobile.sina.cn`），现有两条微博 HTTPS 接口过滤规则保留，不扩大 MITM 解密名单。微博图片、视频、登录及消息等正常业务域名不作新增整域拦截。信息流内嵌推广仍可能出现。
 
-新增规则汇入 `base.txt`，后续每日生成保留精确主机并执行服务保护检查；另为小红书开屏与字节、快手、小米等明确的广告主机命名增加窄范围候选筛选。新增 Krak、Kraken、Bybit 主要域名保护。未进行真机测试；发生异常时先停用订阅对比。
+新增规则汇入 `base.txt`，后续定期生成保留精确主机并执行服务保护检查；另为小红书开屏与字节、快手、小米等明确的广告主机命名增加窄范围候选筛选。新增 Krak、Kraken、Bybit 主要域名保护。未进行真机测试；发生异常时先停用订阅对比。
 
 ## 可以减少哪些广告
 
@@ -117,9 +117,9 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 
 ## 更新与保护范围
 
-[每日更新记录](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/actions/workflows/update.yml) · [生成脚本](build.py)
+[自动更新记录](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/actions/workflows/update.yml) · [生成脚本](build.py)
 
-计划每天北京时间 05:47 检查七个来源。GitHub 定时任务可能延迟，公开仓库连续 60 天无活动后可能暂停。客户端需要刷新覆写或模块才能获取新版。旧链接继续有效。
+计划每 4 小时检查七个来源。GitHub 定时任务可能延迟，公开仓库连续 60 天无活动后可能暂停。客户端需要刷新覆写或模块才能获取新版。旧链接继续有效。
 
 - 红果广告视频与字节广告平台的指定主机格式单独筛选，至少需一个域名来源收录，并通过保护检查。知乎、微博、QQ 浏览器和小米的指定广告主机需至少一个来源收录。Tanx、Sigmob、AnyThink 等广告平台的子域名可由两个来源共同确认，仍按完整主机名拦截。其他候选主机按来源去重计票。常见广告名称至少需两个来源，扩展特征至少三个，其他 EasyList China 主机至少四个且须出现在 AdGuard 或 HaGeZi 的域名清单中。各项目可能共用上游。手工复核的基础规则另行保留，也须通过保护检查。
 - 自动收集部分仅采用可表示为域名的规则，不执行第三方脚本。排除整域例外。网页路径、特定站点例外和元素隐藏规则无法在此模式下实现。

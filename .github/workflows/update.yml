@@ -1,7 +1,7 @@
 name: Update ad rules
 on:
   schedule:
-    - cron: '47 21 * * *'
+    - cron: '47 0,4,8,12,16,20 * * *'
   workflow_dispatch:
   push:
     branches: [main]
