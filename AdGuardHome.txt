@@ -2832,6 +2832,7 @@ ads.intellidoctor.ai
 ads.intentiq.com
 ads.interfax.ru
 ads.intergi.com
+ads.internalnews.hitachienergy.com
 ads.internic.co.il
 ads.inven.co.kr
 ads.investingchannel.com
@@ -4021,6 +4022,7 @@ adtarget.fcbarcelona.cn
 adtarget.fcbarcelona.co.de
 adtarget.fcbarcelona.co.it
 adtarget.fcbarcelona.com
+adtarget.fcbarcelona.com.ru
 adtarget.fcbarcelona.es
 adtarget.fcbarcelona.fr
 adtarget.fcbarcelona.jp
@@ -4425,7 +4427,6 @@ api.adfalcon.com
 api.adfurikun.jp
 api.adnet.mob.com
 api.ads.newsdigest.jp
-api.ads.qapla.it
 api.ads.watchabc.go.com
 api.ads.yahoo.com
 api.adsymptotic.com
@@ -5228,7 +5229,9 @@ click-rtb2-apac.affinity.net
 click-rtb2-eu.affinity.net
 click-rtb2-eu.branchdsp.io
 click-rtb2-useast.affinity.net
+click-rtb2-useast.branchdsp.io
 click-rtb2-uswest.affinity.net
+click-rtb2-uswest.branchdsp.io
 click.a-ads.com
 click.ad1.ru
 click.admaster.com.cn
@@ -5678,6 +5681,7 @@ dsp-east.nativeads.com
 dsp-eu.nativeads.com
 dsp-impr2.youdao.com
 dsp-service.admatic.de
+dsp-static.nativeads.com
 dsp-track-global.zmaticoo.com
 dsp-tracking.unityads.unity3d.com
 dsp-vast.unityads.unity3d.com
@@ -8589,6 +8593,7 @@ rtb-useast-v4.nasrev.com
 rtb-useast-v4.nexrtb.com
 rtb-useast-v4.pshb.me
 rtb-useast-v4.pubsfusion.com
+rtb-useast-v4.reload.ad
 rtb-useast-v4.revbid.net
 rtb-useast-v4.rtbyield.com
 rtb-useast-v4.santaads.com

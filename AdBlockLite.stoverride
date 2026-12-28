@@ -2849,6 +2849,7 @@ rules:
   - DOMAIN,ads.intentiq.com,REJECT
   - DOMAIN,ads.interfax.ru,REJECT
   - DOMAIN,ads.intergi.com,REJECT
+  - DOMAIN,ads.internalnews.hitachienergy.com,REJECT
   - DOMAIN,ads.internic.co.il,REJECT
   - DOMAIN,ads.inven.co.kr,REJECT
   - DOMAIN,ads.investingchannel.com,REJECT
@@ -4038,6 +4039,7 @@ rules:
   - DOMAIN,adtarget.fcbarcelona.co.de,REJECT
   - DOMAIN,adtarget.fcbarcelona.co.it,REJECT
   - DOMAIN,adtarget.fcbarcelona.com,REJECT
+  - DOMAIN,adtarget.fcbarcelona.com.ru,REJECT
   - DOMAIN,adtarget.fcbarcelona.es,REJECT
   - DOMAIN,adtarget.fcbarcelona.fr,REJECT
   - DOMAIN,adtarget.fcbarcelona.jp,REJECT
@@ -4442,7 +4444,6 @@ rules:
   - DOMAIN,api.adfurikun.jp,REJECT
   - DOMAIN,api.adnet.mob.com,REJECT
   - DOMAIN,api.ads.newsdigest.jp,REJECT
-  - DOMAIN,api.ads.qapla.it,REJECT
   - DOMAIN,api.ads.watchabc.go.com,REJECT
   - DOMAIN,api.ads.yahoo.com,REJECT
   - DOMAIN,api.adsymptotic.com,REJECT
@@ -5245,7 +5246,9 @@ rules:
   - DOMAIN,click-rtb2-eu.affinity.net,REJECT
   - DOMAIN,click-rtb2-eu.branchdsp.io,REJECT
   - DOMAIN,click-rtb2-useast.affinity.net,REJECT
+  - DOMAIN,click-rtb2-useast.branchdsp.io,REJECT
   - DOMAIN,click-rtb2-uswest.affinity.net,REJECT
+  - DOMAIN,click-rtb2-uswest.branchdsp.io,REJECT
   - DOMAIN,click.a-ads.com,REJECT
   - DOMAIN,click.ad1.ru,REJECT
   - DOMAIN,click.admaster.com.cn,REJECT
@@ -5695,6 +5698,7 @@ rules:
   - DOMAIN,dsp-eu.nativeads.com,REJECT
   - DOMAIN,dsp-impr2.youdao.com,REJECT
   - DOMAIN,dsp-service.admatic.de,REJECT
+  - DOMAIN,dsp-static.nativeads.com,REJECT
   - DOMAIN,dsp-track-global.zmaticoo.com,REJECT
   - DOMAIN,dsp-tracking.unityads.unity3d.com,REJECT
   - DOMAIN,dsp-vast.unityads.unity3d.com,REJECT
@@ -8606,6 +8610,7 @@ rules:
   - DOMAIN,rtb-useast-v4.nexrtb.com,REJECT
   - DOMAIN,rtb-useast-v4.pshb.me,REJECT
   - DOMAIN,rtb-useast-v4.pubsfusion.com,REJECT
+  - DOMAIN,rtb-useast-v4.reload.ad,REJECT
   - DOMAIN,rtb-useast-v4.revbid.net,REJECT
   - DOMAIN,rtb-useast-v4.rtbyield.com,REJECT
   - DOMAIN,rtb-useast-v4.santaads.com,REJECT
