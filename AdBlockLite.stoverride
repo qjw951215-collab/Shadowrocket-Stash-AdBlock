@@ -3588,7 +3588,6 @@ rules:
   - DOMAIN,ads.zedo.com,REJECT
   - DOMAIN,ads.zeusclicks.com,REJECT
   - DOMAIN,ads.zhinengxiyifang.cn,REJECT
-  - DOMAIN,ads.zorvec.name,REJECT
   - DOMAIN,ads.ztod.com,REJECT
   - DOMAIN,ads.zunia.vn,REJECT
   - DOMAIN,ads.zynga.com,REJECT
