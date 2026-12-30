@@ -4355,6 +4355,7 @@ adx.chip.de
 adx.com.ru
 adx.dable.io
 adx.dlads.cn
+adx.frumdle.com
 adx.fulcrum.com.fj
 adx.g.doubleclick.net
 adx.gayboy.at
@@ -6127,7 +6128,6 @@ eus.rubiconproject.com.edgekey.net
 euw.adserver.snapads.com
 eux6eonqhd.com
 eva-ad.24hstatic.com
-event-us.ssp.taxssp.com
 event.ad.cpe.dotomi.com
 event.prod.bidr.io
 eventlog.outbrain.com
@@ -7870,6 +7870,7 @@ nadvideo2.baidu.com
 nah9b3ag8.com
 nahg4lhbr.com
 nannvshuo.com
+naqcghaj5w.com
 nar17stuqf.com
 nashira.iad-06.braze.com
 nata.ero-advertising.com
@@ -8014,6 +8015,7 @@ o4sfphas9l.com
 o522zsxbgf.com
 o5y2zd1lq8.com
 o8agbq0qwm.com
+o8aztu8uc.com
 o9gvxuj9t6.com
 o9m5znv8ta.com
 oa83fs5udz.com
@@ -9712,6 +9714,8 @@ ssp.send.microad.jp
 ssp.send.microadinc.com
 ssp.seznam.cz
 ssp.streamrail.net
+ssp.taxsdk.com
+ssp.taxsdkgo.com
 ssp.xiaomi.com
 ssp.zf313.com
 sspservice.ad-survey.com
@@ -10350,6 +10354,7 @@ uxee5bmf1k.com
 uxkjxzq7wh.com
 uxnsiyuew.com
 uxtlrah.com
+uy2453txem.com
 uyfv.cn
 uyux77jurw.com
 uzhrtuyij.com
