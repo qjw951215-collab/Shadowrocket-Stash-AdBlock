@@ -5,7 +5,7 @@ Original source: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/AWAv
 Original license: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
 License: GNU General Public License, version 3 (see GPL-3.0.txt).
 
-This project extracts a limited subset of unconditional DNS rules, filters
-and deduplicates them against existing service protections and sources,
-and converts the selected hostnames into three subscription formats.
+This project imports all unconditional DNS rules, excluding conflicts with
+existing service protections and upstream exceptions, deduplicates them,
+and preserves their domain-suffix semantics across three subscription formats.
 The output is modified and is not the original AWAvenue list.
