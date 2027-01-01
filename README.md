@@ -21,6 +21,8 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 
 新主机会随来源变化自动加入或退出，此通道不写入永久基础清单。继续执行服务排除和 20% 变更检查。未收录的应用、与正常内容共用接口的推广和本地缓存广告可能仍会显示。不会自动扩大 HTTPS 解密范围。
 
+**2027-01-02：AWAvenue 开屏广告补充。** 增加 [AWAvenue Ads Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 官方来源，随原有四小时任务同步。仅采纳明确的广告专用主机、经过既有规则来源核对的广告网络主机；不导入其全部追踪、统计或共享业务域名，不新增整域拦截、HTTPS 解密或分流规则。独立 AWAvenue 列表已由维护者在 AdGuard Home 的设备环境中验证有效，本项目精选子集不等同于完整上游列表。继续排除 Siri、iCloud、ChatGPT/OpenAI、支付、登录及正常内容域名。
+
 ## 2026-12-18 国内高频应用专项补漏
 
 本次新增精确广告主机，重点补充微博/新浪、小红书、快手、字节穿山甲、腾讯广告、百度、喜马拉雅、酷狗/酷我、小米、WPS、汽车之家、拼多多及部分电商广告系统。新增主机已与现有 anti-AD、HaGeZi LIGHT 或 EasyList China 域名来源核对；不拦截整个平台、视频 CDN 或通用登录接口。
@@ -119,7 +121,7 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 
 [自动更新记录](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/actions/workflows/update.yml) · [生成脚本](build.py)
 
-计划每 4 小时检查七个来源。GitHub 定时任务可能延迟，公开仓库连续 60 天无活动后可能暂停。客户端需要刷新覆写或模块才能获取新版。旧链接继续有效。
+计划每 4 小时检查八个来源。GitHub 定时任务可能延迟，公开仓库连续 60 天无活动后可能暂停。客户端需要刷新覆写或模块才能获取新版。旧链接继续有效。
 
 - 红果广告视频与字节广告平台的指定主机格式单独筛选，至少需一个域名来源收录，并通过保护检查。知乎、微博、QQ 浏览器和小米的指定广告主机需至少一个来源收录。Tanx、Sigmob、AnyThink 等广告平台的子域名可由两个来源共同确认，仍按完整主机名拦截。其他候选主机按来源去重计票。常见广告名称至少需两个来源，扩展特征至少三个，其他 EasyList China 主机至少四个且须出现在 AdGuard 或 HaGeZi 的域名清单中。各项目可能共用上游。手工复核的基础规则另行保留，也须通过保护检查。
 - 自动收集部分仅采用可表示为域名的规则，不执行第三方脚本。排除整域例外。网页路径、特定站点例外和元素隐藏规则无法在此模式下实现。
@@ -137,6 +139,7 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 - [anti-AD](https://github.com/privacy-protection-tools/anti-AD) · [MIT](notices/anti-AD.txt)
 - [AdRules](https://github.com/Cats-Team/AdRules) · [0BSD](notices/AdRules.txt)
 - [AdAway](https://github.com/AdAway/adaway.github.io) · Kicelo、Dominik Schuermann 和其他贡献者 · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [署名与原始文件](notices/AdAway.txt)
+- [AWAvenue Ads Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) · TG-Twilight 与贡献者 · [GPLv3](notices/GPL-3.0.txt) · [署名与原始文件](notices/AWAvenue.txt)
 
 
 ## 支持项目 / Support this project
