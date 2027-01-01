@@ -1,0 +1,11 @@
+AWAvenue Ads Rule
+Project: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+Maintainers and contributors: TG-Twilight and project contributors
+Original source: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/AWAvenue-Ads-Rule.txt
+Original license: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
+License: GNU General Public License, version 3 (see GPL-3.0.txt).
+
+This project extracts a limited subset of unconditional DNS rules, filters
+and deduplicates them against existing service protections and sources,
+and converts the selected hostnames into three subscription formats.
+The output is modified and is not the original AWAvenue list.

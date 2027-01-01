@@ -24,6 +24,14 @@ guard_text = fetch('https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filt
 light_text = fetch('hagezi/dns-blocklists/main/adblock/light.txt')
 china_text = fetch('easylist/easylistchina/master/easylistchina.txt')
 guard, light, china = map(domains, (guard_text, light_text, china_text))
+# AWAvenue is a GPLv3 upstream focused on mobile and splash ads.
+# Keep it separate from the existing voting system so it cannot broadly
+# expand unrelated telemetry or shared-service blocks.
+awa_text = fetch('TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt')
+awa = domains(awa_text)
+awa_exceptions = set(re.findall(r'^@@\|\|([a-z0-9.-]+)\^\|?$', awa_text, re.M))
+if not 400 <= len(awa) <= 5000:
+    raise ValueError('Incomplete or unusually large AWAvenue source')
 steven = set(re.findall(r'^0\.0\.0\.0[ \t]+([a-z0-9.-]+)(?=\s|$)',
                         fetch('StevenBlack/hosts/master/hosts'), re.M))
 assert len(guard)>80000 and len(light)>30000 and len(china)>2000 and len(steven)>40000
@@ -330,6 +338,43 @@ fanqie_ads.update(drama_hosts)
 # Only exact names; no shared CDN, account, device-registration or
 # video-delivery suffixes. Keep the existing upstream exception checks.
 selected.update(h for h in fanqie_ads if safe(h))
+# Select exact AWAvenue names only. Dedicated, reviewed creative families
+# and unmistakable app ad-delivery labels can be selected directly; other
+# ad-network names need an exact corroboration from an existing DNS list.
+awa_mobile_family = re.compile(
+    r'(?:adsfs(?:-sdkconfig)?\.(?:heytapimage|oppomobile)\.com|'
+    r'(?:adxlog|adxstatic|brandadsstatic)\.vivo\.com\.cn|'
+    r'adx-drcn\.op\.dbankcloud\.cn|'
+    r'tmead(?:comm)?\.y\.qq\.com|'
+    r'ykad-(?:data|gateway)\.(?:youku\.com|cp31\.ott\.cibntv\.net)|'
+    r'(?:adfilter\.imtt\.qq\.com|addata\.jd\.com|adsp\.xunlei\.com|'
+    r'adsmart\.konka\.com|adsmartget\.datads\.cn|'
+    r'adc\.hpplay\.cn|adeng\.hpplay\.cn|adks\.hpplay\.cn|'
+    r'preload-(?:click|impression)\.uve\.weibo\.com))')
+def eligible_awa_host(h):
+    if (not safe(h) or len(h) > 253 or h in private_hosts
+            or covers(h, awa_exceptions)
+            or set(h.split('.')) & (away_skip | {'test', 'staging', 'sandbox', 'dev', 'push', 'passport', 'im'})):
+        return False
+    if covers(h, {'10010.com', '10086.cn', '189.cn', 'qznovelvod.com'}):
+        return bool(video_ads.fullmatch(h))
+    if (awa_mobile_family.fullmatch(h) or cn_ad_family.fullmatch(h)
+            or shared_ads.fullmatch(h) or eligible_app_host(h)):
+        return True
+    return (any(h in src for src in sources) and
+            (bool(ad.search(h) or delivery.search(h) or mobile.search(h))
+             or (len(h.split('.')) >= 3 and covers(h, networks))))
+
+for probe in ('ads.95516.com', 'api-adservices.apple.com', 'api.openai.com',
+              'apd-pcdnwxlogin.teg.tencent-cloud.net', 'adimg.test.example.com',
+              'v5-reading-video.qznovelvod.com', 'api.weibo.cn', 'api5-normal-sinfonlinea.fqnovel.com'):
+    assert not eligible_awa_host(probe), probe
+awa_confirmed = {h for h in awa if eligible_awa_host(h)}
+awa_extra = awa_confirmed - selected - base
+print('AWAvenue exact hosts:', len(awa), 'selected:', len(awa_confirmed),
+      'additional:', len(awa_extra))
+print('AWAvenue additional exact hosts:', sorted(awa_extra))
+selected.update(awa_confirmed)
 hosts = sorted((selected | {h for h in base if safe(h)}) - fanqie_content)
 if set(hosts) & fanqie_content:
     raise ValueError('Fanqie content host included')

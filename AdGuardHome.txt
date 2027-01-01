@@ -1354,6 +1354,7 @@ ad-alp.net
 ad-analyze.jp
 ad-apac.doubleclick.net
 ad-api-log.colopl.jp
+ad-api.4pyun.com
 ad-api.adn-plus.com.cn
 ad-api.cnblogs.com
 ad-api.ehawk.com
@@ -1388,6 +1389,7 @@ ad-ctrl.see-digital.co.uk
 ad-delivery.net
 ad-dev.globalnoticias.pt
 ad-display.wikawika.xyz
+ad-download.hismarttv.com
 ad-drop.jp
 ad-ebis.bookpass.auone.jp
 ad-ebis.mynavi-job20s.jp
@@ -1398,6 +1400,7 @@ ad-events.flashtalking.com
 ad-exchange.toast.com
 ad-fam.com
 ad-feeds.com
+ad-files.4pyun.com
 ad-files.classting.com
 ad-flow.com
 ad-g.doubleclick.net
@@ -1657,6 +1660,7 @@ ad.dropbooks.tv
 ad.duapps.com
 ad.duga.jp
 ad.dumedia.ru
+ad.duoduo.link
 ad.duomi.com
 ad.e-dpe.jp
 ad.e-kolay.net
@@ -1792,6 +1796,7 @@ ad.leadboltmobile.net
 ad.leap.app
 ad.letmeads.com
 ad.lgappstv.com
+ad.life.360.cn
 ad.line-scdn.net
 ad.linkexchange.com
 ad.linkprice.com
@@ -1841,6 +1846,7 @@ ad.n2434.doubleclick.net
 ad.nachtagenten.de
 ad.native-ad.net
 ad.naver.com
+ad.nbxskeji.com
 ad.ne.com
 ad.net
 ad.net-tool.jp
@@ -1980,6 +1986,7 @@ ad.us.sinaimg.cn
 ad.usatoday.com
 ad.userporn.com
 ad.utop.ir
+ad.v3mh.com
 ad.v6.kuaishou.com
 ad.val.jp
 ad.valuecalling.com
@@ -2265,6 +2272,7 @@ adbroker.de
 adbs.ximalaya.com
 adbsdk.flyermobi.com
 adc-ad-assets.adtilt.com
+adc.hpplay.cn
 adc3-assets.adcolony.com
 adc3-launch.adcolony.com
 adcdn.goo.ne.jp
@@ -2278,11 +2286,13 @@ adcode.adengage.com
 adcode.rontar.com
 adcolony.com
 adcontrol.tudou.com
+addata.jd.com
 addelivery-engine-api.voodoo-ads.io
 addelivery.thestreet.com
 additional59.top
 ade.googlesyndication.com
 adelphic-partners.tremorhub.com
+adeng.hpplay.cn
 adengine.rt.ru
 adexp.liftoff.io
 adexpo.tencentmusic.com
@@ -2290,6 +2300,7 @@ adf.dahe.cn
 adf.ero-advertising.com
 adfalcon.com
 adfill.adview.cn
+adfilter.imtt.qq.com
 adflex.vn
 adforce.adtech.fr
 adforce.adtech.us
@@ -2339,6 +2350,7 @@ adiy42o0w.com
 adjb.5nd.com
 adjs-default-scd.e.kuaishou.com
 adkmob.com
+adks.hpplay.cn
 adkwai.com
 adlaunch.moji.com
 adlaunch.qingting.fm
@@ -2907,6 +2919,7 @@ ads.ferianc.com
 ads.fiat-bg.org
 ads.fileindexer.com
 ads.filmup.com
+ads.finance.yahoo.com
 ads.financialcontent.com
 ads.fingersoft.net
 ads.first-response.be
@@ -2997,12 +3010,14 @@ ads.horsehero.com
 ads.horyzon-media.com
 ads.house365.com
 ads.huan.tv
+ads.huantest.com
 ads.hulu.com
 ads.hulu.com.edgesuite.net
 ads.i-am-bored.com
 ads.i-bidder.com
 ads.ibest.com.br
 ads.ibryte.com
+ads.icloseli.cn
 ads.icloseli.com
 ads.icq.com
 ads.idiscountmall.net
@@ -3035,6 +3050,7 @@ ads.iosappsworld.com
 ads.ipfighter.com
 ads.ipowerweb.com
 ads.ireport.com
+ads.ishansong.com
 ads.isoftmarketing.com
 ads.itv.com
 ads.iwon.com
@@ -4131,6 +4147,9 @@ adsfile.bssdlbig.kugou.com
 adsfile.qq.com
 adsfilebssdlbig.ali.kugou.com
 adsfileretry.service.kugou.com
+adsfs-sdkconfig.heytapimage.com
+adsfs.heytapimage.com
+adsfs.oppomobile.com
 adshare.toutiao.com
 adshow.58.com
 adshow.it168.com
@@ -4140,6 +4159,8 @@ adslot.com
 adslot.uc.cn
 adslvfile.qq.com
 adslvseed.qq.com
+adsmart.konka.com
+adsmartget.datads.cn
 adsmind.apdcdn.tc.qq.com
 adsmind.gdtimg.com
 adsmind.ugdtimg.com
@@ -4148,6 +4169,7 @@ adsmogo.net
 adsmogo.org
 adsmoloco.com
 adsniper.ru
+adsp.xunlei.com
 adspacds.ero-advertising.com
 adspaces.ero-ades.ero-advertising.com
 adspaces.ero-advertising.com
@@ -4190,6 +4212,8 @@ adstats.mgc-games.com
 adstats.tencentmusic.com
 adsterra.com
 adstextview.qq.com
+adstore-1252524079.file.myqcloud.com
+adstore-index-1252524079.file.myqcloud.com
 adstore.jp
 adstrategy.biz.weibo.com
 adstream.123.sogoucdn.com
@@ -4262,6 +4286,7 @@ adunit.cdn.auditude.com
 adunit.chango.com
 adv-adserver.com
 adv-analytics-collector.videograph.ai
+adv-api.shenshiads.com
 adv-ettoday.cdn.hinet.net
 adv-sv-show.focus.cn
 adv-sv-stat.focus.cn
@@ -4345,6 +4370,7 @@ adwords.com
 adwords2.paretologic.revenuewire.net
 adwpaces.ero-advertising.com
 adx-ad.smart-tv.cn
+adx-api.jinmo.tech
 adx-asia-imp.aarki.net
 adx-asia.aarki.net
 adx-bj-req.anythinktech.com
@@ -4434,7 +4460,9 @@ adx2.adform.net
 adx3.adform.net
 adxapi.online
 adxlog-adnet.vivo.com.cn
+adxlog.vivo.com.cn
 adxserver.ad.cmvideo.cn
+adxstatic.vivo.com.cn
 adzerk.com
 adzerk.net
 adzmedia.com
@@ -5078,6 +5106,7 @@ bitburg.adtech.us
 biuisz9ss.com
 biz.gexing.com
 bizonads-ssp.com
+bj.ad.track.66mobi.com
 bj8g3fso1i.com
 bj9zvb5ih.com
 bjdata.ads.oppomobile.com
@@ -5140,6 +5169,7 @@ br.adserver.yahoo.com
 br4fr61y3p.com
 brand.ad
 brand.inmobi.com
+brandadsstatic.vivo.com.cn
 brb3mb25zg.com
 briefcase95.com
 brightroll-partners.tremorhub.com
@@ -5995,6 +6025,7 @@ dsp.branchdsp.io
 dsp.cityads.com
 dsp.dable.io
 dsp.demandbase.com
+dsp.fcbox.com
 dsp.feedad.com
 dsp.foremedia.net
 dsp.fout.jp
@@ -8023,6 +8054,7 @@ mobileads.msn.com
 mobvista.com
 mon.ad.xelements.cn
 mon.adx.vn
+monitor-ads-test.huan.tv
 monitor.l.qq.com
 monument33.com
 moon.ibytecdn.cn
@@ -8814,6 +8846,8 @@ prebid.technoratimedia.com
 prebid.tpdads.com
 prebid.trustedstack.com
 prebid.v.fwmrm.net
+preload-click.uve.weibo.com
+preload-impression.uve.weibo.com
 presage.io
 prescription64.com
 preview.ads.zalo.me
@@ -9505,6 +9539,7 @@ rtb.adventurefeeds.com
 rtb.advertrek.com
 rtb.adview.cn
 rtb.adx1.com
+rtb.adxsenmeng.com
 rtb.allureanews.com
 rtb.aniview.com
 rtb.axp.amazon-adsystem.com
@@ -10073,6 +10108,7 @@ ssp.advertising.com
 ssp.adviad.com
 ssp.anyclip-media.com
 ssp.api.tappx.com
+ssp.cloooud.com
 ssp.emol.com
 ssp.hinet.net
 ssp.igaw.io
@@ -10347,6 +10383,7 @@ tap-t.rubiconproject.com
 tap.rubiconproject.com
 tapjoyads.com
 tarbfjimpnnbvi.com
+target.ads.jihuoniao.com
 tasgxk4ia6.com
 taukibreez.iad-03.braze.com
 tawjmkk1p6.com
@@ -10458,6 +10495,8 @@ tm.r-ad.ne.jp
 tm.sigmob.cn
 tm.ssl.exelator.com
 tm2.r-ad.ne.jp
+tmead.y.qq.com
+tmeadcomm.y.qq.com
 tmk.smartadserver.com
 tmkfjbitxzlhijfcenxe.top
 tmn70vp2u.com
@@ -11020,6 +11059,7 @@ video-ads.a2z.com
 video-ads.rubiconproject.com
 video-ads.rubiconproject.com-v1.edgekey.net
 video-adserver.ibillboard.com
+video-dsp.pddpic.com
 video-outstream.rubiconproject.com
 video.adaptv.advertising.com
 video.adsafeprotected.com
@@ -11063,6 +11103,7 @@ vmyv.cn
 vn-gmtdmp.mookie1.com
 vn-platform.bidgear.com
 vohhkihneg.icu
+volc.bj.ad.track.66mobi.com
 volleyball32.com
 voodoo-ads.io
 voordeel.ad.nl
@@ -11646,6 +11687,9 @@ yjigiv1ic.com
 yk-ssp-ad.cp31.ott.cibntv.net
 yk-ssp.ad.youku.com
 yk9t90dlfx.com
+ykad-data.cp31.ott.cibntv.net
+ykad-data.youku.com
+ykad-gateway.youku.com
 ykevhhz9x.com
 ykfqztvfj.com
 yktd.ads.cn.miaozhen.com
