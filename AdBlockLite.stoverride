@@ -169,6 +169,7 @@ rules:
   - DOMAIN,1435575.fls.doubleclick.net,REJECT
   - DOMAIN,148a0hqnen.com,REJECT
   - DOMAIN,15.taboola.com,REJECT
+  - DOMAIN,151hu9et2.com,REJECT
   - DOMAIN,151xrobgqz.com,REJECT
   - DOMAIN,15mxfnk6sw.com,REJECT
   - DOMAIN,165tchuang.com,REJECT
@@ -1825,6 +1826,7 @@ rules:
   - DOMAIN,ad.magokoro-care-shoku.com,REJECT
   - DOMAIN,ad.mail.ru,REJECT
   - DOMAIN,ad.mangareader.net,REJECT
+  - DOMAIN,ad.maoyan.com,REJECT
   - DOMAIN,ad.mastermedia.ru,REJECT
   - DOMAIN,ad.mdmd.info,REJECT
   - DOMAIN,ad.media-servers.net,REJECT
@@ -3312,7 +3314,6 @@ rules:
   - DOMAIN,ads.revenue.net,REJECT
   - DOMAIN,ads.revjet.com,REJECT
   - DOMAIN,ads.revsci.net,REJECT
-  - DOMAIN,ads.reward-hunt.com,REJECT
   - DOMAIN,ads.rmbl.ws,REJECT
   - DOMAIN,ads.roanoke.com,REJECT
   - DOMAIN,ads.roblox.com,REJECT
@@ -6501,6 +6502,7 @@ rules:
   - DOMAIN,fx455rrt4b.com,REJECT
   - DOMAIN,fx8rurzhbf.com,REJECT
   - DOMAIN,fxjs.2541.com,REJECT
+  - DOMAIN,fxuota966.com,REJECT
   - DOMAIN,fy1vifdn5.com,REJECT
   - DOMAIN,fyaxqe5gn.com,REJECT
   - DOMAIN,fyi1v4fcw3.com,REJECT
@@ -8222,6 +8224,7 @@ rules:
   - DOMAIN,nhgbdjs.com,REJECT
   - DOMAIN,nhlrzf.icu,REJECT
   - DOMAIN,nhnehvef.icu,REJECT
+  - DOMAIN,nhu33dnzd.com,REJECT
   - DOMAIN,nhuk707eex.com,REJECT
   - DOMAIN,nhz.adwo.com,REJECT
   - DOMAIN,nie8fe9far.com,REJECT
@@ -10460,6 +10463,7 @@ rules:
   - DOMAIN,tknet.rayjump.com,REJECT
   - DOMAIN,tkpenntaispfdm.com,REJECT
   - DOMAIN,tkvfayv59.com,REJECT
+  - DOMAIN,tkwb4poq9.com,REJECT
   - DOMAIN,tl9q49ffi.com,REJECT
   - DOMAIN,tljsxt.icu,REJECT
   - DOMAIN,tlomdebs.com,REJECT
