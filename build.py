@@ -25,8 +25,8 @@ light_text = fetch('hagezi/dns-blocklists/main/adblock/light.txt')
 china_text = fetch('easylist/easylistchina/master/easylistchina.txt')
 guard, light, china = map(domains, (guard_text, light_text, china_text))
 # AWAvenue is a GPLv3 upstream focused on mobile and splash ads.
-# Keep it separate from the existing voting system so it cannot broadly
-# expand unrelated telemetry or shared-service blocks.
+# Preserve all unconditional domain rules, including their suffix semantics,
+# except for the existing service protection boundaries and upstream exceptions.
 awa_text = fetch('TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt')
 awa = domains(awa_text)
 awa_exceptions = set(re.findall(r'^@@\|\|([a-z0-9.-]+)\^\|?$', awa_text, re.M))
@@ -54,9 +54,13 @@ icloud.com icloud.com.cn icloud-content.com icloudcdn.com me.com mac.com cdn-app
 cloudflare.com cloudflare.net fastly.net fastly-edge.com akamaized.net akamai.net akamaiedge.net
 openai.com openai.org chatgpt.com chat.com oai.com oai.live chatgptusercontent.com openaiapi-site.azureedge.net oaistatic.com oaistatsig.com oaiusercontent.com
 openaimerge.com auth0.com workos.com workoscdn.com stripe.com stripe.network hcaptcha.com
+statsig.com statsigapi.net statsigcdn.com
 recaptcha.net arkoselabs.com sentry.io datadoghq.com intercom.io intercomcdn.com sendgrid.net
 ads.google.com accounts.google.com googleapis.com gstatic.com googleusercontent.com microsoftonline.com live.com
 amazonaws.com cloudfront.net azureedge.net windows.net appspot.com github.com githubusercontent.com
+jpush.io pkoplink.com szbdyd.com xycdn.com
+log1.cmpassport.com safebrowsing.urlsec.qq.com apd-pcdnwxnat.teg.tencent-cloud.net
+lives.l.ott.video.qq.com video.dispatch.tc.qq.com
 """.split())
 # The Stash cloud list uses suffix rules for OpenAI and ChatGPT subdomains.
 ai_sources = {
@@ -338,9 +342,8 @@ fanqie_ads.update(drama_hosts)
 # Only exact names; no shared CDN, account, device-registration or
 # video-delivery suffixes. Keep the existing upstream exception checks.
 selected.update(h for h in fanqie_ads if safe(h))
-# Select exact AWAvenue names only. Dedicated, reviewed creative families
-# and unmistakable app ad-delivery labels can be selected directly; other
-# ad-network names need an exact corroboration from an existing DNS list.
+# Keep the previous release's exact matches for compatibility. This is not
+# a gate on the full AWAvenue import below.
 awa_mobile_family = re.compile(
     r'(?:adsfs(?:-sdkconfig)?\.(?:heytapimage|oppomobile)\.com|'
     r'(?:adxlog|adxstatic|brandadsstatic)\.vivo\.com\.cn|'
@@ -375,6 +378,45 @@ print('AWAvenue exact hosts:', len(awa), 'selected:', len(awa_confirmed),
       'additional:', len(awa_extra))
 print('AWAvenue additional exact hosts:', sorted(awa_extra))
 selected.update(awa_confirmed)
+
+# Import every unconditional source rule, without votes, ad-label tests, or
+# app/network allowlists. AWAvenue uses ||host^ (host and descendants), so
+# retain its suffix semantics in each client unless a protected service
+# would be affected. Explicitly protect both the parent and child direction.
+awa_protected = private_hosts | awa_exceptions
+def awa_protection_reason(h):
+    if not safe(h) or len(h) > 253:
+        return 'existing protected service or invalid hostname'
+    if h in awa_protected or any(covers(p, {h}) for p in awa_protected):
+        return 'protected host or descendant'
+    if covers(h, awa_exceptions):
+        return 'upstream exception'
+    if covers(h, {'10010.com', '10086.cn', '189.cn', 'qznovelvod.com'}) and not video_ads.fullmatch(h):
+        return 'carrier or shared video service'
+    if set(h.split('.')) & {'push', 'passport', 'im'}:
+        return 'push, sign-in or messaging host'
+    return ''
+
+awa_excluded = {h: awa_protection_reason(h) for h in awa if awa_protection_reason(h)}
+awa_full = awa - awa_excluded.keys()
+assert len(awa_full) + len(awa_excluded) == len(awa)
+assert not any(covers(p, awa_full) for p in awa_protected)
+for probe in ('ads.95516.com', 'api-adservices.apple.com', 'apple.com', 'api.openai.com',
+              'chatgpt.com', 'api.mch.weixin.qq.com', 'accounts.google.com',
+              'api.weibo.cn', 'qznovelvod.com', 'v5-reading-video.qznovelvod.com',
+              'api.statsig.com', 'statsigapi.net', 'jpush.io',
+              'pkoplink.com', 'szbdyd.com', 'xycdn.com', 'log1.cmpassport.com',
+              'safebrowsing.urlsec.qq.com', 'apd-pcdnwxnat.teg.tencent-cloud.net',
+              'lives.l.ott.video.qq.com', 'video.dispatch.tc.qq.com'):
+    assert awa_protection_reason(probe), probe
+for probe in ('aaid.umeng.com', 'adsfs.oppomobile.com', 'adxstatic.vivo.com.cn',
+              'applog.uc.cn', 'adfilter.imtt.qq.com'):
+    assert not awa_protection_reason(probe), probe
+all_suffixes = tuple(dict.fromkeys((*drama_suffixes, *sorted(awa_full))))
+print('AWAvenue full import:', len(awa_full), '/', len(awa), 'excluded:', len(awa_excluded))
+print('AWAvenue protected exclusions:', sorted(awa_excluded.items()))
+assert all(covers(h, all_suffixes) for h in awa_full)
+assert not any(covers(h, all_suffixes) for h in private_hosts)
 hosts = sorted((selected | {h for h in base if safe(h)}) - fanqie_content)
 if set(hosts) & fanqie_content:
     raise ValueError('Fanqie content host included')
@@ -393,6 +435,10 @@ previous = set(re.findall(r'^DOMAIN,([^,]+),REJECT$',
     Path('AdBlockLite.sgmodule').read_text(), re.M))
 if len(previous.symmetric_difference(hosts)) > len(previous)*0.20:
     raise ValueError('Change exceeds 20%, review upstream lists before publication')
+previous_suffixes = set(re.findall(r'^DOMAIN-SUFFIX,([^,]+),REJECT$',
+    Path('AdBlockLite.sgmodule').read_text(), re.M))
+if len(previous.symmetric_difference(hosts)) + len(previous_suffixes.symmetric_difference(all_suffixes)) > (len(previous) + len(previous_suffixes))*0.20:
+    raise ValueError('Combined exact and suffix rule changes exceed 20%')
 # A narrow substring also covers numbered CDN variants and DNS aliases.
 reading_key = '-reading-ad.qznovelvod.com'
 assert all(reading_key in h for h in video)
@@ -403,7 +449,7 @@ sign_key = '-ad-sign.byteimg.com'
 assert not any(sign_key in h or reading_key in h for h in protected | fanqie_content)
 assert sign_key in 'p6-ad-sign.byteimg.com' and sign_key in 'p99-ad-sign.byteimg.com'
 assert sign_key not in 'p6-novel-sign.byteimg.com'
-rules.extend('DOMAIN-SUFFIX,' + d + ',REJECT' for d in drama_suffixes)
+rules.extend('DOMAIN-SUFFIX,' + d + ',REJECT' for d in all_suffixes)
 rules.extend('DOMAIN-KEYWORD,' + k + ',REJECT' for k in (reading_key, sign_key))
 print(len(hosts), 'hosts;',len(protected),'protected entries')
 icon = 'https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/assets/adblock.png'
@@ -444,5 +490,5 @@ Path('AdGuardHome.txt').write_text(
     '! Title: 综合去广告 (AdGuard Home)\n'
     '! Sources and licenses: https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/tree/main#来源与许可\n'
     + '\n'.join(hosts) + '\n'
-    + ''.join('||'+d+'^\n' for d in drama_suffixes)
+    + ''.join('||'+d+'^\n' for d in all_suffixes)
     + ''.join('/'+p+'/\n' for p in dns_patterns), encoding='utf-8')

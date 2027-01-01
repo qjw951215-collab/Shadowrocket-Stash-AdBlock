@@ -21,7 +21,7 @@ Stash 和 Shadowrocket 过滤经过代理的请求，AdGuard Home 过滤发给�
 
 新主机会随来源变化自动加入或退出，此通道不写入永久基础清单。继续执行服务排除和 20% 变更检查。未收录的应用、与正常内容共用接口的推广和本地缓存广告可能仍会显示。不会自动扩大 HTTPS 解密范围。
 
-**2027-01-02：AWAvenue 开屏广告补充。** 增加 [AWAvenue Ads Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 官方来源，随原有四小时任务同步。仅采纳明确的广告专用主机、经过既有规则来源核对的广告网络主机；不导入其全部追踪、统计或共享业务域名，不新增整域拦截、HTTPS 解密或分流规则。独立 AWAvenue 列表已由维护者在 AdGuard Home 的设备环境中验证有效，本项目精选子集不等同于完整上游列表。继续排除 Siri、iCloud、ChatGPT/OpenAI、支付、登录及正常内容域名。
+**2027-01-02：AWAvenue 原版规则全量同步。** 增加 [AWAvenue Ads Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 官方来源，随原有四小时任务同步。导入所有无条件域名规则，不再按广告特征或其他来源投票精选，保留原 `||域名^` 的后缀匹配语义。仅排除现有保护名单、登录/支付/消息、共用内容及上游例外等冲突；生成日志逐项列出排除原因。独立 AWAvenue 原版列表已由维护者在 AdGuard Home 的设备环境中验证有效。不新增 HTTPS 解密或更改分流规则；仍保留 Siri、iCloud、ChatGPT/OpenAI、支付、登录及正常内容保护。
 
 ## 2026-12-18 国内高频应用专项补漏
 
@@ -96,7 +96,7 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/main/AdGuardHome.txt
 ~~~
 
-普通域名行精确匹配，`||域名^` 匹配指定广告服务及其子域名，`/正则/` 匹配轮换主机。设备需使用这台 AdGuard Home 解析 DNS。可在查询日志中查看命中记录。此订阅不包含下方的 HTTPS 接口规则。
+普通域名行精确匹配，`||域名^` 匹配指定广告服务及其子域名（含 AWAvenue 全量保护排除后的规则），`/正则/` 匹配轮换主机。设备需使用这台 AdGuard Home 解析 DNS。可在查询日志中查看命中记录。此订阅不包含下方的 HTTPS 接口规则。
 
 ## Stash 与 Shadowrocket 开屏与广告接口过滤（实验性）
 
@@ -125,6 +125,7 @@ https://raw.githubusercontent.com/qjw951215-collab/Shadowrocket-Stash-AdBlock/ma
 
 - 红果广告视频与字节广告平台的指定主机格式单独筛选，至少需一个域名来源收录，并通过保护检查。知乎、微博、QQ 浏览器和小米的指定广告主机需至少一个来源收录。Tanx、Sigmob、AnyThink 等广告平台的子域名可由两个来源共同确认，仍按完整主机名拦截。其他候选主机按来源去重计票。常见广告名称至少需两个来源，扩展特征至少三个，其他 EasyList China 主机至少四个且须出现在 AdGuard 或 HaGeZi 的域名清单中。各项目可能共用上游。手工复核的基础规则另行保留，也须通过保护检查。
 - 自动收集部分仅采用可表示为域名的规则，不执行第三方脚本。排除整域例外。网页路径、特定站点例外和元素隐藏规则无法在此模式下实现。
+- AWAvenue 为独立的全量导入通道，不使用其他来源计票。无条件域名规则按后缀匹配同步，已知保护主机及其父域冲突、上游例外等安全排除逐项记录；其他规则格式及 HTTPS 解密保持不变。
 - 对域名拦截和 HTTPS 解密名单均执行保护检查，只读检查 Shadowrocket AI 模块、Stash 基础版及统一出口版（含 SiriAI.yaml），排除已知 Siri、iCloud、OpenAI、登录验证及部分微信支付、支付宝、银行服务域名。不会更改已有节点和路由。未知服务仍可能被误拦。
 - 下载失败、校验失败或增删总量超过上版 20% 时不发布。维护者可检查 Actions 日志后手动重跑。
 
