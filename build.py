@@ -24,14 +24,6 @@ guard_text = fetch('https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filt
 light_text = fetch('hagezi/dns-blocklists/main/adblock/light.txt')
 china_text = fetch('easylist/easylistchina/master/easylistchina.txt')
 guard, light, china = map(domains, (guard_text, light_text, china_text))
-# AWAvenue is a GPLv3 upstream focused on mobile and splash ads.
-# Preserve all unconditional domain rules, including their suffix semantics,
-# except for the existing service protection boundaries and upstream exceptions.
-awa_text = fetch('TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt')
-awa = domains(awa_text)
-awa_exceptions = set(re.findall(r'^@@\|\|([a-z0-9.-]+)\^\|?$', awa_text, re.M))
-if not 400 <= len(awa) <= 5000:
-    raise ValueError('Incomplete or unusually large AWAvenue source')
 steven = set(re.findall(r'^0\.0\.0\.0[ \t]+([a-z0-9.-]+)(?=\s|$)',
                         fetch('StevenBlack/hosts/master/hosts'), re.M))
 assert len(guard)>80000 and len(light)>30000 and len(china)>2000 and len(steven)>40000
@@ -342,80 +334,8 @@ fanqie_ads.update(drama_hosts)
 # Only exact names; no shared CDN, account, device-registration or
 # video-delivery suffixes. Keep the existing upstream exception checks.
 selected.update(h for h in fanqie_ads if safe(h))
-# Keep the previous release's exact matches for compatibility. This is not
-# a gate on the full AWAvenue import below.
-awa_mobile_family = re.compile(
-    r'(?:adsfs(?:-sdkconfig)?\.(?:heytapimage|oppomobile)\.com|'
-    r'(?:adxlog|adxstatic|brandadsstatic)\.vivo\.com\.cn|'
-    r'adx-drcn\.op\.dbankcloud\.cn|'
-    r'tmead(?:comm)?\.y\.qq\.com|'
-    r'ykad-(?:data|gateway)\.(?:youku\.com|cp31\.ott\.cibntv\.net)|'
-    r'(?:adfilter\.imtt\.qq\.com|addata\.jd\.com|adsp\.xunlei\.com|'
-    r'adsmart\.konka\.com|adsmartget\.datads\.cn|'
-    r'adc\.hpplay\.cn|adeng\.hpplay\.cn|adks\.hpplay\.cn|'
-    r'preload-(?:click|impression)\.uve\.weibo\.com))')
-def eligible_awa_host(h):
-    if (not safe(h) or len(h) > 253 or h in private_hosts
-            or covers(h, awa_exceptions)
-            or set(h.split('.')) & (away_skip | {'test', 'staging', 'sandbox', 'dev', 'push', 'passport', 'im'})):
-        return False
-    if covers(h, {'10010.com', '10086.cn', '189.cn', 'qznovelvod.com'}):
-        return bool(video_ads.fullmatch(h))
-    if (awa_mobile_family.fullmatch(h) or cn_ad_family.fullmatch(h)
-            or shared_ads.fullmatch(h) or eligible_app_host(h)):
-        return True
-    return (any(h in src for src in sources) and
-            (bool(ad.search(h) or delivery.search(h) or mobile.search(h))
-             or (len(h.split('.')) >= 3 and covers(h, networks))))
-
-for probe in ('ads.95516.com', 'api-adservices.apple.com', 'api.openai.com',
-              'apd-pcdnwxlogin.teg.tencent-cloud.net', 'adimg.test.example.com',
-              'v5-reading-video.qznovelvod.com', 'api.weibo.cn', 'api5-normal-sinfonlinea.fqnovel.com'):
-    assert not eligible_awa_host(probe), probe
-awa_confirmed = {h for h in awa if eligible_awa_host(h)}
-awa_extra = awa_confirmed - selected - base
-print('AWAvenue exact hosts:', len(awa), 'selected:', len(awa_confirmed),
-      'additional:', len(awa_extra))
-print('AWAvenue additional exact hosts:', sorted(awa_extra))
-selected.update(awa_confirmed)
-
-# Import every unconditional source rule, without votes, ad-label tests, or
-# app/network allowlists. AWAvenue uses ||host^ (host and descendants), so
-# retain its suffix semantics in each client unless a protected service
-# would be affected. Explicitly protect both the parent and child direction.
-awa_protected = private_hosts | awa_exceptions
-def awa_protection_reason(h):
-    if not safe(h) or len(h) > 253:
-        return 'existing protected service or invalid hostname'
-    if h in awa_protected or any(covers(p, {h}) for p in awa_protected):
-        return 'protected host or descendant'
-    if covers(h, awa_exceptions):
-        return 'upstream exception'
-    if covers(h, {'10010.com', '10086.cn', '189.cn', 'qznovelvod.com'}) and not video_ads.fullmatch(h):
-        return 'carrier or shared video service'
-    if set(h.split('.')) & {'push', 'passport', 'im'}:
-        return 'push, sign-in or messaging host'
-    return ''
-
-awa_excluded = {h: awa_protection_reason(h) for h in awa if awa_protection_reason(h)}
-awa_full = awa - awa_excluded.keys()
-assert len(awa_full) + len(awa_excluded) == len(awa)
-assert not any(covers(p, awa_full) for p in awa_protected)
-for probe in ('ads.95516.com', 'api-adservices.apple.com', 'apple.com', 'api.openai.com',
-              'chatgpt.com', 'api.mch.weixin.qq.com', 'accounts.google.com',
-              'api.weibo.cn', 'qznovelvod.com', 'v5-reading-video.qznovelvod.com',
-              'api.statsig.com', 'statsigapi.net', 'jpush.io',
-              'pkoplink.com', 'szbdyd.com', 'xycdn.com', 'log1.cmpassport.com',
-              'safebrowsing.urlsec.qq.com', 'apd-pcdnwxnat.teg.tencent-cloud.net',
-              'lives.l.ott.video.qq.com', 'video.dispatch.tc.qq.com'):
-    assert awa_protection_reason(probe), probe
-for probe in ('aaid.umeng.com', 'adsfs.oppomobile.com', 'adxstatic.vivo.com.cn',
-              'applog.uc.cn', 'adfilter.imtt.qq.com'):
-    assert not awa_protection_reason(probe), probe
-all_suffixes = tuple(dict.fromkeys((*drama_suffixes, *sorted(awa_full))))
-print('AWAvenue full import:', len(awa_full), '/', len(awa), 'excluded:', len(awa_excluded))
-print('AWAvenue protected exclusions:', sorted(awa_excluded.items()))
-assert all(covers(h, all_suffixes) for h in awa_full)
+# Retain only the pre-existing reviewed suffix rules.
+all_suffixes = drama_suffixes
 assert not any(covers(h, all_suffixes) for h in private_hosts)
 hosts = sorted((selected | {h for h in base if safe(h)}) - fanqie_content)
 if set(hosts) & fanqie_content:
