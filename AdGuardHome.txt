@@ -1314,7 +1314,6 @@ ab3de9.gamersky.com
 ab41q03rvf.com
 abalone46.com
 abc-ads.com
-abc.colayun.cn
 abc.douguo.com
 abc.hkepc.com
 abc.hkepc.net
@@ -4701,6 +4700,7 @@ apis.adbro.me
 apis301.com
 apiv4.anythinktech.com
 apk.adflex.vn
+apkmotzux.com
 apmcx60sm5.com
 apn-winners-ap-southeast-1-rtb.adroll.com
 apn-winners-eu-west-1-rtb.adroll.com
@@ -5603,6 +5603,7 @@ content-prod3.glance-internal.inmobi.com
 content.ad
 content.adriver.ru
 convchmp.taboola.com
+convenient74.com
 conversions.adaptv.advertising.com
 convhkmp.taboola.com
 convlatbmp.taboola.com
@@ -5852,6 +5853,7 @@ de.doubleclick.net
 de.inmobi.com
 de01.rayjump.com
 de1-bid.adsrvr.org
+defmsixrof.icu
 dehua.ixinfan.com
 dehudoz.com
 deliver.ads2.iid.jp
@@ -6310,7 +6312,6 @@ expediency36.com
 exrwl.com
 ext-inv-cdn.presage.io
 ey8u1z38v.com
-eyiyoxz.xyz
 eyp7uowejx.com
 ez2q38b1ik.com
 ezaudueu6.com
@@ -6430,6 +6431,7 @@ fls.uk.doubleclick.net
 flw.ero-advertising.com
 fly-ads.net
 fly0g99vw.com
+fmcyjkx.com
 fmnmuuo7c.com
 fmnoaqebhe.com
 fnatfee.ero-advertising.com
@@ -6779,6 +6781,7 @@ guu0bfmpf5.com
 guuia6hxf.com
 gv0a0qcb0e.com
 gv0c5bmz8u.com
+gvje.cn
 gvwjiasjlk.com
 gw7jpuouik.com
 gwbb1p2t9s.com
@@ -7394,6 +7397,7 @@ jjl4eob8mm.com
 jjpe6btbb.com
 jk6wmqcut2.com
 jk8ineoqdj.com
+jko6qst83.com
 jkpzthxjt.com
 jlpfbhmefcthbk.com
 jlulrz094u.com
@@ -7517,6 +7521,7 @@ k9x1d1uuj0.com
 k9zxbudgix.com
 ka9gcc8ifd.com
 kab201k0xs.com
+kacq.cn
 kasgnh7xwl.com
 kavxx.com
 kb894lngt.com
@@ -8113,7 +8118,6 @@ mug.hk5.vip.prod.criteo.com
 muliphein.iad-01.braze.com
 multiformat.rubiconproject.com
 multinomial25.com
-multiply06.com
 multiwall-ads.shop
 musclesaskewfeeding.com
 muxc8wxhv.com
@@ -8326,6 +8330,7 @@ nym1-ib.adnxs.com
 nym1.b.adnxs.com
 nym1.ib.adnxs.com
 nym2-tr.adnxs.com
+nymyxtd.com
 nytimes-d.openx.net
 nyv388w6lc.com
 nz.adserver.yahoo.com
@@ -8435,7 +8440,6 @@ openx.tiesraides.lv
 openx.trellian.com
 openx.watchmygf.net
 openx2-match.dotomi.com
-operator65.com
 opev2lhm7h.com
 opg4g472vl.com
 opps.taboola.com
@@ -10600,6 +10604,7 @@ turaco.altezzatravel.ad
 turbo.adsbynimbus.com
 tuxcpf6pq.com
 tva4k92u14.com
+tvhftcda.com
 tvj8lylgv.com
 tvlmzx.icu
 tvsohu-cm.cn.miaozhen.com
@@ -10986,6 +10991,7 @@ vdcci.adsame.com
 vdfgjn.icu
 vdhatq0co.com
 vdna.exelator.com
+vdxu.cn
 ve9gs6j44.com
 veenmedia-ads.reviveservers.com
 vegetation67.com
@@ -11124,7 +11130,6 @@ vq-eu-west-1.amazon-adsystem.com
 vq-fe-us-west-2.amazon-adsystem.com
 vq-us-east-1.amazon-adsystem.com
 vq-us-west-2.amazon-adsystem.com
-vqbmxyzda.icu
 vqnvib2h7e.com
 vqq.admaster.com.cn
 vr.gdt.qq.com
@@ -11558,6 +11563,7 @@ xjwhad.com
 xkfrhal.com
 xkp30u4pxh.com
 xktoy8fub.com
+xkum.cn
 xkverkik38.com
 xl-ads.com
 xlekg58lub.com
